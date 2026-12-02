@@ -42,7 +42,7 @@ describe('TradeSelector', () => {
     const { container } = renderWithProviders(<TradeSelector />);
     const links = Array.from(container.querySelectorAll('#trades li a'));
 
-    expect(links).toHaveLength(6);
+    expect(links).toHaveLength(9);
     const hrefs = links.map((a) => a.getAttribute('href'));
     expect(hrefs).toEqual(
       expect.arrayContaining([
@@ -52,6 +52,9 @@ describe('TradeSelector', () => {
         '/practice-tests/plumber',
         '/practice-tests/refrigeration-air-conditioning-mechanic',
         '/practice-tests/welder',
+        '/practice-tests/cook',
+        '/practice-tests/steamfitter',
+        '/practice-tests/autoservtech'
       ])
     );
   });
@@ -60,7 +63,20 @@ describe('TradeSelector', () => {
     const { container } = renderWithProviders(<TradeSelector />);
     const cards = Array.from(container.querySelectorAll('#trades li a'));
 
-    expect(cards).toHaveLength(6);
+    expect(cards).toHaveLength(9);
+    cards.forEach((card) => {
+      expect(card).toHaveTextContent(/Red Seal \d{3}[A-Z]/);
+      expect(card.querySelector('svg')).toBeInTheDocument();
+    });
+    // No emoji/icon glyphs should remain in the card text
+    expect(container.querySelector('#trades').textContent).not.toMatch(/[\p{Extended_Pictographic}]/u);
+  });
+
+  it('renders each card with the trade name and code badge, without icons', () => {
+    const { container } = renderWithProviders(<TradeSelector />);
+    const cards = Array.from(container.querySelectorAll('#trades li a'));
+
+    expect(cards).toHaveLength(9);
     cards.forEach((card) => {
       expect(card).toHaveTextContent(/Red Seal \d{3}[A-Z]/);
       expect(card.querySelector('svg')).toBeInTheDocument();
