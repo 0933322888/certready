@@ -15,6 +15,9 @@ const TRADES = [
   { slug: 'plumber', code: '306A' },
   { slug: 'refrigeration-air-conditioning-mechanic', code: '313A' },
   { slug: 'welder', code: '456A' },
+  { slug: 'cook', code: '415A' },
+  { slug: 'steamfitter', code: '307A' },
+  { slug: 'autoservtech', code: '310S' },
 ];
 
 export default function TradeSelector() {
