@@ -3,96 +3,19 @@ import StudyPlan from '../models/StudyPlan.js';
 import Course from '../models/Course.js';
 import { protect } from '../middleware/auth.js';
 import {
-  STUDY_PLAN_PHASES,
   STUDY_PLAN_COURSE_SLUGS,
-  DEFAULT_STUDY_PLAN_PHASES,
   DAYS_FOR_DAILY_PLAN,
-} from '../config/studyPlanPhases.js';
+  getStudyPlanChapters,
+} from '../config/studyPlanChapters.js';
+import { generatePlanItems, parseExamDate, startOfDay, daysBetween, withChapterData } from '../utils/studyPlanGenerator.js';
 
 const router = express.Router();
 
 router.use(protect);
 
-function addDays(date, days) {
-  const d = new Date(date);
-  d.setDate(d.getDate() + days);
-  return d;
-}
-
-function startOfDay(date) {
-  const d = new Date(date);
-  d.setHours(0, 0, 0, 0);
-  return d;
-}
-
-/** Parse HTML date input (YYYY-MM-DD) as local calendar day to avoid UTC off-by-one. */
-function parseExamDate(examDate) {
-  if (typeof examDate === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(examDate.trim())) {
-    const [y, m, d] = examDate.trim().split('-').map(Number);
-    return startOfDay(new Date(y, m - 1, d));
-  }
-  return startOfDay(new Date(examDate));
-}
-
-/**
- * Generate plan items: either weekly or daily from today until examDate (exclusive).
- * Phases are distributed across the available periods.
- */
-function generatePlanItems(examDate, phases, planType) {
-  const today = startOfDay(new Date());
-  const exam = startOfDay(new Date(examDate));
-  if (exam <= today) {
-    return [];
-  }
-  const totalDays = Math.floor((exam - today) / (24 * 60 * 60 * 1000));
-  const items = [];
-  const isDaily = planType === 'daily';
-
-  if (isDaily) {
-    const daysPerPhase = Math.max(1, Math.floor(totalDays / phases.length));
-    let dayIndex = 0;
-    phases.forEach((phase, phaseIndex) => {
-      const isLast = phaseIndex === phases.length - 1;
-      const count = isLast ? Math.max(1, totalDays - dayIndex) : daysPerPhase;
-      for (let i = 0; i < count && dayIndex < totalDays; i++) {
-        dayIndex++;
-        const startDate = addDays(today, dayIndex - 1);
-        const endDate = addDays(today, dayIndex - 1);
-        items.push({
-          id: `day-${dayIndex}`,
-          label: `Day ${dayIndex}: ${phase.title}`,
-          periodType: 'day',
-          periodIndex: dayIndex,
-          startDate,
-          endDate,
-          completed: false,
-        });
-      }
-    });
-  } else {
-    const totalWeeks = Math.max(1, Math.ceil(totalDays / 7));
-    const weeksPerPhase = Math.max(1, Math.floor(totalWeeks / phases.length));
-    let weekIndex = 0;
-    phases.forEach((phase, phaseIndex) => {
-      const isLast = phaseIndex === phases.length - 1;
-      const count = isLast ? Math.max(1, totalWeeks - weekIndex) : weeksPerPhase;
-      for (let i = 0; i < count && weekIndex < totalWeeks; i++) {
-        weekIndex++;
-        const startDate = addDays(today, (weekIndex - 1) * 7);
-        const endDate = addDays(today, weekIndex * 7 - 1);
-        items.push({
-          id: `week-${weekIndex}`,
-          label: `Week ${weekIndex}: ${phase.title}`,
-          periodType: 'week',
-          periodIndex: weekIndex,
-          startDate,
-          endDate,
-          completed: false,
-        });
-      }
-    });
-  }
-  return items;
+/** Regenerate items for plans saved before plans were chapter-based. */
+function withChapters(plan) {
+  return withChapterData(plan, getStudyPlanChapters);
 }
 
 // @route   GET /api/users/study-plans
@@ -103,7 +26,7 @@ router.get('/', async (req, res) => {
     const plans = await StudyPlan.find({ user: req.user._id })
       .sort({ createdAt: -1 })
       .lean();
-    res.json(plans);
+    res.json(plans.map(withChapters));
   } catch (error) {
     res.status(500).json({ message: error.message });
   }
@@ -121,7 +44,7 @@ router.get('/courses', async (req, res) => {
       .select('slug title')
       .lean();
 
-    // Include any other published courses (they use default phases)
+    // Include any other published courses (they have no chapter data yet)
     const extras = await Course.find({
       slug: { $nin: STUDY_PLAN_COURSE_SLUGS },
       isPublished: true,
@@ -165,8 +88,8 @@ router.post('/', async (req, res) => {
     }
 
     const course = await Course.findOne({ slug: courseSlug, isPublished: true }).select('title slug').lean();
-    const phases = STUDY_PLAN_PHASES[courseSlug] || (course ? DEFAULT_STUDY_PLAN_PHASES : null);
-    if (!phases || !phases.length) {
+    const chapters = getStudyPlanChapters(courseSlug, course);
+    if (!chapters || !chapters.length) {
       return res.status(400).json({
         message: 'Invalid course for study plan',
         supportedCourses: STUDY_PLAN_COURSE_SLUGS,
@@ -178,9 +101,9 @@ router.post('/', async (req, res) => {
     if (exam <= today) {
       return res.status(400).json({ message: 'Exam date must be in the future' });
     }
-    const daysUntil = Math.floor((exam - today) / (24 * 60 * 60 * 1000));
+    const daysUntil = daysBetween(today, exam);
     const planType = daysUntil <= DAYS_FOR_DAILY_PLAN ? 'daily' : 'weekly';
-    const items = generatePlanItems(exam, phases, planType);
+    const items = generatePlanItems(exam, chapters, planType);
     if (!items.length) {
       return res.status(400).json({ message: 'Could not generate plan' });
     }
@@ -210,7 +133,7 @@ router.get('/:id', async (req, res) => {
     if (!plan) {
       return res.status(404).json({ message: 'Study plan not found' });
     }
-    res.json(plan);
+    res.json(withChapters(plan));
   } catch (error) {
     res.status(500).json({ message: error.message });
   }

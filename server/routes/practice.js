@@ -17,6 +17,7 @@ const TRADE_SLUG_TO_COURSE_SLUG = {
   'refrigeration-air-conditioning-mechanic': 'refrigeration-air-conditioning-mechanic-313a',
   autoservtech: 'autoservtech-310s',
   cook: 'cook-415a',
+  steamfitter: 'steamfitter-307a',
 };
 
 /** Full mock exam question count per trade (for readiness 20% calculation) */
@@ -30,6 +31,7 @@ const EXAM_QUESTIONS_BY_TRADE = {
   'refrigeration-air-conditioning-mechanic': 125,
   autoservtech: 125,
   cook: 150,
+  steamfitter: 130,
 };
 
 /**

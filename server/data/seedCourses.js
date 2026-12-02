@@ -167,5 +167,26 @@ export const seedCourses = [
       'Based on Red Seal Occupational Standard (RSOS) – Cook 2020',
       '5-year access — study at your own pace',
     ],
+  },
+  {
+    slug: 'steamfitter-307a',
+    title: 'Steamfitter-Pipefitter (Red Seal 307A) Exam Prep',
+    subtitle: 'Complete study guide — Red Seal Interprovincial Exam, 130 questions',
+    description: 'Prepare for the Red Seal Steamfitter-Pipefitter (307A) interprovincial exam. 15 chapters covering all 5 Major Work Activities, formulas reference, key terms glossary, and exam strategy.',
+    trade: 'Steamfitter-Pipefitter',
+    tradeCode: '307A',
+    price: 4999,
+    currency: 'cad',
+    totalChapters: 35,
+    totalQuestions: 130,
+    isPublished: true,
+    features: [
+      '35 chapters covering all 5 Major Work Activities (MWA)',
+      '300 practice questions with detailed explanations',
+      'Red Seal-style mock exam and exam strategy',
+      'Formulas reference and key terms glossary',
+      'Based on Red Seal Occupational Standard (RSOS) – Steamfitter-Pipefitter 2020',
+      '5-year access — study at your own pace',
+    ],
   }
 ];

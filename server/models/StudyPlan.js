@@ -7,6 +7,10 @@ const studyPlanItemSchema = new mongoose.Schema({
   periodIndex: { type: Number, required: true }, // 1-based week or day number
   startDate: { type: Date },
   endDate: { type: Date },
+  // Chapter(s) scheduled in this period. A period can hold several chapters
+  // when there is more time than chapters, or one chapter at a time.
+  chapterIds: { type: [String], default: [] },
+  chapterTitles: { type: [String], default: [] },
   completed: { type: Boolean, default: false },
   completedAt: { type: Date },
 }, { _id: false });
