@@ -10,7 +10,7 @@ export const TRADE_DATA = {
     tradeCode: "72200 (309A)",
     apprenticeshipHours: 7200,
     examQuestions: 100,
-    examDuration: "3 hours",
+    examDuration: "4 hours",
     passingScore: 70,
     overviewShort:
       "Plan, install, maintain, and commission electrical systems in residential, commercial, and industrial buildings across Canada.",
@@ -137,7 +137,7 @@ export const TRADE_DATA = {
     tradeCode: "72300 (306A)",
     apprenticeshipHours: 7200,
     examQuestions: 125,
-    examDuration: "3 hours 45 min",
+    examDuration: "4 hours",
     passingScore: 70,
     overviewShort:
       "Install, maintain, and repair sanitary drainage, water distribution, and plumbing systems in buildings across Canada.",
@@ -186,7 +186,7 @@ export const TRADE_DATA = {
     ogImage: "/og-default.png",
     apprenticeshipHours: 7200,
     examQuestions: 125,
-    examDuration: "3 hours 45 min",
+    examDuration: "4 hours",
     passingScore: 70,
     overviewShort:
       "Prepare for the Automotive Service Technician certification exam with a focus on engine systems, electrical diagnostics, brakes, suspension, HVAC, and service practices.",
@@ -252,7 +252,7 @@ export const TRADE_DATA = {
     tradeCode: "72310 (403A)",
     apprenticeshipHours: 7200,
     examQuestions: 100,
-    examDuration: "3 hours",
+    examDuration: "4 hours",
     passingScore: 70,
     overviewShort:
       "Construct and repair structural and finish components in residential, commercial, and industrial buildings across Canada.",
@@ -297,7 +297,7 @@ export const TRADE_DATA = {
     tradeCode: "63210 (332A)",
     apprenticeshipHours: 1500,
     examQuestions: 120,
-    examDuration: "3 hours",
+    examDuration: "4 hours",
     passingScore: 70,
     overviewShort:
       "Cut, colour, chemically treat, and style hair while delivering professional client consultations and salon services across Canada.",
@@ -493,7 +493,7 @@ export const TRADE_DATA = {
     tradeCode: "72106 (456A)",
     apprenticeshipHours: 5400,
     examQuestions: 125,
-    examDuration: "3 hours",
+    examDuration: "4 hours",
     passingScore: 70,
     overviewShort:
       "Fabricate, fit, weld, cut, and repair metal components for structural, industrial, and pressure applications across Canada.",
