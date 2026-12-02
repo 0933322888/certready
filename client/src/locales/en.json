@@ -373,7 +373,10 @@
           "construction-electrician": { "name": "Construction Electrician" },
           "plumber": { "name": "Plumber" },
           "refrigeration-air-conditioning-mechanic": { "name": "Refrigeration & Air Conditioning Mechanic" },
-          "welder": { "name": "Welder" }
+          "welder": { "name": "Welder" },
+          "cook": { "name": "Cook" },
+          "steamfitter": { "name": "Steamfitter/Pipefitter" },
+          "autoservtech": { "name": "Automotive Service Technician" }
         }
       },
       "howItWorksTitle": "How CertReady Works",
