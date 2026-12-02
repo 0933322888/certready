@@ -9,7 +9,7 @@ export const steamfitterCourse = {
     tradeCode: '307A',
     price: 4999,
     currency: 'CAD',
-    totalChapters: 31, // estimate; recalculate from parts.length at final assembly
+    totalChapters: 35,
     totalQuestions: 130,
     passingMark: 70,
     examFormat: '130 multiple-choice questions (4 options each)',
@@ -22,6 +22,19 @@ export const steamfitterCourse = {
         "Rigging, hoisting, commissioning and formulas drills",
         "Mock exam and exam strategy based on the 130-question Red Seal exam"
     ],
+    meta: {
+        trade: 'Steamfitter/Pipefitter',
+        redSealCode: '72301 (307A)',
+        seoTitle: 'Steamfitter/Pipefitter Red Seal Exam Prep — 72301 (307A) Study Guide',
+        seoDescription: 'Prepare for the Steamfitter/Pipefitter Red Seal exam with focused study content, exam weighting, and practical practice resources for Trade 72301 (307A).',
+        seoKeywords: 'Steamfitter/Pipefitter, 72301 (307A), 72301 (307A) practice exam, Steamfitter Red Seal exam, Pipefitter Red Seal exam, 72301 (307A) exam prep, Steamfitter/Pipefitter practice test, Steamfitter certification Canada, Pipefitter certification Canada, Steamfitter apprenticeship exam, Pipefitter apprenticeship exam, Steamfitter study guide, Pipefitter study guide, Steamfitter practice questions, Pipefitter practice questions, Steamfitter mock exam, Pipefitter mock exam, Red Seal steamfitter exam, Red Seal pipefitter exam, Red Seal exam preparation, Red Seal practice exam, Red Seal practice questions, Red Seal certification, Canada trade certification, Trade exam prep, Apprenticeship exam preparation, Red Seal study guide, Red Seal mock exam, Pass your Red Seal exam',
+        ogImage: '/course-images/og/steamfitter-pipefitter.png',
+        totalExamQuestions: 130,
+        apprenticeshipLevels: 4,
+        totalHours: 7200,
+        version: '2022',
+        lastUpdated: '2026',
+    },
 
     parts: [
         {
@@ -3694,8 +3707,595 @@ export const steamfitterCourse = {
                     ]
                 }
             ]
-        }
+        },
+        {
+            id: 'part-7',
+            number: 7,
+            title: 'Commissioning, Start-Up and Turnover (MWA G)',
+            description: 'Flushing and chemically treating systems, pre-checking and preparing a system for commissioning, selecting and connecting commissioning equipment, pressurizing, inspecting and correcting faults, balancing, and completing start-up and turnover documentation.',
+            weight: '11 questions (8.5% of Total Exam)',
 
+            chapters: [
+                // ============================================================
+                // CHAPTER 32 — FLUSHING AND CHEMICAL TREATMENT (G-25.01, G-25.02)
+                // ============================================================
+                {
+                    id: 'ch-32',
+                    number: 32,
+                    title: 'Flushing and Chemically Treating Systems',
+                    subtitle: 'Flushing media, pigging, temporary piping, chemical treatment and disposal (G-25.01, G-25.02)',
+                    isFree: false,
+                    estimatedMinutes: 50,
+
+                    sections: [
+                        {
+                            id: 'ch32-s1',
+                            title: 'Why Systems Are Cleaned Before Start-Up',
+                            content: [
+                                { type: 'text', text: 'A new or repaired piping system holds construction debris: weld slag, cutting chips, sand, dirt, rust, oil and pipe dope. If that debris reaches pumps, control valves, traps, heat exchangers or instruments it can damage them and cause failures in the first weeks of operation. Before commissioning, the system is flushed to remove debris and, where required, chemically treated to clean it and to protect it from corrosion and scale. Task G-25 covers preparing a system for commissioning, start-up and turnover, and its first two sub-tasks are flushing and chemical treatment.' },
+                                { type: 'callout', style: 'exam-tip', text: 'The order of commissioning activities is: test the system, flush it, chemically treat it if required, pre-check it, then commission it. Testing finds leaks, flushing removes debris, treatment protects the system, and pre-check confirms it is ready to run.' }
+                            ]
+                        },
+                        {
+                            id: 'ch32-s2',
+                            title: 'Flushing a System (G-25.01)',
+                            content: [
+                                { type: 'text', text: 'Flushing follows the engineers specifications. The steps in the standard are: select and use tools and equipment, set up pigging devices, launchers and receivers where pipe cleaning needs them, select the flushing medium for the piping system, install temporary pipe for the flushing medium and fasten it securely, follow the flushing procedure, drain the medium by opening low point drains and high point vents, dispose of or recover the medium according to environmental regulations, and complete documentation witnessed by the client or consultant engineer.' },
+                                {
+                                    type: 'table',
+                                    headers: ['Flushing medium', 'Typical use', 'Main hazard or concern'],
+                                    rows: [
+                                        ['Water', 'Most water, hydronic and utility systems', 'Weight of the water; disposal of dirty water; freezing in cold weather'],
+                                        ['Water and glycol mix', 'Systems that will run on glycol', 'Disposal; must be mixed to the correct concentration'],
+                                        ['Methanol', 'Systems that must be free of water and oil, such as some gas and process systems', 'Flammable and toxic; control ignition sources and vapour'],
+                                        ['Acid flush', 'Removes scale, rust and mill scale from some systems', 'Corrosive; needs a neutralizing step, PPE and engineered procedure'],
+                                        ['Compressed gas', 'Blowing out lines that must stay dry', 'Stored energy; debris can be thrown out of the line at high speed'],
+                                        ['Steam', 'Blowing out steam piping', 'Very hot, loud and dangerous; barricade the discharge area'],
+                                        ['Oil', 'Lube oil and hydraulic systems', 'Fire, spill and slip hazards; fluid cleanliness must be proven']
+                                    ]
+                                },
+                                { type: 'text', text: 'Pigging uses a launcher to push a cleaning pig through the pipe with the flushing medium, and a receiver at the other end to catch it. Temporary pipe and hoses carry the flush from the system to a safe drain or collection point. They must be rated for the pressure and temperature, well supported and tied down, because a whipping hose or a loose temporary line is dangerous. Equipment that debris could damage, such as pumps, control valves, strainer screens and instruments, is usually removed or bypassed during the flush, and temporary strainers are installed where required.' },
+                                { type: 'callout', style: 'exam-tip', text: 'Worked example: 500 gallons of water weighs 500 × 8.33 = 4 165 lb. A temporary flush hose and its anchor points must handle the force of the flowing water, and the drain or tank must handle the weight and volume.' },
+                                { type: 'text', text: 'Check the vents and drains before starting. Attach hoses, fill the system, flush at the flow and for the time in the specification, and watch the discharge until it runs clean. Open low point drains to remove the water and high point vents to let air in or out. Dispose of or recover the flushing medium according to environmental regulations, and remember that the water used in a flush may contain oil, chemicals or heavy metals.' },
+                                { type: 'callout', style: 'warning', text: 'Steam blows and compressed gas blows are very dangerous. Barricade and sign the discharge area, warn everyone nearby, secure temporary piping, and use hearing and eye protection. Never aim a blow-out line where people may be.' },
+                                { type: 'callout', style: 'warning', text: 'Check the safety data sheet (WHMIS) for every flushing or treatment chemical. Methanol and acids need correct PPE, ventilation, spill control and neutralizing or disposal procedures before they are used.' }
+                            ]
+                        },
+                        {
+                            id: 'ch32-s3',
+                            title: 'Chemical Treatment (G-25.02)',
+                            content: [
+                                { type: 'text', text: 'Chemical treatment cleans or conditions a system using chemicals chosen by a chemical engineer. Examples are cleaning to remove oil and grease, removing rust and scale, and adding inhibitors that protect metal from corrosion. The system to treat is identified from the owner request and the engineer specifications. The steps are: select tools and equipment, identify the systems needing treatment, follow the requirements and procedures from the chemical engineer, bottle and label a sample of the medium for testing, install and disconnect temporary pipe for introducing chemicals, introduce chemicals and circulate them to the level the engineer has signed off, drain the system by opening low point drains and high point vents, dispose of the chemical waste according to environmental regulations, and document the work witnessed by the client or consultant engineer.' },
+                                {
+                                    type: 'table',
+                                    headers: ['Treatment requirement', 'What it means'],
+                                    rows: [
+                                        ['Cycling', 'How the system is circulated, heated or cycled during treatment'],
+                                        ['Length of time', 'How long the chemical must stay in the system'],
+                                        ['Pressure', 'The pressure to hold during treatment']
+                                    ]
+                                },
+                                {
+                                    type: 'list', items: [
+                                        'Take the sample bottle from the specified point and label it with the system, date, location and time, so the lab results can be matched to the system.',
+                                        'Use only the chemicals and concentrations the chemical engineer signed off.',
+                                        'Never mix chemicals unless the procedure says so; some combinations give off toxic gas or heat.',
+                                        'Keep eyewash and spill materials ready and wear the PPE required on the safety data sheet.',
+                                        'Dispose of waste fluid as the regulations require; do not send it to the storm sewer unless it is permitted.'
+                                    ]
+                                },
+                                { type: 'callout', style: 'exam-tip', text: 'Two things on the standard are easy to forget: the medium sample is bottled and labelled for testing, and the work is witnessed by the client or consultant engineer. Flushing and treatment are both documented and witnessed.' }
+                            ]
+                        },
+                        {
+                            id: 'ch32-s4',
+                            title: 'Chapter Summary',
+                            content: [
+                                {
+                                    type: 'list', items: [
+                                        'Flush and treat to remove debris and protect the system before commissioning.',
+                                        'Flushing media: water, water and glycol, methanol, acid flush, compressed gas, steam and oil.',
+                                        'Pigging uses launchers and receivers; temporary pipe must be secured.',
+                                        'Drain through low point drains and open high point vents.',
+                                        'Treatment follows the chemical engineer; bottle and label samples; dispose of waste per regulation.',
+                                        'Both flushing and treatment are documented and witnessed by the client or consultant.'
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+
+                // ============================================================
+                // CHAPTER 33 — PRE-CHECK AND COMMISSIONING EQUIPMENT (G-25.03, G-25.04)
+                // ============================================================
+                {
+                    id: 'ch-33',
+                    number: 33,
+                    title: 'Pre-Checking the System and Commissioning Equipment',
+                    subtitle: 'Punch lists, operating parameters, filling methods, instruments and reinstating components (G-25.03, G-25.04)',
+                    isFree: false,
+                    estimatedMinutes: 50,
+
+                    sections: [
+                        {
+                            id: 'ch33-s1',
+                            title: 'The Pre-Check (G-25.03)',
+                            content: [
+                                { type: 'text', text: 'A pre-check confirms that the system is complete, correct and safe to bring up to operating condition. The steps are: identify the system to be commissioned using the engineered drawings, select and use commissioning tools, visually inspect the system for anything that does not match the P&ID, standard piping practice or engineering specifications, complete the pre-check list (punch list), verify operating parameters against the manufacturer specifications, and determine the filling method based on the size and type of the system.' },
+                                { type: 'text', text: 'Identifying the system means confirming that the documentation matches the engineered drawings and tracing the piping back to the equipment it serves. Do not rely on labels alone, because they can be wrong. Trace the line.' },
+                                {
+                                    type: 'table',
+                                    headers: ['Pre-check item', 'What to confirm'],
+                                    rows: [
+                                        ['Obstructions', 'Nothing blocks the pipe, valves, access or relief discharge'],
+                                        ['Leaks', 'No weeping joints from earlier testing'],
+                                        ['Test equipment', 'Test blinds, gauges, hoses and temporary piping are removed'],
+                                        ['Improperly installed equipment', 'Equipment matches drawings and manufacturer instructions'],
+                                        ['Pump and fan rotation', 'Rotation matches the arrow on the equipment; an electrician usually bumps the motor to check it'],
+                                        ['Supports and anchors', 'Installed, adjusted and free to do their job'],
+                                        ['Valve flow direction', 'Check valves, globe valves, control valves and strainers face the correct way'],
+                                        ['Vents and drains', 'Installed, in the correct position, capped or valved as the drawing shows'],
+                                        ['Operating parameters', 'Temperature, direction of flow, power, operating pressures, controls and safeties']
+                                    ]
+                                },
+                                { type: 'callout', style: 'exam-tip', text: 'Valve flow direction is a common finding on a punch list. A check valve installed backwards blocks the flow, and a globe valve installed backwards may not seal as intended. Look for the flow arrow on the body.' },
+                                { type: 'callout', style: 'warning', text: 'Before a motor is bumped to check rotation, make sure the coupling is clear, guards are on and nobody is near rotating parts. Never run a pump dry; seals can be destroyed in seconds.' }
+                            ]
+                        },
+                        {
+                            id: 'ch33-s2',
+                            title: 'Filling Methods and Information Sources',
+                            content: [
+                                { type: 'text', text: 'The filling method depends on the size and type of the system. The standard lists hand pumps, centrifugal pumps, an air compressor, gravity feed and energizing the system. Charging a system to its design pressure is part of the knowledge outcomes.' },
+                                {
+                                    type: 'table',
+                                    headers: ['Filling method', 'Best suited for'],
+                                    rows: [
+                                        ['Hand pump', 'Small systems and topping up pressure'],
+                                        ['Centrifugal pump', 'Larger systems that need volume and flow'],
+                                        ['Air compressor', 'Systems that are pressurized with air or gas, such as compressed air and some gas lines'],
+                                        ['Gravity feed', 'Systems filled from an elevated tank or a building supply'],
+                                        ['Energizing', 'Bringing the system up under its own power source, such as steam or the normal supply pump']
+                                    ]
+                                },
+                                { type: 'text', text: 'Sources of information are the manufacturer and engineer specifications and the drawings. The pre-check procedure includes system isolation, equipment checks, checking piping location and orientation, selecting and connecting test equipment, pressurizing, inspecting and correcting leaks, documenting and removing the test equipment. Commissioning procedures include flushing, chemical treating, start-up and documentation, and reinstating the system after testing.' },
+                                { type: 'callout', style: 'exam-tip', text: 'Safe work practices for the pre-check are system isolation, lock-out and tag-out and the safe use of the testing medium. If a question asks how to protect people while checking a system that is not yet released, the answer is isolation and lock-out.' }
+                            ]
+                        },
+                        {
+                            id: 'ch33-s3',
+                            title: 'Commissioning Equipment and Tools (G-25.04)',
+                            content: [
+                                { type: 'text', text: 'Commissioning uses instruments to confirm that the system performs as designed. The steps are: identify the design operating conditions from the drawings and specifications, select and use commissioning equipment, select tools, perform a basic check that the equipment is operational and calibrated, and reinstate any system components removed for testing, as shown on the punch list.' },
+                                {
+                                    type: 'table',
+                                    headers: ['Instrument or tool', 'Use'],
+                                    rows: [
+                                        ['Flow control meters', 'Measure and set flow'],
+                                        ['Gauges', 'Measure pressure'],
+                                        ['Thermometers and temperature indicators', 'Measure temperature'],
+                                        ['Differential pressure gauges', 'Measure pressure drop across a component, such as a strainer or filter'],
+                                        ['Probes', 'Take temperature or pressure readings at test points'],
+                                        ['Inline flowmeters', 'Measure flow in the pipe'],
+                                        ['Inline filters', 'Catch debris during start-up'],
+                                        ['Pipe, combination and adjustable wrenches', 'Basic hand tools for connecting and adjusting equipment']
+                                    ]
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Component removed for testing', 'Reinstated when'],
+                                    rows: [
+                                        ['Pressure relief valves', 'After the pressure test, before the system is run'],
+                                        ['Gauges and thermometers', 'After testing, so operating conditions can be read'],
+                                        ['Control valves', 'After flushing and testing'],
+                                        ['Check valves', 'After testing, with flow direction verified'],
+                                        ['Filters, probes and strainers', 'After flushing, with clean elements'],
+                                        ['Chemical pot feeders', 'After treatment is complete and the system is ready for service']
+                                    ]
+                                },
+                                { type: 'callout', style: 'warning', text: 'A system must never run with the relief valve still removed or blinded. Check the punch list to confirm every component removed for testing has been put back, especially safety devices.' },
+                                { type: 'callout', style: 'exam-tip', text: 'A basic check means the equipment is operational and calibrated. An instrument that is not calibrated can send the commissioning in the wrong direction.' }
+                            ]
+                        },
+                        {
+                            id: 'ch33-s4',
+                            title: 'Chapter Summary',
+                            content: [
+                                {
+                                    type: 'list', items: [
+                                        'Identify the system from the drawings and trace piping back to the equipment.',
+                                        'Inspect against the P&ID, standard piping practice and specifications; complete the punch list.',
+                                        'Check pump and fan rotation, supports and anchors, valve flow direction, vents and drains.',
+                                        'Filling methods: hand pump, centrifugal pump, air compressor, gravity feed and energizing.',
+                                        'Commissioning instruments: flow control meters, gauges and thermometers.',
+                                        'Reinstate relief valves, gauges, control valves, thermometers, check valves, filters, probes, strainers and chemical pot feeders.'
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+
+                // ============================================================
+                // CHAPTER 34 — COMMISSIONING, START-UP AND TURNOVER (G-26)
+                // ============================================================
+                {
+                    id: 'ch-34',
+                    number: 34,
+                    title: 'Commissioning, Start-Up and Turnover',
+                    subtitle: 'Securing the area, pressurizing, inspecting, correcting faults, balancing and turnover documents (G-26)',
+                    isFree: false,
+                    estimatedMinutes: 60,
+
+                    sections: [
+                        {
+                            id: 'ch34-s1',
+                            title: 'Securing the Commissioning Area and Pressurizing (G-26.01, G-26.02)',
+                            content: [
+                                { type: 'text', text: 'Task G-26 brings the piping system online with the owner representative or the authority having jurisdiction (AHJ). The system is brought to normal operating conditions, repairs and adjustments are made along the way and all findings are documented.' },
+                                { type: 'text', text: 'First secure the area. Obtain approvals to work in the area and confirm that written documents and permits are valid. Approvals include operating permits and AHJ permission. Coordinate the scheduled commissioning with other trades and give them written documentation. Secure the area after a walkthrough inspection and clear out unauthorized people. Perform lock-out and tag-out on the system or equipment according to company policy, and document its removal. Communication can be written, electronic, radio or cell phone.' },
+                                { type: 'text', text: 'Then pressurize. Fill the system with the drains closed and air removed, filling until water reaches the high point vent. Increase pressure in a controlled way up to operating pressure, measured with pressure transducers or gauges, according to the engineering specifications and regulations.' },
+                                {
+                                    type: 'table',
+                                    headers: ['Step', 'Reason'],
+                                    rows: [
+                                        ['Close drains, open high point vents', 'Lets air leave as the system fills'],
+                                        ['Fill until the high point vent flows water', 'Confirms the system is full of liquid'],
+                                        ['Close vents', 'Seals the system once air is out'],
+                                        ['Raise pressure in controlled steps', 'Avoids shock and lets leaks show before full pressure'],
+                                        ['Watch gauges or transducers', 'Confirms pressure matches the specification']
+                                    ]
+                                },
+                                { type: 'callout', style: 'warning', text: 'Do not pressurize without the required permits and approvals. Re-energizing a system with people working on it, or with the lock-out still on, can cause serious injury. Confirm all personnel are clear, LOTO is handled according to procedure and the area is barricaded.' },
+                                { type: 'callout', style: 'exam-tip', text: 'Fill to the high point vent. If air remains, pressurizing will compress it and the system will behave strangely. Removing air first protects equipment and makes leak checks accurate.' }
+                            ]
+                        },
+                        {
+                            id: 'ch34-s2',
+                            title: 'Inspecting the System and Correcting Faults (G-26.03, G-26.04)',
+                            content: [
+                                { type: 'text', text: 'Once the system is pressurized, inspect it visually. Identify, report and document faulty conditions and defects. Analyze the defects and document the repairs required.' },
+                                {
+                                    type: 'table',
+                                    headers: ['Category', 'Examples'],
+                                    rows: [
+                                        ['Faulty conditions', 'Leaks, freezing temperatures, overheating, improper pressure'],
+                                        ['Defects', 'Faulty gaskets, loose packing nuts, missing or loose plugs, faulty valves']
+                                    ]
+                                },
+                                { type: 'text', text: 'To correct a fault, select the tools, perform lock-out and tag-out before depressurizing, depressurize the system, open vents and drains and confirm that the pressure instruments read zero. Then repair the leak, remove and replace faulty components and confirm that they function to the engineering specifications. Repair faulty joints, whether welded, mechanical, fused or threaded, and document the repairs.' },
+                                {
+                                    type: 'table',
+                                    headers: ['Repair procedure', 'Practice'],
+                                    rows: [
+                                        ['Tightening and torquing flanges', 'Tighten bolts evenly in a cross (star) pattern in stages, to the specified torque, so the gasket seats evenly'],
+                                        ['Changing gaskets', 'Clean both faces, use the specified gasket material and never reuse a compressed gasket'],
+                                        ['Cutting in unions', 'Allows a section to be separated for service'],
+                                        ['Replacing pipe spools', 'Cut out the faulty piece and install a new spool of the same material and rating'],
+                                        ['Replacing valves and fittings', 'Verify rating, flow direction and orientation before installing']
+                                    ]
+                                },
+                                { type: 'callout', style: 'warning', text: 'Wear correct PPE, including a face shield and respirator where the medium requires. Barricade the area where leaks are being checked. Never tighten a leaking joint under pressure unless the specification allows it; depressurize, lock out and confirm zero pressure first.' },
+                                { type: 'callout', style: 'exam-tip', text: 'Depressurize and confirm that the instruments read zero before opening any joint. Open vents and drains so trapped pressure cannot hide in a dead leg.' }
+                            ]
+                        },
+                        {
+                            id: 'ch34-s3',
+                            title: 'Start-Up, Balancing and Turnover (G-26.05)',
+                            content: [
+                                { type: 'text', text: 'Start-up follows a start-up procedure list. The procedure covers organizing the inspection date, notifying the client, checking connections, verifying parameters, performing operational tests and making final adjustments. Confirm that equipment operates according to design and functional requirements, and check equipment, trim and safety features according to the manufacturer specifications. Demonstrate the system operation to the owner representative, and complete and obtain sign-off on the documentation.' },
+                                { type: 'text', text: 'Balancing means adjusting components so the system delivers the flows, pressures and temperatures it was designed for. Components include flow control devices, pressure reducing valves, regulators, flow switches and level switches. Balancing equipment includes balancing instruments, analyzers, laptops and radios. At start-up, final maintenance is done to the manufacturer and engineer specifications, such as cleaning strainers and changing filters.' },
+                                {
+                                    type: 'table',
+                                    headers: ['Turnover step', 'Detail'],
+                                    rows: [
+                                        ['Remove commissioning equipment', 'Remove it without damage, leakage or spillage'],
+                                        ['Remove signage and barricades', 'Only after commissioning is complete'],
+                                        ['Complete the valve tag list', 'Hang tags at the correct locations'],
+                                        ['Apply pipe markings', 'Show the flow direction and the medium'],
+                                        ['Complete turnover documentation', 'According to the contractual agreement']
+                                    ]
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Turnover document', 'What it records'],
+                                    rows: [
+                                        ['As-builts', 'The drawings updated to show the system as actually built'],
+                                        ['Weld mapping', 'Where each weld is, who made it and its identification'],
+                                        ['NDT and NDE', 'Non-destructive testing and examination records for welds'],
+                                        ['Testing records', 'Pressure and other test results'],
+                                        ['Sign-off sheets', 'Signatures from inspectors, the client and others that confirm acceptance'],
+                                        ['MTR', 'Material test reports for pipe, fittings and components'],
+                                        ['CRN', 'Canadian Registration Number for pressure fittings, vessels and equipment'],
+                                        ['Valve mapping', 'The location and tag of each valve']
+                                    ]
+                                },
+                                { type: 'callout', style: 'exam-tip', text: 'Know the turnover documents by their abbreviations: MTR is a material test report, CRN is a Canadian Registration Number, NDT and NDE are non-destructive testing and examination. Questions often ask what a record is used for.' },
+                                { type: 'callout', style: 'warning', text: 'Do not remove commissioning signage and barricades until commissioning is complete and the system is released. Removing them early can expose other workers to a live system.' }
+                            ]
+                        },
+                        {
+                            id: 'ch34-s4',
+                            title: 'Chapter Summary',
+                            content: [
+                                {
+                                    type: 'list', items: [
+                                        'Secure the area with approvals, permits, written coordination and LOTO before commissioning.',
+                                        'Fill to the high point vent, then raise pressure in a controlled way.',
+                                        'Faulty conditions are leaks, freezing, overheating and improper pressure; defects include faulty gaskets, loose packing nuts, missing plugs and faulty valves.',
+                                        'Depressurize, lock out and confirm zero before repairing; torque flanges in a cross pattern.',
+                                        'Start-up includes checking safety features, demonstrating operation, balancing and final maintenance.',
+                                        'Turnover includes valve tags, pipe markings and documents such as as-builts, weld maps, NDT and NDE, MTR, CRN and valve maps.'
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            id: 'part-8',
+            number: 8,
+            title: 'Exam Strategy and Mock Exam',
+            description: 'Everything you need on exam day: the structure of the Red Seal Steamfitter/Pipefitter exam, the weighting of every MWA, time management, how to approach each type of question, the constants and calculations most often tested and a last-minute review of key points, followed by the full timed mock exam.',
+            weight: '130 questions (100% of Total Exam)',
+
+            chapters: [
+                // ============================================================
+                // CHAPTER 35 — EXAM STRATEGY AND MOCK EXAM (FINAL CHAPTER)
+                // ============================================================
+                {
+                    id: 'ch-35',
+                    number: 35,
+                    title: 'Exam Strategy and Mock Exam',
+                    subtitle: 'Exam structure, MWA weighting, time management, question approach, calculation toolkit and the full 130-question timed mock exam',
+                    isFree: false,
+                    isMockExam: true,
+                    estimatedMinutes: 30,
+
+                    sections: [
+                        {
+                            id: 'ch35-s1',
+                            title: '35.1 Exam Structure',
+                            content: [
+                                { type: 'text', text: 'The Red Seal Steamfitter/Pipefitter exam is a written, multiple-choice exam based on the Red Seal Occupational Standard (RSOS). Every question has four options with exactly one correct answer, and every question is worth one mark. The questions match the tasks and sub-tasks you have studied in this course, and the number of questions from each Major Work Activity (MWA) is fixed.' },
+                                {
+                                    type: 'table',
+                                    headers: ['Exam Feature', 'Detail'],
+                                    rows: [
+                                        ['Number of questions', '130'],
+                                        ['Format', 'Multiple choice, four options, one correct answer'],
+                                        ['Marks per question', '1'],
+                                        ['Passing mark', '70% (91 correct answers out of 130)'],
+                                        ['Writing time', 'Confirm the time allowed on your own exam booking or with your apprenticeship authority; the time limit is not stated on the Red Seal exam information page'],
+                                        ['Formulas and constants', 'A list of formulas and conversion factors is provided with the exam (see section 35.5)'],
+                                        ['Personal devices', 'Not allowed in the exam room; follow the examiner instructions about calculators and scrap paper']
+                                    ]
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Question Type', 'Share of Exam', 'What It Tests', 'Example'],
+                                    rows: [
+                                        ['Knowledge and Recall', '35 to 45%', 'Facts and definitions about performing a sub-task', 'What is the purpose of a steam trap?'],
+                                        ['Procedural and Application', '45 to 55%', 'Steps, calculations and applying knowledge to a situation', 'What is the correct order for isolating and testing a section of piping?'],
+                                        ['Critical Thinking', 'Less than 10%', 'Analyzing a situation, finding causes and multi-step calculations', 'A hoist lift uses two slings at 45 degrees; is a 1 200 kg rated sling acceptable for a 2 000 kg load?']
+                                    ]
+                                },
+                                {
+                                    type: 'list',
+                                    items: [
+                                        'Almost half of the exam is procedural and application, so learn the order of the steps and the reason for each one, not only the facts.',
+                                        'The exam tips at the end of each section show the terms, lists and rules the standard names directly.',
+                                        'You need 91 correct answers to pass, so you can miss up to 39 questions.',
+                                        'Bring the required identification and documents on exam day, arrive early and follow the examiner instructions.'
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            id: 'ch35-s2',
+                            title: '35.2 MWA Weighting and Where to Study',
+                            content: [
+                                { type: 'text', text: 'The weighting table shows how many of the 130 questions come from each MWA. Percentages are calculated from the question counts and rounded to one decimal place. Use the table to divide your study time: bigger MWAs are worth more marks, but every MWA is tested, so do not skip any.' },
+                                {
+                                    type: 'table',
+                                    headers: ['MWA', 'Title', 'Questions', 'Share of Exam', 'Course Chapters'],
+                                    rows: [
+                                        ['A', 'Common occupational skills', '16', '12.3%', '1 to 5'],
+                                        ['B', 'Layout, fabrication and piping installation', '29', '22.3%', '6 to 12'],
+                                        ['C', 'Rigging, hoisting, lifting and positioning', '15', '11.5%', '13 to 15'],
+                                        ['D', 'Low and high pressure steam and condensate systems', '24', '18.5%', '16 to 19'],
+                                        ['E', 'Heating, cooling and process piping systems', '27', '20.8%', '20 to 28'],
+                                        ['F', 'Renewable energy systems', '8', '6.2%', '29 to 31'],
+                                        ['G', 'Commissioning, start-up and turnover', '11', '8.5%', '32 to 34'],
+                                        ['', 'TOTAL', '130', '100%', '35 (this chapter)']
+                                    ]
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Priority', 'MWAs', 'Questions', 'Why'],
+                                    rows: [
+                                        ['Highest value', 'B (layout, fabrication and installation) and E (heating, cooling and process systems)', '56 together (about 43%)', 'The two largest MWAs; they include calculations, materials, valves, tests and troubleshooting'],
+                                        ['High value', 'D (steam and condensate) and A (common skills)', '40 together (about 31%)', 'Steam hazards and safety, drawings, tools and communication appear throughout the exam'],
+                                        ['Steady value', 'C (rigging) and G (commissioning)', '26 together (20%)', 'Sling angles, load calculations, flushing, pre-checks and turnover documents are very testable'],
+                                        ['Complete the set', 'F (renewable energy)', '8 (about 6%)', 'The smallest MWA, but the systems repeat the same test and troubleshooting patterns as MWA E']
+                                    ]
+                                },
+                                { type: 'callout', style: 'exam-tip', text: 'Many ideas run through every MWA: lock-out and tag-out, zero energy, test sequence, trapped air, expansion, electrolysis, isolation and documentation. Master them once in MWA A, B and E and they will earn marks in almost every other MWA.' },
+                                { type: 'callout', style: 'exam-tip', text: 'MWA E tasks all follow one pattern: install the equipment, install the piping, test, then maintain, troubleshoot and repair. If you know that pattern for hydronic systems, you already know most of it for process, hydraulic, HVACR, fuel, compressed air and medical gas systems. Study what is different in each one.' }
+                            ]
+                        },
+                        {
+                            id: 'ch35-s3',
+                            title: '35.3 Time Management',
+                            content: [
+                                { type: 'text', text: 'You have time to think, but not unlimited time. A simple plan makes sure every question gets an answer. Divide the total writing time by the number of questions to find your average time per question.' },
+                                {
+                                    type: 'table',
+                                    headers: ['Item', 'Calculation', 'Result'],
+                                    rows: [
+                                        ['Average time per question', 'Total minutes ÷ 130 questions', 'For example, 240 minutes ÷ 130 is about 1.8 minutes (about 110 seconds); use the time on your own booking'],
+                                        ['Halfway checkpoint', '65 questions should be done by half of your total time', 'If you are behind, speed up; if you are ahead, use the extra time on harder questions'],
+                                        ['Passing target', '70% of 130', '91 correct answers'],
+                                        ['Review time', 'Aim to finish the first pass with 15 to 20 per cent of your time in hand', 'Use it for skipped questions and for checking answers']
+                                    ]
+                                },
+                                {
+                                    type: 'list',
+                                    items: [
+                                        'First pass: answer every question you can quickly and move on from any question that is stuck.',
+                                        'If a question is too difficult, note its number, skip it and come back to it later.',
+                                        'Check your pace at the halfway point and adjust.',
+                                        'Short knowledge questions take less than a minute, which gives you time for calculation and scenario questions.',
+                                        'Answer every question. Eliminating options improves your odds from 25% to 33% or 50%.',
+                                        'If time remains, review your answers and make sure each one is marked on the correct line of the answer sheet.',
+                                        'Unless you know you misread the question, keep your first answer.'
+                                    ]
+                                },
+                                { type: 'callout', style: 'exam-tip', text: 'Check every so often that your question number matches the answer sheet line. One slipped line, if it is not noticed, can shift every later answer.' }
+                            ]
+                        },
+                        {
+                            id: 'ch35-s4',
+                            title: '35.4 Question Approach',
+                            content: [
+                                { type: 'text', text: 'Good exam technique can add several marks. Use the same routine on every question so it becomes automatic.' },
+                                {
+                                    type: 'table',
+                                    headers: ['Step', 'What to Do', 'Why It Helps'],
+                                    rows: [
+                                        ['1. Read the whole question', 'Read to the end before looking at the options; underline words such as NOT, ALWAYS, NEVER, FIRST, BEST and MOST LIKELY', 'One word can reverse the meaning'],
+                                        ['2. Answer before reading the options', 'Think of the answer yourself; if it is among the options it is probably correct', 'Stops you from being led by a distractor'],
+                                        ['3. Eliminate', 'Cross out options that are clearly wrong or unsafe', 'Improves your odds on every guess'],
+                                        ['4. Check the type', 'Is it recall, procedure or critical thinking?', 'Tells you whether to recall a fact, follow the steps or calculate'],
+                                        ['5. Choose the safest, most standard answer', 'The exam rewards correct, safe, code-compliant practice', 'Shortcuts and unsafe practices are usually distractors'],
+                                        ['6. Mark and move on', 'Fill in the answer completely and note any skipped number', 'Keeps your pace']
+                                    ]
+                                },
+                                {
+                                    type: 'list',
+                                    items: [
+                                        'Break long scenario questions into parts: what happened, what is the hazard and what is the correct next step.',
+                                        'For calculation questions, estimate first, then calculate. If your answer is far from your estimate, check again.',
+                                        'Safety questions: when a question asks what to do first, the answer is usually to make the situation safe (stop, isolate, lock out, confirm zero energy) before anything else.',
+                                        'Testing questions: remember the sequence of pre-check, isolate, lock out, test, document, remove the medium and reinstate.',
+                                        'Troubleshooting questions: start with the most common cause. Banging steam lines point to condensate that is not draining; a cold zone in a water system points to trapped air.',
+                                        'Where two options both look correct, choose the one that is more specific to the situation in the question.',
+                                        'Be careful with options containing words such as always or never; they are often wrong unless the rule really is absolute, as with never standing under a suspended load.'
+                                    ]
+                                },
+                                { type: 'callout', style: 'warning', text: 'On exam day bring only what is allowed. Personal bags, phones and electronic devices are usually not permitted in the exam room, and you must ask the examiner before leaving the room. Check your exam notice for the identification and documents you must bring.' }
+                            ]
+                        },
+                        {
+                            id: 'ch35-s5',
+                            title: '35.5 Calculation Toolkit',
+                            content: [
+                                { type: 'text', text: 'Calculation questions are usually procedural or critical thinking. The exam provides a list of constants and conversion factors, but you must know when and how to use them. The values below were provided by the Red Seal exam information page for this trade, or were taught as standard formulas in this course.' },
+                                {
+                                    type: 'table',
+                                    headers: ['Constant or Factor', 'Value'],
+                                    rows: [
+                                        ['Pi', 'About 3.14'],
+                                        ['Steam EDR', '1 ft² of steam EDR = 240 BTU per hour'],
+                                        ['Weight of water', '1 US gallon = 8.33 lb'],
+                                        ['Refrigeration', '1 ton = 12 000 BTU per hour'],
+                                        ['Water head pressure', '0.433 psi per foot of head'],
+                                        ['45 degree elbow travel', 'Travel = set × 1.414'],
+                                        ['Conversion factors', 'Provided with the exam for length, mass, pressure and temperature']
+                                    ]
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Calculation', 'Formula', 'Worked Example'],
+                                    rows: [
+                                        ['Circumference of a pipe', 'π × diameter', '3.14 × 100 mm = 314 mm'],
+                                        ['Offset travel (45°)', 'Set × 1.414', 'Set 300 mm: 300 × 1.414 = 424.2 mm'],
+                                        ['Offset travel (60°)', 'Set × 1.155', 'Set 300 mm: 300 × 1.155 = 346.5 mm'],
+                                        ['Cut length', 'Centre to centre − fitting allowance at each end', '1 500 − 150 − 150 = 1 200 mm'],
+                                        ['Rolling offset true set', 'Square root of (horizontal² + vertical²)', 'Horizontal 300, vertical 400: square root of 250 000 = 500 mm'],
+                                        ['Linear expansion', 'Length × coefficient × temperature change', '30 m steel line, 160 °C rise, 12 × 10⁻⁶: 30 × 0.000012 × 160 = 0.0576 m'],
+                                        ['Weight of a solid', 'Volume × density', 'Steel is about 7 850 kg per cubic metre'],
+                                        ['Sling leg tension', '(Load ÷ number of legs) × 1 ÷ sin (angle)', '2 000 kg, two legs, 45°: 1 000 × 1.414 = 1 414 kg per leg'],
+                                        ['Static head pressure', 'Height in feet × 0.433 psi', '50 ft: 50 × 0.433 = 21.65 psi'],
+                                        ['Steam EDR load', 'EDR × 240 BTU per hour', '100 ft²: 24 000 BTU per hour'],
+                                        ['Water heat load', '500 × GPM × temperature change in °F', '120 GPM, 10 °F: 600 000 BTU per hour, or 50 tons'],
+                                        ['Cooling tons', 'BTU per hour ÷ 12 000', '600 000 ÷ 12 000 = 50 tons'],
+                                        ['Water weight', 'Gallons × 8.33 lb', '500 gal: 4 165 lb'],
+                                        ['Hydraulic force', 'Pressure × area', '1 500 psi × 3.14 in²: 4 710 lb'],
+                                        ['Grade (drop)', 'Run × grade', '80 ft × 1/8 in. per ft: 10 in.'],
+                                        ['Temperature conversion', '°F = °C × 9 ÷ 5 + 32', '100 °C = 212 °F']
+                                    ]
+                                },
+                                { type: 'callout', style: 'exam-tip', text: 'Sling angle and offset questions are the most likely critical thinking calculations. Remember that flatter sling angles increase the force in each leg, and that travel is always longer than the set.' },
+                                { type: 'callout', style: 'exam-tip', text: 'Test pressure factors (such as 1.5 times design pressure for hydrostatic tests and 1.1 times for pneumatic tests) are common code values, not exam constants. If a question needs a factor, it will give it to you.' }
+                            ]
+                        },
+                        {
+                            id: 'ch35-s6',
+                            title: '35.6 Last-Minute Review of Key Points',
+                            content: [
+                                { type: 'text', text: 'Use this section in the final days before the exam. The numbers and rules below are the values taught in this course. Where codes or regulations in your jurisdiction differ, follow the code, the specification and the authority having jurisdiction.' },
+                                {
+                                    type: 'table',
+                                    headers: ['Topic', 'Key Point'],
+                                    rows: [
+                                        ['Lock-out and tag-out', 'Isolate, lock, tag, release or bleed stored energy and confirm zero energy before work; one worker, one lock'],
+                                        ['Zero energy confirmation', 'Necessary valves and drains open and clear, gauges read zero, equipment inoperable'],
+                                        ['Test sequence', 'Pre-check and punch list, choose the test and medium, assemble, lock out, isolate, test, document, remove the medium, reinstate'],
+                                        ['Hydrostatic versus pneumatic', 'Hydrostatic stores little energy and is preferred; pneumatic stores a lot and needs extra safeguards; vent air before a hydrostatic test'],
+                                        ['Elevation', 'Add 0.433 psi per foot of head at the lower point'],
+                                        ['Trapped air', 'Blocks flow and heat transfer, causes noise and corrosion; vent at high points and fill properly'],
+                                        ['Electrolysis', 'Dissimilar metals in contact with water corrode; use dielectric fittings'],
+                                        ['Expansion', 'Use loops, swing joints or expansion joints; guide and anchor the pipe'],
+                                        ['Flanges', 'Match class, face and gasket; tighten in stages in a star pattern; do not reuse critical gaskets'],
+                                        ['Valves', 'Gate for on and off, globe for throttling, ball for quick shut-off, check to prevent backflow, relief for overpressure'],
+                                        ['Suspended loads', 'No one under a suspended load; know the load, check the WLL and sling angle, inspect all rigging, use a signal person'],
+                                        ['Steam properties', 'Most steam energy is latent heat; saturated steam has the same temperature as boiling water; superheated steam is hotter at the same pressure'],
+                                        ['Steam piping', 'Pitch toward drip legs, trap low points, eccentric reducer flat side down, warm cold lines slowly to avoid water hammer'],
+                                        ['Steam traps', 'Pass air and condensate, hold back steam; cold equipment suggests a failed-closed trap, steam blowing through suggests failed open'],
+                                        ['Boiler trim', 'Safety valve, gauge, water column, low water cut-off, controls, feed and blowdown; never gag or isolate a safety valve'],
+                                        ['Hydronic piping', 'One pipe, two pipe (direct and reverse return), three pipe, four pipe, primary and secondary; reverse return self-balances'],
+                                        ['Hydraulic systems', 'Never check for leaks with a hand; accumulators hold stored energy; avoid twisted hose'],
+                                        ['HVACR', 'Braze with nitrogen flowing, pressure test with nitrogen, evacuate, hold a vacuum, then charge; never use oxygen'],
+                                        ['Fuel systems', 'Natural gas rises, propane sinks; purge before opening or filling; no open flame for leak testing'],
+                                        ['Compressed air', 'Branches off the top, drain legs at low points, only approved plastic, pneumatic tests store energy'],
+                                        ['Medical gas', 'Cleaned and capped copper, nitrogen purge when brazing, never oil near oxygen; five tests: particulate, purification, cross-connection, destructive, operational'],
+                                        ['Fire protection', 'Not common core; wet, dry, pre-action and deluge systems; maintenance belongs to sprinkler fitters'],
+                                        ['Renewable systems', 'Closed, open and DX geo-exchange loops; direct and indirect solar systems; heat recovery from refrigerant gas, steam, waste water, cooling water, HRVs and gland seals'],
+                                        ['Flushing and treatment', 'Flush to remove debris, drain through low point drains and high point vents, label medium samples and dispose according to regulations'],
+                                        ['Commissioning', 'Secure the area with permits and LOTO, fill to the high point vent, raise pressure in a controlled way, inspect, correct, balance, tag valves and mark pipes'],
+                                        ['Turnover documents', 'As-builts, weld mapping, NDT and NDE, test records, sign-off sheets, MTR, CRN and valve mapping']
+                                    ]
+                                },
+                                { type: 'callout', style: 'warning', text: 'Before the exam, confirm the current rules for your province or territory with your apprenticeship authority. This course follows the Red Seal Occupational Standard and general industry practice, and some values, such as test pressures, hour requirements and certification levels, differ by jurisdiction.' }
+                            ]
+                        },
+                        {
+                            id: 'ch35-s7',
+                            title: '35.7 Take the Full Mock Exam',
+                            content: [
+                                { type: 'text', text: 'The mock exam is a timed practice exam built to match the real one: 130 multiple-choice questions with four options each, drawn from all seven MWAs in proportion to the weighting table, with the same mix of knowledge and recall, procedural and application, and critical thinking questions. Take it when you have finished studying the chapters.' },
+                                {
+                                    type: 'list',
+                                    items: [
+                                        'Set aside the full time allowed for your exam and sit at a table with only a pencil, scrap paper and a calculator.',
+                                        'Work through the exam using the routine from section 35.4 and the pacing plan from section 35.3.',
+                                        'Do not look at the course while you work. Mark skipped questions and return to them at the end.',
+                                        'When you finish, review every wrong answer and read the explanation. Find the MWA and chapter the question belongs to and study that chapter again.',
+                                        'A score of 70% or more (91 of 130) matches the passing mark. If you score below that, study your weakest MWAs first and retake the exam after a few days.',
+                                        'Keep a short list of the topics you missed and review it the day before your real exam.'
+                                    ]
+                                },
+                                { type: 'callout', style: 'exam-tip', text: 'Treat the mock exam like the real exam: timed, quiet and with no help. A realistic practice run shows where your marks are being lost and trains your pacing, and that is worth more than reading the material again.' }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
     ]
 };
 

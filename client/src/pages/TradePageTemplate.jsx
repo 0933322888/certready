@@ -142,8 +142,6 @@ export default function TradePage({ trade }) {
                   ["Questions", String(trade.examQuestions)],
                   ["Duration", trade.examDuration],
                   ["Passing Score", `${trade.passingScore}% (${Math.ceil(trade.examQuestions * trade.passingScore / 100)} correct)`],
-                  ["Delivery", "Computer-based"],
-                  ["References", "None permitted"],
                 ].map(([k, v]) => (
                   <div key={k} className="flex justify-between items-center px-5 py-3 gap-4">
                     <span className="text-sm text-text-muted">{k}</span>

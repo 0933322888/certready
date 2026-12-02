@@ -580,6 +580,83 @@ export const TRADE_DATA = {
     courseUrl: "/trades/cook",
     practiceUrl: "/practice-tests/cook",
   },
+  // Trade-page data block for the Steamfitter/Pipefitter course (same shape as the Cook block).
+  // Paste inside the trades data object.
+  steamfitter: {
+    slug: 'steamfitter',
+    name: 'Steamfitter/Pipefitter',
+    tradeCode: '307A',
+    // Red Seal figure is the main value; Ontario figures are in the note.
+    apprenticeshipHours: 7200,
+    apprenticeshipLevels: 4,
+    apprenticeshipNote: '7,200 hours over 4 levels (Red Seal). Ontario: 9,000 hours over 3 levels.',
+    examQuestions: 130,
+    examDuration: '4 hours',
+    passingScore: 70,
+    examFormat: 'Multiple choice, 4 options, 1 correct answer',
+    questionTypes: {
+      knowledgeRecall: '35 to 45%',
+      proceduralApplication: '45 to 55%',
+      criticalThinking: 'Less than 10%'
+    },
+    overviewShort:
+      "Layout, fabricate, install, test and commission steam, hydronic, process, fuel, compressed air and other piping systems safely in industrial, commercial and institutional settings across Canada.",
+    overview:
+      "The Steamfitter/Pipefitter Red Seal exam certifies your ability to install, test, maintain and commission piping systems safely and to code. It covers common occupational skills and safety, layout, fabrication and piping installation, rigging and hoisting, low and high pressure steam and condensate systems, heating, cooling and process piping systems, renewable energy systems, and commissioning, start-up and turnover. Earning a Red Seal supports interprovincial mobility and demonstrates national-level trade competency.",
+    mwas: [
+      { id: "A", title: "Performs Common Occupational Skills", weight: 12.3, items: ["Applies safety practices, lock-out and workplace procedures", "Selects, uses and maintains tools and equipment", "Interprets drawings, plans and specifications and prepares templates", "Handles materials, controls quality and communicates on the job"] },
+      { id: "B", title: "Performs Layout, Fabrication and Piping Installation", weight: 22.3, items: ["Measures, lays out and calculates offsets", "Fabricates piping components and installs supports, hangers and anchors", "Installs copper, plastic, carbon steel, stainless steel and specialty piping", "Installs and maintains valves and heat tracing systems"] },
+      { id: "C", title: "Performs Rigging, Hoisting, Lifting and Positioning", weight: 11.5, items: ["Determines the load and plans the lift", "Selects and inspects rigging equipment", "Calculates sling angles and working load limits", "Performs common, complex and critical lifts"] },
+      { id: "D", title: "Installs, Tests, Maintains and Repairs Low and High Pressure Steam and Condensate Systems", weight: 18.5, items: ["Applies steam fundamentals and identifies system types", "Installs steam and condensate equipment", "Installs steam and condensate piping", "Tests, maintains, troubleshoots and repairs steam systems"] },
+      { id: "E", title: "Installs, Tests, Maintains and Repairs Heating, Cooling and Process Piping Systems", weight: 20.8, items: ["Installs hydronic heating and cooling and process piping systems", "Works on water and waste treatment, hydraulic and HVACR systems", "Works on fuel, compressed air and medical gas systems", "Works on fire protection systems and tests, maintains and repairs systems"] },
+      { id: "F", title: "Installs and Maintains Renewable Energy Systems", weight: 6.2, items: ["Installs and maintains geo-exchange and geothermal systems", "Installs and maintains solar heating systems", "Installs and maintains heat recovery systems", "Tests and troubleshoots renewable energy systems"] },
+      { id: "G", title: "Performs Commissioning, Start-Up and Turnover", weight: 8.5, items: ["Flushes and chemically treats systems", "Pre-checks the system and commissioning equipment", "Starts up and commissions systems", "Completes documentation and turns the system over"] },
+    ],
+
+    difficultyRating: 4,
+    challengePoints: [
+      { icon: "📐", heading: "Layout and offset calculations", body: "Travel, set, rolling offsets and fitting take-out are tested as short calculation questions, and small arithmetic slips cost full marks." },
+      { icon: "🏗️", heading: "Sling angles and load limits", body: "Rigging questions ask you to work out sling tension, working load limits and load weight, and the angle of the sling changes the answer." },
+      { icon: "♨️", heading: "Many system types", body: "Steam, hydronic, hydraulic, HVACR, fuel, compressed air and medical gas systems each have their own materials, components and test rules, and they are easy to mix up." },
+      { icon: "🔒", heading: "Testing and lock-out sequences", body: "Zero energy confirmation, test pressures, elevation effects and the order of pre-check, isolate, test and reinstate appear across several MWAs." },
+      { icon: "🔧", heading: "Steam traps, pitch and water hammer", body: "Trap types, failure symptoms, drip legs and correct pitch are common scenario questions in the steam and condensate MWA." },
+      { icon: "🧰", heading: "Wide range of materials and joints", body: "Copper, carbon steel, stainless steel, plastic, fibreglass and HDPE each have different joining methods, supports and expansion behaviour." },
+    ],
+    studyTips: [
+      { icon: "📐", tip: "Drill the core calculations", body: "Practise offsets, travel, sling angles, thermal expansion and heat load until you can do them quickly with the provided constants." },
+      { icon: "🔒", tip: "Learn one test sequence", body: "Pre-check, isolate, lock out, confirm zero energy, test, document and reinstate. Apply the same order to every system." },
+      { icon: "♨️", tip: "Know steam basics cold", body: "Traps, pitch, drip legs, water hammer, boiler trim and condensate return come up often in MWA D scenarios." },
+      { icon: "🔧", tip: "Give extra time to MWA B and E", body: "Layout, fabrication and installation plus heating, cooling and process piping make up about 43% of the exam." },
+      { icon: "🗂️", tip: "Compare systems side by side", body: "Build a simple table of materials, joints, test methods and common faults for each system type to avoid mixing them up." },
+      { icon: "⏲️", tip: "Run full timed sets", body: "Train for 130 questions in a single sitting to build pace and focus endurance." },
+    ],
+
+
+
+    sampleQuestions: [
+      {
+        question: 'A line must be offset 300 mm using two 45-degree elbows. What is the travel (centre to centre of the diagonal section)?',
+        options: ['300.0 mm', '346.5 mm', '424.2 mm', '600.0 mm'],
+        correctIndex: 2,
+        explanation: 'Travel for a 45-degree offset is the set multiplied by 1.414: 300 x 1.414 = 424.2 mm.'
+      },
+      {
+        question: 'A steam heat exchanger is cold and its condensate piping is backed up with water. Which cause is most likely?',
+        options: ['Steam trap failed open', 'Steam trap failed closed or strainer plugged', 'Safety valve set too high', 'Pitch of the main is too steep'],
+        correctIndex: 1,
+        explanation: 'A trap that has failed closed, or a plugged strainer, holds condensate back, so the exchanger fills with water and cools. A trap failed open would blow steam through.'
+      },
+      {
+        question: 'Which step must be completed before work begins on an isolated piping system?',
+        options: ['Confirm the zero energy state', 'Remove the lock and tag', 'Raise pressure to the test value', 'Open the relief valve to atmosphere'],
+        correctIndex: 0,
+        explanation: 'After lock-out and isolation, zero energy must be confirmed: valves and drains open and clear, gauges at zero and equipment inoperable.'
+      }
+    ],
+    courseSlug: 'steamfitter-307a',
+    courseUrl: '/trades/steamfitter',
+    practiceUrl: '/practice-tests/steamfitter'
+  },
 };
 
 /** Get trade guide data by slug, or null if not found */
@@ -669,7 +746,7 @@ export const ALL_TRADES = [
   { name: "Roofer", code: "403B", slug: "roofer", live: false },
   { name: "Sheet Metal Worker", code: "308A", slug: "sheet-metal-worker", live: false },
   { name: "Sprinkler Fitter", code: "443B", slug: "sprinkler-fitter", live: false },
-  { name: "Steamfitter / Pipefitter", code: "307A", slug: "steamfitter-pipefitter", live: false },
+  { name: "Steamfitter / Pipefitter", code: "307A", slug: "steamfitter", live: true },
   { name: "Tilesetter", code: "456B", slug: "tilesetter", live: false },
   { name: "Tool and Die Maker", code: "430B", slug: "tool-die-maker", live: false },
   { name: "Tower Crane Operator", code: "339B", slug: "tower-crane-operator", live: false },

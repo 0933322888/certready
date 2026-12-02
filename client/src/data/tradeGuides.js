@@ -572,6 +572,76 @@ export const tradeGuides = [
       },
     ],
   },
+  {
+    slug: 'steamfitter',
+    courseSlug: 'steamfitter-307a',
+    tradeName: 'Steamfitter/Pipefitter',
+    tradeCode: '307A',
+    examQuestions: 130,
+    passMark: 70,
+    apprenticeshipHours: 7200,
+    apprenticeshipLevels: 4,
+    examWeighting: [
+      { area: 'Common Occupational Skills (MWA A)', percent: 12 },
+      { area: 'Layout, Fabrication and Piping Installation (MWA B)', percent: 22 },
+      { area: 'Rigging, Hoisting, Lifting and Positioning (MWA C)', percent: 12 },
+      { area: 'Low and High Pressure Steam and Condensate Systems (MWA D)', percent: 19 },
+      { area: 'Heating, Cooling and Process Piping Systems (MWA E)', percent: 21 },
+      { area: 'Renewable Energy Systems (MWA F)', percent: 6 },
+      { area: 'Commissioning, Start-up and Turnover (MWA G)', percent: 9 },
+    ],
+    faqs: [
+      {
+        question: 'How many questions are on the Red Seal Steamfitter/Pipefitter exam?',
+        answer: 'The Red Seal Steamfitter/Pipefitter interprovincial exam contains 130 multiple-choice questions. A minimum score of 70% is required to pass.',
+      },
+
+      {
+        question: 'How long is the Steamfitter/Pipefitter apprenticeship?',
+        answer: 'The Red Seal standard for the Steamfitter/Pipefitter trade is 7,200 total hours of combined on-the-job and in-school training across 4 levels. In Ontario the program is 9,000 hours across 3 levels.',
+      },
+      {
+        question: 'Do I need to memorize formulas for the Steamfitter/Pipefitter exam?',
+        answer: 'Some formulas and constants are provided with the exam, but you must know how and when to use them. Focus on offset and travel calculations, pipe cut lengths, thermal expansion, sling angles and load weight, steam and heat load calculations (EDR and BTU per hour), and static head pressure for testing.',
+      },
+    ],
+    topStudyTips: [
+      'Spend the most time on layout, fabrication and piping installation, and on heating, cooling and process piping systems',
+      'Learn the test sequence once (pre-check, isolate, lock out, test, document, reinstate) and apply it to every system',
+      'Practise offset, sling angle, expansion and heat load calculations until they feel automatic',
+      'Know steam basics: traps, pitch, drip legs, water hammer, boiler trim and condensate return',
+      'Run timed practice to build pace for 130 questions',
+      'Review incorrect answers to strengthen knowledge and improve problem-solving skills',
+    ],
+    practiceContent: {
+      overviewHeading: 'What to Expect on the Steamfitter/Pipefitter Red Seal Exam',
+      overviewBody: 'The Red Seal Steamfitter/Pipefitter (307A) exam is a multiple-choice examination based on the trade Red Seal Occupational Standard. It tests safety and common skills, layout and piping installation, rigging and hoisting, steam and condensate systems, heating, cooling and process piping, renewable energy systems, and commissioning, along with practical piping calculations. Practising exam-style questions is one of the most effective ways to get comfortable with how questions are worded before exam day.',
+      topicsHeading: 'Topics Covered in Our Steamfitter/Pipefitter Practice Questions',
+      topicsIntro: 'Our practice questions mirror the Red Seal weighting for Steamfitter/Pipefitters, so you spend your study time where it matters most:',
+      prepareHeading: 'How to Prepare for the Steamfitter/Pipefitter Certification Exam',
+      prepareBody: 'Start with the official Red Seal Occupational Standard for Steamfitter/Pipefitters, review safety, lock-out and testing procedures, and practise offset, sling angle and heat load calculations. Then test yourself with exam-style practice questions to find and close knowledge gaps. The full CertReady Steamfitter/Pipefitter course adds chapter-by-chapter study material, 300 practice questions, and a timed mock exam.',
+      courseLink: 'Explore the full Steamfitter/Pipefitter course →',
+    },
+    practiceFaqs: [
+      {
+        question: 'What topics are covered on the Steamfitter/Pipefitter Red Seal exam?',
+        answer: 'The Steamfitter/Pipefitter Red Seal exam covers common occupational skills, layout, fabrication and piping installation, rigging, hoisting and lifting, low and high pressure steam and condensate systems, heating, cooling and process piping systems, renewable energy systems, and commissioning, start-up and turnover. Layout, fabrication and piping installation, and heating, cooling and process piping systems carry the highest weighting.',
+      },
+      {
+        question: 'How should I prepare for the Steamfitter/Pipefitter certification exam?',
+        answer: 'Review the official Red Seal Occupational Standard for Steamfitter/Pipefitters, study safety, lock-out and pressure testing procedures, practise offset, sling angle and heat load calculations, and test yourself with exam-style practice questions to find and close knowledge gaps.',
+      },
+      {
+        question: 'Are practice questions useful for Red Seal exam preparation?',
+        answer: 'Yes. Working through exam-style questions helps you get comfortable with how questions are worded, strengthens recall under time pressure, and shows you which topic areas need more review before exam day.',
+      },
+      {
+        question: 'Can I use practice tests to identify knowledge gaps?',
+        answer: 'Absolutely. Topic-by-topic feedback shows where your answers are weak, so you can focus your remaining study time on the areas that will move your score the most.',
+      },
+    ],
+  },
+  
 ];
 
 export function getGuideBySlug(slug) {

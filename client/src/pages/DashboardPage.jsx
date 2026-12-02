@@ -249,30 +249,47 @@ export default function DashboardPage() {
               {selectedPlan.items?.map((item) => (
                 <li
                   key={item.id}
-                  className={`flex items-center gap-3 rounded-lg border border-border px-4 py-3 ${
-                    item.completed ? 'bg-success/10 border-success/30' : 'bg-surface-2'
+                  className={`rounded-lg border px-4 py-3 ${
+                    item.completed ? 'bg-success/10 border-success/30' : 'bg-surface-2 border-border'
                   }`}
                 >
-                  <button
-                    type="button"
-                    onClick={() => handleToggleItem(selectedPlan._id, item.id)}
-                    disabled={togglingId === item.id}
-                    className="flex-shrink-0 w-6 h-6 rounded border-2 border-border flex items-center justify-center hover:border-accent focus:ring-2 focus:ring-accent focus:ring-offset-2 disabled:opacity-50"
-                    aria-label={t('dashboard.studyPlan.markComplete')}
-                  >
-                    {item.completed && (
-                      <span className="text-success font-bold" aria-hidden>✓</span>
-                    )}
-                  </button>
-                  <span className={`flex-1 ${item.completed ? 'line-through text-text-muted' : 'text-text-primary'}`}>
-                    {item.label}
-                  </span>
-                  {item.startDate && (
-                    <span className="text-sm text-text-muted">
-                      {formatDate(item.startDate)}
-                      {item.periodType === 'week' && item.endDate && ` – ${formatDate(item.endDate)}`}
-                    </span>
-                  )}
+                  <div className="flex items-start gap-3">
+                    <button
+                      type="button"
+                      onClick={() => handleToggleItem(selectedPlan._id, item.id)}
+                      disabled={togglingId === item.id}
+                      className="mt-0.5 flex-shrink-0 w-6 h-6 rounded border-2 border-border flex items-center justify-center hover:border-accent focus:ring-2 focus:ring-accent focus:ring-offset-2 disabled:opacity-50"
+                      aria-label={t('dashboard.studyPlan.markComplete')}
+                    >
+                      {item.completed && (
+                        <span className="text-success font-bold" aria-hidden>✓</span>
+                      )}
+                    </button>
+                    <div className="min-w-0 flex-1">
+                      <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+                        <span className={`font-medium ${item.completed ? 'line-through text-text-muted' : 'text-text-primary'}`}>
+                          {item.periodType === 'day'
+                            ? t('dashboard.studyPlan.dayLabel', { day: item.periodIndex })
+                            : t('dashboard.studyPlan.weekLabel', { week: item.periodIndex })}
+                        </span>
+                        {item.startDate && (
+                          <span className="text-sm text-text-muted">
+                            {formatDate(item.startDate)}
+                            {item.periodType === 'week' && item.endDate && ` – ${formatDate(item.endDate)}`}
+                          </span>
+                        )}
+                      </div>
+                      {item.chapterTitles?.length > 0 ? (
+                        <p className={`mt-1 text-sm ${item.completed ? 'text-text-muted' : 'text-text-primary'}`}>
+                          {item.chapterTitles.join(' · ')}
+                        </p>
+                      ) : (
+                        <p className="mt-1 text-sm text-text-muted">
+                          {t('dashboard.studyPlan.reviewAndPractice')}
+                        </p>
+                      )}
+                    </div>
+                  </div>
                 </li>
               ))}
             </ul>
