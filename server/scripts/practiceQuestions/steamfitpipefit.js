@@ -15,7 +15,7 @@
 
 // NOTE: tradeSlug is the URL trade slug used for guides and practice endpoints.
 // It is distinct from the course slug (steamfitter-307a). Change it here if needed.
-const TRADE_SLUG = 'steamfitpipefit';
+const TRADE_SLUG = 'steamfitter';
 
 export const steamfitQuestionsSet1 = [
 
