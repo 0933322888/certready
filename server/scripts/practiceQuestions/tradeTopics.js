@@ -52,6 +52,16 @@ export const TRADE_TOPICS = {
     { id: 'C', title: 'Performs Thermal Cutting and Gouging Activities' },
     { id: 'D', title: 'Performs Welding Activities' },
   ],
+  machinist: [
+    { id: 'A', title: 'Common Occupational Skills' },
+    { id: 'B', title: 'Performs Benchwork' },
+    { id: 'C', title: 'Machines Using Power Saws' },
+    { id: 'D', title: 'Machines Using Drill Presses' },
+    { id: 'E', title: 'Machines Using Conventional Lathes' },
+    { id: 'F', title: 'Machines Using Conventional Milling Machines' },
+    { id: 'G', title: 'Machines Using Precision Grinding Machines' },
+    { id: 'H', title: 'Machines Using CNC Machines' },
+  ],
 };
 
 export function getTopicLabel(tradeSlug, topicId) {

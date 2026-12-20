@@ -13,6 +13,7 @@ import welderCourseData from './welderCourse';
 import autoservtechCourseData from './autoservtechCourse';
 import cookCourseData from './cookCourse';
 import steamfitterCourseData from './steamfitterCourse';
+import machinistCourse from './machinistCourse';
 
 const coursesByLang = {
   en: {
@@ -25,6 +26,7 @@ const coursesByLang = {
     'welder-456a': welderCourseData,
     'cook-415a': cookCourseData,
     'steamfitter-307a': steamfitterCourseData,
+    'machinist-429a': machinistCourse,
   },
   fr: {
     'hairstylist-332a': hairstylistCourseFr,
@@ -36,6 +38,7 @@ const coursesByLang = {
     'welder-456a': welderCourseData,
     'cook-415a': cookCourseData,
     'steamfitter-307a': steamfitterCourseData,
+    'machinist-429a': machinistCourse,
   },
   ru: {
     'hairstylist-332a': hairstylistCourseRU,
@@ -51,7 +54,7 @@ const coursesByLang = {
 };
 
 /** All course slugs available for purchase (single source of truth) */
-export const COURSE_SLUGS = ['hairstylist-332a', 'plumber-306a', 'autoservtech-310s', 'carpenter-403a', 'construction-electrician-309a', 'refrigeration-air-conditioning-mechanic-313a', 'welder-456a', 'cook-415a', 'steamfitter-307a'];
+export const COURSE_SLUGS = ['hairstylist-332a', 'plumber-306a', 'autoservtech-310s', 'carpenter-403a', 'construction-electrician-309a', 'refrigeration-air-conditioning-mechanic-313a', 'welder-456a', 'cook-415a', 'steamfitter-307a', 'machinist-429a'];
 
 /**
  * Get course data for a given slug and language.

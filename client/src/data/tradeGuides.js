@@ -641,7 +641,105 @@ export const tradeGuides = [
       },
     ],
   },
-  
+  {
+    slug: "machinist",
+    name: "Machinist",
+    tradeCode: "72100 (429A)",
+    apprenticeshipHours: 7200,
+    examQuestions: 135,
+    examDuration: "4 hours",
+    passingScore: 70,
+    examWeighting: [
+      { area: 'Common Occupational Skills (MWA A)', percent: 10 },
+      { area: 'Benchwork (MWA B)', percent: 8 },
+      { area: 'Power Saws (MWA C)', percent: 6 },
+      { area: 'Drill Presses (MWA D)', percent: 7 },
+      { area: 'Conventional Lathes (MWA E)', percent: 21 },
+      { area: 'Conventional Milling Machines (MWA F)', percent: 21 },
+      { area: 'Precision Grinding Machines (MWA G)', percent: 8 },
+      { area: 'CNC Machines (MWA H)', percent: 20 },
+    ],
+    overviewShort:
+      "Set up and operate lathes, milling machines, drill presses, saws, grinders and CNC machines to make precise metal parts and tools in machine shops across Canada.",
+    overview:
+      "The Machinist Red Seal exam certifies your ability to produce accurate parts safely and efficiently. It covers common occupational skills such as safety, drawings and measurement, benchwork, power saws, drill presses, conventional lathes, conventional milling machines, precision grinding machines, and CNC programming, setup and operation. Earning a Red Seal supports interprovincial mobility and demonstrates national-level trade competency.",
+    mwas: [
+      { id: "A", title: "Performs Common Occupational Skills", weight: 9.6, items: ["Maintains safe work practices and uses tools and equipment", "Interprets drawings and uses measuring and layout tools", "Organizes work, communicates and mentors others", "Processes workpiece material and maintains tooling and inspection equipment"] },
+      { id: "B", title: "Performs Benchwork", weight: 8.1, items: ["Lays out, saws and files workpieces", "Makes holes, cuts threads and installs thread inserts", "Broaches, presses, forms and finishes components", "Refurbishes components"] },
+      { id: "C", title: "Machines Using Power Saws", weight: 5.9, items: ["Selects and plans sawing operations", "Sets up the saw and installs blades", "Sets speeds and feeds and secures the workpiece", "Operates the saw for straight, angle and irregular cuts"] },
+      { id: "D", title: "Machines Using Drill Presses", weight: 6.7, items: ["Selects and plans drilling operations", "Calculates speeds and feeds", "Sets up work holding and tooling", "Drills, countersinks, counterbores, taps and finishes holes"] },
+      { id: "E", title: "Machines Using Conventional Lathes", weight: 20.7, items: ["Selects and plans lathe operations", "Sets up work holding, tooling and accessories", "Sets speeds and feeds for each operation", "Faces, turns, drills, bores, threads and forms workpieces"] },
+      { id: "F", title: "Machines Using Conventional Milling Machines", weight: 20.7, items: ["Selects and plans milling operations", "Sets up work holding, cutters and accessories", "Sets speeds and feeds for each operation", "Machines surfaces, profiles, pockets, holes and indexed features"] },
+      { id: "G", title: "Machines Using Precision Grinding Machines", weight: 8.1, items: ["Selects and plans grinding operations", "Selects, mounts, balances and dresses grinding wheels", "Sets up work holding and sets speeds and feeds", "Grinds flat surfaces, profiles, cylindrical work and cutting tools"] },
+      { id: "H", title: "Machines Using CNC Machines", weight: 20, items: ["Programs with G-code, M-code and CAD/CAM", "Transfers, verifies and optimizes programs", "Sets up work holding, tools and work and tool offsets", "Operates the machine, adjusts offsets and troubleshoots faults"] },
+    ],
+    difficultyRating: 4,
+    difficultyNote:
+      "The Machinist exam is calculation and decision heavy. Critical thinking questions make up 25 to 35% of the exam, and three MWAs (lathes, milling machines and CNC machines) carry about 61% of the questions. Expect speeds and feeds, taper and thread calculations, and troubleshooting scenarios in which you must find the cause of a bad part.",
+    challengePoints: [
+      { icon: "📐", heading: "Heavy on calculations", body: "Speeds and feeds, taper per foot, sine bar heights, thread depths, tap drill sizes and indexing are tested as multi-step problems, with pi given as 3.1416." },
+      { icon: "🧠", heading: "Critical thinking is 25 to 35%", body: "Many questions give a symptom, such as taper, chatter or a size error, and ask for the most likely cause and the correct fix." },
+      { icon: "🖥️", heading: "CNC carries 27 questions", body: "You need to read G-code and M-code, understand work and tool offsets, and know how to prove a first run and correct sizes with wear offsets." },
+      { icon: "⏱️", heading: "135 questions in 4 hours", body: "About 107 seconds per question means pacing matters, especially on calculation and scenario questions." },
+    ],
+    sampleQuestions: [
+      { question: "What spindle speed should be used to turn 2 inch diameter steel at a cutting speed of 100 ft/min?", options: ["Approximately 95 RPM", "Approximately 191 RPM", "Approximately 382 RPM", "Approximately 764 RPM"], correct: 1, explanation: "RPM = cutting speed × 3.82 ÷ diameter = 100 × 3.82 ÷ 2 = 191 RPM. 382 RPM forgets to divide by the diameter.", mwa: "E" },
+      { question: "A shaft diameter has a tolerance of 1.250 inch plus or minus 0.002 inch. Which measured size is within tolerance?", options: ["1.247 inch", "1.2475 inch", "1.249 inch", "1.253 inch"], correct: 2, explanation: "The limits are 1.248 and 1.252 inch, so only 1.249 inch is acceptable. The other sizes fall outside the limits.", mwa: "A" },
+      { question: "A CNC milled slot measures 0.998 inch where 1.000 inch is required. Which correction is appropriate?", options: ["Increase the D radius offset by 0.001", "Decrease the D radius offset by 0.001", "Increase the spindle speed", "Change the Z work offset"], correct: 1, explanation: "Each wall is 0.001 too close to the slot centre. Decreasing the D offset moves the tool centre closer to each wall, so more material is removed on each side.", mwa: "H" },
+    ],
+    topStudyTips: [
+      'Spend the most time on conventional lathes, conventional milling machines and CNC machines, which together carry about 61% of the exam',
+      'Practise speed, feed, taper, sine bar and thread calculations until they feel automatic',
+      'Learn the likely causes of common defects such as taper, chatter, burn marks and oversize parts',
+      'Know CNC basics: axes, work and tool offsets, G-code and M-code, and how to prove a first run',
+      'Run timed practice to build pace for 135 questions in 4 hours',
+      'Review incorrect answers to strengthen knowledge and improve problem-solving skills',
+    ],
+    faqs: [
+      {
+        question: 'How many questions are on the Red Seal Machinist exam?',
+        answer: 'The Red Seal Machinist interprovincial exam contains 135 multiple-choice questions. A minimum score of 70% is required to pass.',
+      },
+      {
+        question: 'How long is the Machinist apprenticeship?',
+        answer: 'The Red Seal standard for the Machinist trade is 7,200 total hours of combined on-the-job and in-school training across 4 levels. Confirm the exact Ontario hours and levels for trade 429A with Skilled Trades Ontario.',
+      },
+      {
+        question: 'Do I need to memorize formulas for the Machinist exam?',
+        answer: 'A list of formulas and the value of pi (3.1416) are provided with the exam, but you must know how and when to use them. Focus on spindle speed and feed rate, cutting time, taper per foot and taper angle, sine bar heights, thread and tap drill calculations, and indexing.',
+      },
+    ],
+    courseSlug: "machinist-429a",
+    courseUrl: "/trades/machinist",
+    practiceContent: {
+      overviewHeading: 'What to Expect on the Machinist Red Seal Exam',
+      overviewBody: 'The Red Seal Machinist (429A) exam is a multiple-choice examination based on the trade Red Seal Occupational Standard. It tests safety and common skills, benchwork, power saws, drill presses, conventional lathes and milling machines, precision grinding, and CNC programming, setup and operation, along with practical machining calculations. Practice questions that mirror this format help you get used to the wording, the calculations and the critical thinking scenarios before exam day.',
+      topicsHeading: 'Topics Covered in Our Machinist Practice Questions',
+      topicsIntro: 'Our practice questions mirror the Red Seal weighting for Machinists, so you spend your study time where it matters most:',
+      prepareHeading: 'How to Prepare for the Machinist Certification Exam',
+      prepareBody: 'Start with the official Red Seal Occupational Standard for Machinists, review safety, measurement and print reading, and practise speed, feed, taper and thread calculations. Then test yourself with exam-style practice questions to find and close knowledge gaps. The full CertReady Machinist course adds chapter-by-chapter study material, practice questions and a timed mock exam.',
+      courseLink: 'Explore the full Machinist course →',
+    },
+    practiceFaqs: [
+      {
+        question: 'What topics are covered on the Machinist Red Seal exam?',
+        answer: 'The Machinist Red Seal exam covers common occupational skills, benchwork, power saws, drill presses, conventional lathes, conventional milling machines, precision grinding machines, and CNC machines. Conventional lathes, conventional milling machines and CNC machines carry the most questions.',
+      },
+      {
+        question: 'How should I prepare for the Machinist certification exam?',
+        answer: 'Review the official Red Seal Occupational Standard for Machinists, study safety, measurement and setup procedures, practise speed, feed, taper and thread calculations, and test yourself with exam-style practice questions to find and close knowledge gaps.',
+      },
+      {
+        question: 'Are practice questions useful for Red Seal exam preparation?',
+        answer: 'Yes. Working through exam-style questions helps you get comfortable with how questions are worded, strengthens recall under time pressure, and shows you which topic areas need more review before exam day.',
+      },
+      {
+        question: 'Can I use practice tests to identify knowledge gaps?',
+        answer: 'Absolutely. Topic-by-topic feedback shows where your answers are weak, so you can focus your remaining study time on the areas that will move your score the most.',
+      },
+    ],
+  }
+
 ];
 
 export function getGuideBySlug(slug) {

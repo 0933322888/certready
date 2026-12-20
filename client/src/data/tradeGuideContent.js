@@ -3,6 +3,8 @@
  * Add one object per trade that has a live guide. Keeps TradePageTemplate lean.
  */
 
+import { TransWithoutContext } from "react-i18next";
+
 export const TRADE_DATA = {
   "construction-electrician": {
     slug: "construction-electrician",
@@ -657,6 +659,52 @@ export const TRADE_DATA = {
     courseUrl: '/trades/steamfitter',
     practiceUrl: '/practice-tests/steamfitter'
   },
+  machinist: {
+    slug: "machinist",
+    name: "Machinist",
+    tradeCode: "72100 (429A)",
+    apprenticeshipHours: 7200,
+    examQuestions: 135,
+    examDuration: "4 hours",
+    passingScore: 70,
+    overviewShort:
+      "Set up and operate lathes, milling machines, drill presses, saws, grinders and CNC machines to make precise metal parts and tools in machine shops across Canada.",
+    overview:
+      "The Machinist Red Seal exam certifies your ability to produce accurate parts safely and efficiently. It covers common occupational skills such as safety, drawings and measurement, benchwork, power saws, drill presses, conventional lathes, conventional milling machines, precision grinding machines, and CNC programming, setup and operation. Earning a Red Seal supports interprovincial mobility and demonstrates national-level trade competency.",
+    mwas: [
+      { id: "A", title: "Performs Common Occupational Skills", weight: 9.6, items: ["Maintains safe work practices and uses tools and equipment", "Interprets drawings and uses measuring and layout tools", "Organizes work, communicates and mentors others", "Processes workpiece material and maintains tooling and inspection equipment"] },
+      { id: "B", title: "Performs Benchwork", weight: 8.1, items: ["Lays out, saws and files workpieces", "Makes holes, cuts threads and installs thread inserts", "Broaches, presses, forms and finishes components", "Refurbishes components"] },
+      { id: "C", title: "Machines Using Power Saws", weight: 5.9, items: ["Selects and plans sawing operations", "Sets up the saw and installs blades", "Sets speeds and feeds and secures the workpiece", "Operates the saw for straight, angle and irregular cuts"] },
+      { id: "D", title: "Machines Using Drill Presses", weight: 6.7, items: ["Selects and plans drilling operations", "Calculates speeds and feeds", "Sets up work holding and tooling", "Drills, countersinks, counterbores, taps and finishes holes"] },
+      { id: "E", title: "Machines Using Conventional Lathes", weight: 20.7, items: ["Selects and plans lathe operations", "Sets up work holding, tooling and accessories", "Sets speeds and feeds for each operation", "Faces, turns, drills, bores, threads and forms workpieces"] },
+      { id: "F", title: "Machines Using Conventional Milling Machines", weight: 20.7, items: ["Selects and plans milling operations", "Sets up work holding, cutters and accessories", "Sets speeds and feeds for each operation", "Machines surfaces, profiles, pockets, holes and indexed features"] },
+      { id: "G", title: "Machines Using Precision Grinding Machines", weight: 8.1, items: ["Selects and plans grinding operations", "Selects, mounts, balances and dresses grinding wheels", "Sets up work holding and sets speeds and feeds", "Grinds flat surfaces, profiles, cylindrical work and cutting tools"] },
+      { id: "H", title: "Machines Using CNC Machines", weight: 20, items: ["Programs with G-code, M-code and CAD/CAM", "Transfers, verifies and optimizes programs", "Sets up work holding, tools and work and tool offsets", "Operates the machine, adjusts offsets and troubleshoots faults"] },
+    ],
+    difficultyRating: 4,
+    difficultyNote:
+      "The Machinist exam is calculation and decision heavy. Critical thinking questions make up 25 to 35% of the exam, and three MWAs (lathes, milling machines and CNC machines) carry about 61% of the questions. Expect speeds and feeds, taper and thread calculations, and troubleshooting scenarios in which you must find the cause of a bad part.",
+    challengePoints: [
+      { icon: "📐", heading: "Heavy on calculations", body: "Speeds and feeds, taper per foot, sine bar heights, thread depths, tap drill sizes and indexing are tested as multi-step problems, with pi given as 3.1416." },
+      { icon: "🧠", heading: "Critical thinking is 25 to 35%", body: "Many questions give a symptom, such as taper, chatter or a size error, and ask for the most likely cause and the correct fix." },
+      { icon: "🖥️", heading: "CNC carries 27 questions", body: "You need to read G-code and M-code, understand work and tool offsets, and know how to prove a first run and correct sizes with wear offsets." },
+      { icon: "⏱️", heading: "135 questions in 4 hours", body: "About 107 seconds per question means pacing matters, especially on calculation and scenario questions." },
+    ],
+    sampleQuestions: [
+      { question: "What spindle speed should be used to turn 2 inch diameter steel at a cutting speed of 100 ft/min?", options: ["Approximately 95 RPM", "Approximately 191 RPM", "Approximately 382 RPM", "Approximately 764 RPM"], correct: 1, explanation: "RPM = cutting speed × 3.82 ÷ diameter = 100 × 3.82 ÷ 2 = 191 RPM. 382 RPM forgets to divide by the diameter.", mwa: "E" },
+      { question: "A shaft diameter has a tolerance of 1.250 inch plus or minus 0.002 inch. Which measured size is within tolerance?", options: ["1.247 inch", "1.2475 inch", "1.249 inch", "1.253 inch"], correct: 2, explanation: "The limits are 1.248 and 1.252 inch, so only 1.249 inch is acceptable. The other sizes fall outside the limits.", mwa: "A" },
+      { question: "A CNC milled slot measures 0.998 inch where 1.000 inch is required. Which correction is appropriate?", options: ["Increase the D radius offset by 0.001", "Decrease the D radius offset by 0.001", "Increase the spindle speed", "Change the Z work offset"], correct: 1, explanation: "Each wall is 0.001 too close to the slot centre. Decreasing the D offset moves the tool centre closer to each wall, so more material is removed on each side.", mwa: "H" },
+    ],
+    studyTips: [
+      { icon: "🧮", tip: "Drill the core formulas", body: "Practise RPM, feed rate, taper per foot, sine bar height, tap drill size and indexing until you can do them quickly." },
+      { icon: "🎯", tip: "Focus on MWA E, F and H", body: "Lathes, milling machines and CNC machines together make up about 61% of the exam, or 83 of 135 questions." },
+      { icon: "🔍", tip: "Practise cause and effect", body: "For every defect, such as taper, chatter, burn marks or oversize parts, know the likely causes and the correct adjustments." },
+      { icon: "⏲️", tip: "Run full timed sets", body: "Train for 135 questions in a single sitting to build pace and focus endurance." },
+    ],
+    courseSlug: "machinist-429a",
+    courseUrl: "/trades/machinist",
+    practiceUrl: "/practice-tests/machinist",
+  }
 };
 
 /** Get trade guide data by slug, or null if not found */
@@ -732,7 +780,7 @@ export const ALL_TRADES = [
   { name: "Ironworker (Structural/Ornamental)", code: "420C", slug: "ironworker-structural-ornamental", live: false },
   { name: "Landscape Horticulturist", code: "334A", slug: "landscape-horticulturist", live: false },
   { name: "Lather (Interior Systems Mechanic)", code: "455A", slug: "lather-interior-systems-mechanic", live: false },
-  { name: "Machinist", code: "429A", slug: "machinist", live: false },
+  { name: "Machinist", code: "429A", slug: "machinist", live: true },
   { name: "Metal Fabricator (Fitter)", code: "430A", slug: "metal-fabricator-fitter", live: false },
   { name: "Mobile Crane Operator", code: "339A", slug: "mobile-crane-operator", live: false },
   { name: "Motorcycle Technician", code: "310G", slug: "motorcycle-technician", live: false },

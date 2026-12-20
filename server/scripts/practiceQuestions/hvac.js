@@ -1,3451 +1,6407 @@
-/**
- * Practice questions for refrigeration & air conditioning mechanic.
- * Edit this file to add or change questions; run seedPracticeQuestions.js to seed the DB.
- */
+// Practice questions for refrigeration & air conditioning mechanic (313A), Set 1 of 2.
+// Edit this file to add or change questions; run seedPracticeQuestions.js to seed the DB.
 
 export default [
   {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-a-safety',
-    topicLabel: 'MWA A — Safety and Healthy Workplace',
-    question: 'A mechanic is working on a rooftop and must drill through a metal roof deck. Which combination of PPE is MOST appropriate for this specific task?',
-    options: [
-      'Safety glasses, hearing protection, and cut-resistant gloves',
-      'Full face shield, hearing protection, steel-toed boots, and cut-resistant gloves',
-      'Safety glasses and steel-toed boots only',
-      'Chemical-resistant gloves and a half-face respirator'
-    ],
-    correctIndex: 1,
-    explanation: 'Drilling through metal creates flying metal chips (requiring a full face shield, not just safety glasses), high noise levels (hearing protection), risk of cuts from sharp metal edges (cut-resistant gloves), and the risk of foot injury from dropped tools on a roof deck (steel-toed boots). A full face shield provides better protection than safety glasses alone for drilling operations.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-a-safety',
-    topicLabel: 'MWA A — Safety and Healthy Workplace',
-    question: 'An HVAC/R mechanic notices a colleague showing signs of heat exhaustion while working on a hot rooftop in summer. What is the FIRST appropriate action?',
-    options: [
-      'Continue working and ask the colleague to rest after the job is complete',
-      'Call 911 immediately without doing anything else',
-      'Move the colleague to a cool, shaded area, provide water, and monitor for worsening symptoms while someone contacts emergency services if needed',
-      'Apply ice packs directly to the colleague\'s chest and back'
-    ],
-    correctIndex: 2,
-    explanation: 'Heat exhaustion first aid involves removing the person from the hot environment, cooling them gradually, and rehydrating. Moving them to shade and providing cool water addresses the immediate cause. Monitoring for progression to heat stroke (loss of consciousness, confusion, stopping sweating) determines if 911 is needed. Applying ice directly can cause thermal shock; simply calling 911 without providing first aid wastes critical time.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-a-safety',
-    topicLabel: 'MWA A — Safety and Healthy Workplace',
-    question: 'Under WHMIS 2015, which label element tells a worker the most important steps to take if exposed to a hazardous product?',
-    options: [
-      'The product identifier (name)',
-      'The supplier identifier (company name)',
-      'The precautionary statements section',
-      'The pictograms'
-    ],
-    correctIndex: 2,
-    explanation: 'Precautionary statements on a WHMIS 2015 label provide specific, actionable instructions for prevention, response, storage, and disposal. They directly answer "what do I do if this happens?" — for example, "IF IN EYES: Rinse cautiously with water for several minutes." Pictograms communicate hazard type visually but do not provide specific response actions. The product and supplier identifiers are for tracking and emergency contact only.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-a-safety',
-    topicLabel: 'MWA A — Safety and Healthy Workplace',
-    question: 'Which of the following is classified as a PHYSICAL hazard in an HVAC/R workplace?',
-    options: [
-      'Inhaling refrigerant vapour in a confined mechanical room',
-      'Skin contact with an alkaline coil-cleaning chemical',
-      'Falls from a rooftop while moving equipment',
-      'Developing hearing loss from chronic noise exposure over years'
-    ],
-    correctIndex: 2,
-    explanation: 'A physical hazard is one that can cause immediate physical injury through energy transfer — in this case, a fall from height transferring kinetic energy. Inhaling refrigerant is a chemical/health hazard. Skin contact with a coil cleaner is a chemical hazard. Chronic hearing loss from noise is a health hazard (though noise itself is a physical agent, the harm described is a chronic health outcome). Falls represent the classic immediate physical hazard in trades work.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-a-safety',
-    topicLabel: 'MWA A — Safety and Healthy Workplace',
-    question: 'A safety data sheet (SDS) for a refrigerant coil cleaner lists a flash point of 38°C. It is a hot July day and the rooftop surface temperature is estimated at 55°C. What is the implication for the work task?',
-    options: [
-      'No implication — flash point only applies to indoor use',
-      'The product is below its flash point and safe to use in any quantity',
-      'The ambient surface temperature exceeds the flash point, meaning the product vapours could ignite if exposed to a spark or open flame — additional precautions or a substitute product are required',
-      'The product\'s flash point is high enough that there is no flammability risk at these temperatures'
-    ],
-    correctIndex: 2,
-    explanation: 'Flash point is the minimum temperature at which a liquid produces enough vapour to ignite momentarily when exposed to an ignition source. If the ambient or surface temperature (55°C) exceeds the flash point (38°C), the product is already generating flammable vapours. Using it near electrical sparks, hot surfaces, or an oxy-acetylene torch creates a fire/explosion risk. The mechanic must either use a non-flammable alternative or implement strict ignition source elimination and ventilation controls.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-a-loto',
-    topicLabel: 'MWA A — Lock-out/Tag-out',
-    question: 'During a LOTO procedure on a large chiller, a second mechanic arrives to assist and needs to work on the same equipment. What is the correct procedure?',
-    options: [
-      'The second mechanic can proceed — the first mechanic\'s lock is sufficient for both workers',
-      'The second mechanic must apply their own personal lock to every isolated energy source before beginning work',
-      'The first mechanic removes their lock so the second mechanic can apply a shared lock',
-      'The supervisor applies a master lock and both mechanics can work under it'
-    ],
-    correctIndex: 1,
-    explanation: 'Each worker exposed to a hazard must have their own personal lock on every isolation point. The lock is a personal safety device — no worker\'s safety should depend on another person\'s lock. If the first mechanic finishes and leaves, they remove their own lock only. The second mechanic\'s lock remains until they personally complete and leave the area. Using a shared or supervisor lock defeats the purpose of LOTO by creating a single point of failure.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-a-communication',
-    topicLabel: 'MWA A — Communication and Mentoring',
-    question: 'A building owner calls to complain that their HVAC system is not maintaining temperature after a recent service call. When responding to this complaint professionally, what should the mechanic do FIRST?',
-    options: [
-      'Immediately blame the equipment and recommend a full system replacement',
-      'Listen actively and without interruption, ask clarifying questions to understand the exact symptom, and schedule a follow-up visit',
-      'Tell the owner that the system was working when the mechanic left and the problem must be their fault',
-      'Refer the owner to the equipment manufacturer\'s warranty department'
-    ],
-    correctIndex: 1,
-    explanation: 'Professional communication in trades begins with active listening and empathy. The mechanic must understand the specific symptom (when does it fail? which zones? what temperature?) before drawing any conclusions. Interrupting, deflecting blame, or immediately recommending expensive solutions damages the client relationship and may be factually wrong. Scheduling a revisit shows accountability and commitment to resolution, which is both professional and often required under service warranty obligations.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-a-communication',
-    topicLabel: 'MWA A — Communication and Mentoring',
-    question: 'An apprentice makes a mistake during a brazing task that results in a poor joint. What is the MOST effective mentoring response from the journeyperson?',
-    options: [
-      'Complete the repair yourself without comment to save time',
-      'Immediately report the error to the supervisor without speaking to the apprentice first',
-      'Describe specifically what went wrong and why, demonstrate the correct technique, then have the apprentice practice it again under supervision',
-      'Reassign the apprentice to a non-technical task for the rest of the day'
-    ],
-    correctIndex: 2,
-    explanation: 'Effective mentoring uses errors as learning opportunities, not punishments. Specific, behavioural feedback ("the heat was applied to the solder rather than the fitting base metal, which prevented capillary draw-in") is far more instructive than general criticism. Demonstrating the correct technique and having the apprentice immediately practice it (while the lesson is fresh) reinforces both the knowledge and the motor skill. Removing the apprentice from technical work prevents skill development and undermines confidence.',
-    order: 0
-  },
-
-  // ============================================================
-  // MWA B — Routine Trade Activities (16 questions)
-  // ============================================================
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-b-tools',
-    topicLabel: 'MWA B — Tools and Equipment',
-    question: 'A mechanic is preparing to use an oxy-acetylene torch to braze refrigerant piping. Before lighting the torch, which safety device must be installed on BOTH the oxygen and acetylene hoses?',
-    options: [
-      'Pressure gauges rated for the specific gas',
-      'Flashback arresters and check valves',
-      'Needle valves for fine flow control',
-      'Flow meters calibrated in litres per minute'
-    ],
-    correctIndex: 1,
-    explanation: 'Flashback arresters stop a reverse flame from travelling back through the hose toward the regulator and cylinder — a potentially explosive event called a flashback. Check valves prevent gas from one hose from flowing backward into the other hose, which can create a flammable mixture inside the hose. Both must be installed at each torch handle connection (or at the regulator) on both hoses before any brazing operation. Pressure gauges and flow meters are useful but are not the required safety devices.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-b-tools',
-    topicLabel: 'MWA B — Tools and Equipment',
-    question: 'A digital manifold gauge set is connected to a running R-410A system. The high-side gauge reads 2,758 kPa and the corresponding saturation temperature shown on the display is 42°C. The actual liquid line temperature measured with a clamp-on thermometer is 30°C. What is the subcooling?',
-    options: [
-      '12°C',
-      '30°C',
-      '42°C',
-      '72°C'
-    ],
-    correctIndex: 0,
-    explanation: 'Subcooling = Saturation Temperature at condensing pressure − Measured liquid line temperature = 42°C − 30°C = 12°C. A subcooling of 12°C falls within the typical acceptable range of 10–15°C for a TXV-controlled system, indicating the system is likely properly charged. Digital manifolds automate the P/T lookup but the mechanic must still understand what the calculation means and whether the result is normal.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-b-tools',
-    topicLabel: 'MWA B — Tools and Equipment',
-    question: 'When using a clamp-on (inductive) ammeter to measure current on a single-phase compressor, the mechanic clamps around BOTH conductors simultaneously and reads 0 amps, even though the compressor is running. Why?',
-    options: [
-      'The compressor is drawing no current because it is in a soft-start mode',
-      'The ammeter is faulty and must be replaced',
-      'The two conductors carry equal and opposite currents that cancel each other out inside the clamp, producing a net zero reading — the clamp must be placed around only ONE conductor',
-      'The compressor is single-phase and requires a different type of meter'
-    ],
-    correctIndex: 2,
-    explanation: 'A clamp-on ammeter works by measuring the magnetic field produced by current flow through the conductor. In a single-phase circuit, the two conductors carry the same current in opposite directions at any given moment. When both are clamped together, their magnetic fields are equal and opposite and cancel, producing a zero reading. The clamp must be placed around only one conductor to measure the actual current. This is a common new-mechanic error.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-b-tools',
-    topicLabel: 'MWA B — Tools and Equipment',
-    question: 'A vacuum pump is being prepared for use after a long period of storage. The mechanic checks the pump oil and finds it is dark brown, cloudy, and has a slightly sweet odour. What should be done before using the pump?',
-    options: [
-      'The pump can be used — oil colour does not affect pump performance',
-      'Add fresh oil on top of the existing oil to dilute the contamination',
-      'Change the oil completely with fresh vacuum pump oil, run the pump briefly with the inlet capped to verify it reaches its blank-off vacuum, then proceed',
-      'Heat the oil with a heat gun to evaporate the contamination'
-    ],
-    correctIndex: 2,
-    explanation: 'Dark, cloudy vacuum pump oil indicates contamination with refrigerant, moisture, and acid from previous use — or degradation during storage. Contaminated oil dramatically reduces the pump\'s ability to reach deep vacuum (the oil\'s vapour pressure limits the minimum achievable vacuum). The oil must be changed before use. Running the pump briefly with the inlet capped and checking with a micron gauge confirms the pump can reach its rated blank-off vacuum (typically <20 microns) before being connected to a system.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-b-refrigerants',
-    topicLabel: 'MWA B — Refrigerants and Oils',
-    question: 'What does the ASHRAE refrigerant safety classification "A2L" mean?',
-    options: [
-      'Non-toxic and non-flammable at all concentrations',
-      'Lower toxicity, mildly flammable with a maximum burning velocity ≤ 10 cm/s',
-      'Higher toxicity and highly flammable',
-      'Non-toxic and highly flammable with a low ignition energy'
-    ],
-    correctIndex: 1,
-    explanation: 'ASHRAE Standard 34 safety classifications use two characters: the letter (A or B) indicates toxicity (A = lower toxicity, B = higher toxicity based on occupational exposure limits), and the number (1, 2, 2L, 3) indicates flammability. "2L" specifically designates refrigerants that are flammable but have a very low burning velocity (≤ 10 cm/s) and a relatively high minimum ignition energy — making them significantly harder to ignite than Class 2 or 3 refrigerants. Examples include R-32, R-454B, and R-1234yf.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-b-refrigerants',
-    topicLabel: 'MWA B — Refrigerants and Oils',
-    question: 'R-22 is classified as an HCFC refrigerant. What does "HCFC" stand for and what is its primary environmental concern?',
-    options: [
-      'Hydro-Carbon-Fluoride-Compound; its primary concern is high flammability',
-      'Hydrochlorofluorocarbon; it contains chlorine atoms that destroy stratospheric ozone (non-zero ODP) and has moderate global warming potential',
-      'High-Compression-Fluorocarbon; its primary concern is high discharge temperatures',
-      'Hydrated-Chloride-Fluoride-Compound; its primary concern is toxicity to workers'
-    ],
-    correctIndex: 1,
-    explanation: 'HCFC stands for Hydrochlorofluorocarbon. The chlorine atom in the molecule is the key environmental concern: when released, it rises to the stratosphere where it catalytically destroys ozone molecules. R-22 has an Ozone Depletion Potential (ODP) of 0.05 and a GWP of approximately 1,810. Canada has phased out the production and import of R-22 for use in new equipment; it is now only available through recovered/recycled sources for servicing existing equipment.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-b-refrigerants',
-    topicLabel: 'MWA B — Refrigerants and Oils',
-    question: 'What is "temperature glide" in a zeotropic refrigerant blend, and why does it matter for servicing?',
-    options: [
-      'The temperature rise of the refrigerant as it passes through the compressor; it matters because high glide damages compressor valves',
-      'The difference between the bubble point and dew point of a blend at a given pressure; it matters because P/T charts show dew point temperatures, and this must be accounted for when measuring superheat',
-      'The rate at which a refrigerant transitions from liquid to gas in the metering device; it only matters for TXV selection',
-      'The temperature at which a blend separates into its component gases; it matters only during recovery'
-    ],
-    correctIndex: 1,
-    explanation: 'In zeotropic blends, the mixture does not change phase at a single temperature like a pure refrigerant. Instead, boiling begins at the bubble point and completes at the dew point — the temperature difference between these two is the temperature glide. P/T charts for blended refrigerants list the dew point (the temperature at which the last liquid vaporizes), which is what is used for superheat calculations. Using the bubble point temperature instead would give an incorrect (lower) superheat reading. R-407C, for example, has a glide of approximately 7°C.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-b-piping',
-    topicLabel: 'MWA B — Piping and Trade Activities',
-    question: 'When performing a pressure test on a newly installed refrigerant system using dry nitrogen, the pressure holds for 30 minutes but then drops slightly when the ambient temperature drops by 5°C. Is there a leak?',
-    options: [
-      'Yes — any pressure drop indicates a leak and the system must be repaired before proceeding',
-      'No — a pressure drop due to a temperature decrease is expected and is governed by Gay-Lussac\'s Law; a true leak would cause pressure to continue dropping regardless of temperature',
-      'Yes — nitrogen is not affected by temperature changes so any pressure drop is a leak',
-      'Maybe — the only way to confirm is to apply soap solution to every joint'
-    ],
-    correctIndex: 1,
-    explanation: 'Gay-Lussac\'s Law states that at constant volume, pressure is directly proportional to absolute temperature. A 5°C drop in temperature (e.g., from 20°C = 293 K to 15°C = 288 K) will cause approximately a 1.7% drop in absolute pressure — entirely due to thermal contraction of the gas, not a leak. If pressure stabilizes at the new level consistent with the temperature change, there is no leak. A true leak causes pressure to continue falling beyond what temperature change accounts for. Bubble solution should be used to supplement the test, not replace the pressure-temperature analysis.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-b-piping',
-    topicLabel: 'MWA B — Piping and Trade Activities',
-    question: 'Which type of leak detection method is MOST appropriate for locating a small refrigerant leak on a system containing R-410A in an occupied office building where chemical detectors could cause a false alarm evacuation?',
-    options: [
-      'Halide torch (open flame) detector',
-      'Fluorescent UV dye injected into the system, detected with a UV lamp',
-      'Nitrogen overpressure with soap bubbles',
-      'Litmus paper applied to suspect joints'
-    ],
-    correctIndex: 1,
-    explanation: 'UV dye leak detection is ideal for occupied buildings because it is completely non-intrusive — the system remains operating normally, and only the UV lamp (not any chemical sensor) is used to locate the leak. The dye circulates with the refrigerant and accumulates at the leak point, glowing bright yellow-green under UV light. Electronic detectors can trigger building evacuation systems in sensitive locations. Halide torches are prohibited indoors and with HFC refrigerants. Nitrogen overpressure requires shutting the system down and removing the charge.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-b-piping',
-    topicLabel: 'MWA B — Piping and Trade Activities',
-    question: 'A press-fit refrigerant connection tool (such as ZoomLock) is being used to join 1-1/8" copper suction line. The tool is equipped with a 7/8" jaw set. What should the mechanic do?',
-    options: [
-      'Proceed — press tools have a tolerance range and 7/8" jaws can be used on 1-1/8" pipe with extra force',
-      'Stop and obtain the correct 1-1/8" jaw set before making the connection — using the wrong jaw produces an improper crimp that cannot hold refrigerant pressure',
-      'Use the 7/8" jaw and make two passes to ensure a tight crimp',
-      'The connection can be brazed instead without any effect on the press fitting'
-    ],
-    correctIndex: 1,
-    explanation: 'Press-fit refrigerant fittings (rated for refrigerant service per UL and CSA listings) require an exact jaw-set matched to the specific pipe diameter and fitting series. Using an incorrectly sized jaw produces a deformed crimp that may visually appear complete but will not achieve the required sealing geometry. The resulting joint will leak under pressure. Each pipe size requires its own calibrated jaw, and the tool must be calibrated per manufacturer specifications. This is a safety and code-compliance requirement, not merely a best practice.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-b-piping',
-    topicLabel: 'MWA B — Piping and Trade Activities',
-    question: 'During evacuation, the mechanic positions the vacuum pump and connects hoses to the system. To achieve the deepest and fastest vacuum, what hose configuration is BEST?',
-    options: [
-      'Use the standard 1/4" hoses that came with the manifold gauge set',
-      'Use the longest hoses available to keep the pump away from the work area',
-      'Use the largest diameter hoses available (3/8" or 1/2") and connect directly to the system\'s largest access ports, bypassing the manifold if possible',
-      'Use two 1/4" hoses in parallel connected to both the high and low side simultaneously'
-    ],
-    correctIndex: 2,
-    explanation: 'The primary limitation on evacuation speed is the conductance of the hose and connection path between the system and the pump. Conductance increases with the fourth power of the hose diameter (Hagen-Poiseuille law) — so a 3/8" hose has dramatically higher conductance than a 1/4" hose. Manifold valves and standard hose fittings add significant restriction. Connecting with large-bore hoses directly to the system access ports (using core removal tools to open Schrader valves fully) can reduce evacuation time significantly on large systems.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-b-documentation',
-    topicLabel: 'MWA B — Work Organization and Site Prep',
-    question: 'A mechanic completes a service call and adds 850 grams of R-410A to a 4 kg split system. According to Canada\'s Ozone-Depleting Substances and Halocarbon Alternatives Regulations, what is the minimum information that must be recorded in the refrigerant log?',
-    options: [
-      'Only the date and the amount added',
-      'The date, quantity added, refrigerant type, system identifier (location/serial), reason for addition, and the mechanic\'s certification number',
-      'The customer name and invoice number only',
-      'Logs are only required for systems with charges over 5 kg'
-    ],
-    correctIndex: 1,
-    explanation: "Canada's federal regulations require a refrigerant log for every service event on refrigerant-containing equipment. The log must capture: the date, the type and quantity of refrigerant added or removed, the system identifier (enough to locate the specific unit), and the certification number of the technician handling the refrigerant. These records must be maintained for a minimum of 5 years and produced on request by an inspector. The regulation applies to all system sizes, not just those above 5 kg.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-b-documentation',
-    topicLabel: 'MWA B — Work Organization and Site Prep',
-    question: 'What is the purpose of a "toolbox talk" (tailgate meeting) held at the start of each work day on a construction site?',
-    options: [
-      'To review billing rates and project budget with the crew',
-      'To discuss site-specific hazards, the day\'s planned tasks, required PPE, and any safety incidents from the previous day',
-      'To assign overtime work hours to crew members',
-      'To review the project drawings for accuracy before work begins'
-    ],
-    correctIndex: 1,
-    explanation: "Toolbox talks are brief (5–15 minute) daily safety meetings required on most commercial construction sites. Their purpose is to keep safety top-of-mind by discussing: the hazards specific to that day's work tasks (e.g., working near an energized electrical service today), the required controls and PPE, lessons learned from any near-misses or incidents, and any new site hazards. They are documented with a sign-in sheet and kept on file to demonstrate due diligence under the OHSA.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-b-rigging',
-    topicLabel: 'MWA B — Rigging and Hoisting',
-    question: 'Before making a lift with a synthetic web sling, a mechanic notices a cut that penetrates through approximately 40% of the sling width. What is the correct action?',
-    options: [
-      'Proceed with the lift at 60% of the rated WLL to account for the damage',
-      'Reinforce the cut area with duct tape and proceed at full WLL',
-      'Remove the sling from service immediately, mark it as defective, and destroy it so it cannot be reused',
-      'Use the sling for light lifts only (under 100 kg) regardless of its rated WLL'
-    ],
-    correctIndex: 2,
-    explanation: 'A cut of any significant depth into a synthetic web sling is a mandatory disqualification from service. Sling strength is distributed across the entire width of the webbing — a cut that penetrates 40% of the width reduces the remaining load-bearing width by at least 40%, but stress concentration at the cut tip can cause catastrophic failure well below even the reduced capacity. The sling must be permanently removed from service — cutting it into unusable lengths or similar destruction prevents it from being inadvertently returned to use by someone unaware of the damage.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-b-rigging',
-    topicLabel: 'MWA B — Rigging and Hoisting',
-    question: 'When using a crane to set a 2,000 kg air-cooled chiller on a rooftop, what is the purpose of using tag lines during the lift?',
-    options: [
-      'Tag lines are used to increase the crane\'s lifting capacity for heavy loads',
-      'Tag lines allow workers to control the load\'s rotation and lateral movement from a safe distance, preventing the load from contacting the building or injuring workers',
-      'Tag lines are used to signal the crane operator when to stop the lift',
-      'Tag lines secure the load to the crane hook as a backup to the primary rigging'
-    ],
-    correctIndex: 1,
-    explanation: "A suspended load is inherently unstable and subject to wind forces and pendulum motion. Tag lines (ropes attached to the load and held by ground workers) allow the rigging crew to guide, control rotation, and prevent the load from swinging into the building, personnel, or other equipment — all from a safe distance where they are not under the suspended load. ASME B30.5 and CSA Z150 require the use of tag lines when there is any risk of the load contacting personnel or structures.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-b-rigging',
-    topicLabel: 'MWA B — Rigging and Hoisting',
-    question: 'A round sling is rated at 3,600 kg in a vertical straight lift. The sling is used in a "choker" configuration to lift a condenser. What is the approximate WLL for the choker configuration?',
-    options: [
-      '3,600 kg — the rating does not change with configuration',
-      '5,400 kg — choker hitches increase capacity',
-      '2,520 kg — approximately 70% of vertical WLL',
-      '1,800 kg — 50% of vertical WLL'
-    ],
-    correctIndex: 2,
-    explanation: 'Rigging configuration dramatically affects the effective WLL. A choker hitch (sling passed around the load and through its own eye or choke point) reduces the effective WLL to approximately 70% of the rated vertical capacity. This reduction occurs because the sling is bent around a tight radius and the load distributes unevenly through the choke point. For a 3,600 kg vertical rating: 3,600 × 0.70 = 2,520 kg in choker configuration. Mechanics must know these configuration factors: vertical = 100%, choker = 70%, basket = 200% (when both legs share the load equally at 0° from vertical).',
-    order: 0
-  },
-
-  // ============================================================
-  // MWA C — Plans Installation (13 questions)
-  // ============================================================
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-c-planning',
-    topicLabel: 'MWA C — Planning Systems and Components',
-    question: 'A mechanic is reviewing the specification for a commercial HVAC installation and sees "Division 23" referenced. What does Division 23 cover in the Construction Specifications Institute (CSI) MasterFormat?',
-    options: [
-      'Electrical systems and equipment',
-      'Heating, Ventilating, and Air-Conditioning (HVAC) — the mechanical specification covering equipment, materials, and installation standards for HVAC systems',
-      'Structural steel and building framework',
-      'Plumbing systems including domestic water and sanitary'
-    ],
-    correctIndex: 1,
-    explanation: 'CSI MasterFormat organizes construction specifications into numbered divisions. Division 23 covers HVAC — including requirements for air distribution, refrigeration, heating and cooling piping, central heating and cooling equipment, HVAC instrumentation, and controls. Division 22 covers plumbing. Division 26 covers electrical. Division 28 covers electronic safety and security. Understanding this organization allows the mechanic to quickly locate the relevant installation requirements for HVAC work on commercial projects.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-c-planning',
-    topicLabel: 'MWA C — Planning Systems and Components',
-    question: 'When reviewing a mechanical drawing, the mechanic encounters a component labeled "PRV" on a hot water heating loop. What does this component do?',
-    options: [
-      'Controls the flow rate through the heating coil',
-      'Opens automatically when system pressure exceeds a set value, preventing dangerous overpressure by discharging fluid',
-      'Measures the pressure differential across the heating coil for balancing purposes',
-      'Prevents backflow of water from the heating system into the domestic water supply'
-    ],
-    correctIndex: 1,
-    explanation: 'A PRV (Pressure Relief Valve) — also called a pressure safety valve — is a safety device that opens automatically and discharges fluid when system pressure rises above its set pressure. It is a mandatory safety component on all closed pressure vessels and heating/cooling loops. In a hot water heating system, if the expansion tank fails or the system overheats, pressure can rise to dangerous levels — the PRV protects against boiler or pipe rupture. It is distinct from a backflow preventer (BFP), flow control valve (FCV), and differential pressure sensor.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-c-planning',
-    topicLabel: 'MWA C — Planning Systems and Components',
-    question: 'A designer specifies a Sensible Heat Ratio (SHR) of 0.70 for an HVAC system in a humid climate. What does this mean?',
-    options: [
-      '70% of the total cooling capacity is used to reduce air temperature; 30% is used to remove moisture',
-      '70% of the system\'s energy comes from solar heat gain',
-      'The system has a 70% efficiency rating compared to an ideal system',
-      'The ratio of supply air temperature to return air temperature is 0.70'
-    ],
-    correctIndex: 0,
-    explanation: 'Sensible Heat Ratio = Sensible Cooling Capacity ÷ Total Cooling Capacity (sensible + latent). An SHR of 0.70 means 70% of the system\'s capacity removes sensible heat (lowers air temperature) and 30% removes latent heat (condenses moisture from the air). In humid climates, a lower SHR (more dehumidification capacity) is desirable. Systems with SHRs too high for the application will maintain temperature setpoint but fail to control humidity, leading to occupant discomfort and potential mold growth.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-c-planning',
-    topicLabel: 'MWA C — Planning Systems and Components',
-    question: 'An engineer\'s drawing shows a chilled water system designed with a "primary-secondary" piping arrangement. What is the main advantage of this configuration?',
-    options: [
-      'It allows the chiller to operate at variable flow, while the secondary distribution loop can operate at a constant or variable flow independent of the chiller\'s minimum flow requirements',
-      'It reduces the total amount of pipe required for the installation',
-      'It allows two chillers to be piped in parallel without a bypass valve',
-      'It eliminates the need for balancing valves in the distribution system'
-    ],
-    correctIndex: 0,
-    explanation: 'Primary-secondary piping decouples the chiller loop from the distribution loop through a common pipe section (the "decoupler" or "bypass leg"). The primary loop maintains the minimum flow rate required by the chiller. The secondary loops can vary their flow independently based on building load, without affecting chiller operation. This protects the chiller from low-flow damage while allowing efficient variable flow distribution. It is the standard design for large commercial chilled water systems with multiple air handlers.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-c-load',
-    topicLabel: 'MWA C — Load Calculations and Component Sizing',
-    question: 'When sizing a replacement condenser for a refrigeration system, the mechanic determines that the system has a cooling capacity of 20 kW and a compressor shaft power input of 7 kW. What minimum heat rejection capacity must the replacement condenser have?',
-    options: [
-      '20 kW',
-      '7 kW',
-      '27 kW',
-      '13 kW'
-    ],
-    correctIndex: 2,
-    explanation: 'The condenser must reject ALL the heat that enters the refrigerant circuit: the heat absorbed at the evaporator (cooling capacity = 20 kW) PLUS the heat added by the compressor work (shaft power = 7 kW). Heat rejection = 20 + 7 = 27 kW. This is the fundamental heat balance equation: Qcondenser = Qevaporator + Wcompressor. A condenser sized for only the cooling capacity (20 kW) would be unable to maintain design condensing temperature, causing the head pressure to rise until the high-pressure cut-out trips.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-c-load',
-    topicLabel: 'MWA C — Load Calculations and Component Sizing',
-    question: 'A rooftop unit is described as having a "nominal" cooling capacity of 10 tons (35 kW). A mechanic is asked to verify this will handle the building load. What is the most important thing to understand about "nominal" capacity?',
-    options: [
-      'Nominal capacity is the actual capacity the unit delivers in all conditions',
-      'Nominal capacity is a rounded marketing value rated at standard AHRI conditions (95°F outdoor / 80°F DB / 67°F WB indoor); actual capacity will be lower in hot weather and may differ significantly from the nominal rating',
-      'Nominal capacity always includes both sensible and latent heat removal',
-      'Nominal capacity is 10% higher than the actual capacity to provide a safety margin'
-    ],
-    correctIndex: 1,
-    explanation: 'Nominal capacity (tons or BTU/h) is rated at AHRI (Air-Conditioning, Heating, and Refrigeration Institute) standard conditions of 95°F (35°C) outdoor dry-bulb and 80°F DB/67°F WB (27°C/19°C) return air. In real-world conditions — particularly in hot climates where outdoor temperatures exceed 35°C — actual capacity can be 10–25% lower than nominal. System sizing must use actual (net) capacity at the design conditions, not nominal. Using nominal capacity without de-rating for local conditions is a common oversizing/undersizing error.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-c-load',
-    topicLabel: 'MWA C — Load Calculations and Component Sizing',
-    question: 'A supply fan is being replaced. The existing fan delivers 2,000 CFM at 1.5 inches w.c. static pressure and runs at 900 RPM. Using the Affinity Laws, if the fan speed is increased to 1,080 RPM (a 20% increase), what will the new airflow be?',
-    options: [
-      '2,000 CFM — airflow does not change with speed',
-      '2,200 CFM',
-      '2,400 CFM',
-      '2,880 CFM'
-    ],
-    correctIndex: 2,
-    explanation: 'The first Affinity Law states that airflow (CFM) varies directly with fan speed ratio (linear relationship). New CFM = Original CFM × (New RPM / Original RPM) = 2,000 × (1,080 / 900) = 2,000 × 1.20 = 2,400 CFM. Note that static pressure varies as the square of the speed ratio: New SP = 1.5 × (1.20)² = 1.5 × 1.44 = 2.16 in. w.c. And power varies as the cube: New Power = Original Power × (1.20)³ = Original × 1.728 — a 72.8% power increase for a 20% speed increase.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-c-retrofit',
-    topicLabel: 'MWA C — Retrofits and Environmental Upgrades',
-    question: 'A grocery store is replacing an R-404A rack system with a CO2 (R-744) transcritical system to reduce its carbon footprint. What is the MOST significant design difference the installing mechanic must be aware of?',
-    options: [
-      'CO2 systems require less refrigerant charge than R-404A systems',
-      'CO2 transcritical systems operate at much higher pressures — high-side pressures can exceed 12 MPa (1,740 PSI) — requiring pressure-rated components, piping, and service equipment specifically designed for CO2',
-      'CO2 systems do not require a recovery step before service',
-      'CO2 is compatible with mineral oil, simplifying the oil management process'
-    ],
-    correctIndex: 1,
-    explanation: 'CO2 (R-744) transcritical systems operate above the critical point on the high side (above 73.8 bar / 1,071 PSI), making high-side operating pressures 5–8 times higher than a typical R-404A system. Every component — compressors, heat exchangers, valves, piping, fittings, safety relief valves, and service tools — must be rated for CO2 operating pressures. Standard HVAC/R tools and materials will fail catastrophically at these pressures. CO2 also requires POE oil (not mineral oil) and dedicated recovery equipment rated for high-pressure transcritical service.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-c-retrofit',
-    topicLabel: 'MWA C — Retrofits and Environmental Upgrades',
-    question: 'An energy audit recommends installing an economizer on an existing rooftop unit. What is the function of an air-side economizer?',
-    options: [
-      'It recovers heat from the exhaust air stream to pre-heat the incoming outdoor air',
-      'It uses outdoor air for free cooling when outdoor conditions are cooler and/or drier than the return air, reducing or eliminating mechanical refrigeration',
-      'It increases the efficiency of the refrigeration cycle by subcooling the liquid refrigerant with outdoor air',
-      'It reduces the outdoor air quantity during extreme weather to save energy'
-    ],
-    correctIndex: 1,
-    explanation: 'An air-side economizer modulates the outdoor air damper to bring in 100% outdoor air (up to the system\'s full supply airflow capacity) when outdoor air conditions (dry-bulb or enthalpy) are favourable for free cooling. When outdoor air is at or below the supply air setpoint, mechanical compressor cooling can be completely turned off. In Canadian climates with significant shoulder seasons (spring and fall), economizer operation can save 15–30% of annual cooling energy. Control strategies include dry-bulb, differential dry-bulb, fixed enthalpy, and differential enthalpy.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-c-retrofit',
-    topicLabel: 'MWA C — Retrofits and Environmental Upgrades',
-    question: 'When labeling a refrigeration system after a refrigerant retrofit from R-22 to R-448A, what information is REQUIRED on the new label?',
-    options: [
-      'Only the contractor\'s name and the service date',
-      'The new refrigerant type (R-448A), the required oil type (POE), the new refrigerant charge weight, and the date of conversion',
-      'The original R-22 charge weight only, for reference',
-      'No labeling is required — the equipment nameplate is sufficient'
-    ],
-    correctIndex: 1,
-    explanation: "After a refrigerant conversion, the system must be permanently and prominently labeled to prevent a future technician from unknowingly adding the wrong refrigerant type or wrong oil. The label must clearly state the new refrigerant designation (R-448A), the required lubricant type (POE oil, specified grade), the new system refrigerant charge weight, and the conversion date. Adding R-22 to a system that has been converted and has POE oil will cause severe oil incompatibility and system contamination.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-c-planning',
-    topicLabel: 'MWA C — Planning Systems and Components',
-    question: 'A project requires a refrigerant machinery room with R-717 (ammonia) equipment. Under CSA B52, which ventilation requirement applies specifically to ammonia machinery rooms?',
-    options: [
-      'Natural ventilation through operable windows is sufficient',
-      'Mechanical exhaust ventilation with air changes sufficient to maintain ammonia concentrations below 25 ppm TLV-TWA, with emergency ventilation capable of rapid air changes activated by ammonia detection',
-      'A general HVAC supply air system providing positive pressure to the room is adequate',
-      'Ventilation is not required for ammonia systems under 50 kg charge'
-    ],
-    correctIndex: 1,
-    explanation: 'CSA B52 has specific requirements for ammonia machinery rooms due to ammonia\'s toxicity (IDLH = 300 ppm) and flammability. Normal ventilation must maintain concentrations below the 25 ppm TLV-TWA. Emergency ventilation (activated automatically by ammonia detectors set at 25 ppm) must provide sufficient air changes to prevent accumulation to dangerous levels. Rooms must be under negative pressure (exhaust > supply) to prevent ammonia from migrating to occupied areas. The exhaust must discharge to a safe outdoor location, not recirculated.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-c-planning',
-    topicLabel: 'MWA C — Planning Systems and Components',
-    question: 'A mechanical engineer specifies "ASHRAE 62.1 minimum outdoor air ventilation rates" for a commercial HVAC system. What does this standard govern?',
-    options: [
-      'The minimum efficiency ratings for HVAC equipment',
-      'The minimum outdoor air quantities required to maintain acceptable indoor air quality for human occupancy, based on occupant density and floor area',
-      'The maximum refrigerant charge per square metre of occupied space',
-      'The minimum insulation R-values for ductwork in different climate zones'
-    ],
-    correctIndex: 1,
-    explanation: 'ASHRAE Standard 62.1 (Ventilation for Acceptable Indoor Air Quality) establishes the minimum outdoor airflow rates for commercial and institutional buildings. The ventilation rate is calculated using a combination of the occupant-based component (CFM per person, based on occupancy type) and the area-based component (CFM per square foot of floor area, accounting for off-gassing from building materials). Insufficient outdoor air leads to CO2 buildup, volatile organic compound accumulation, and poor perceived air quality — commonly called "sick building syndrome."',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-c-planning',
-    topicLabel: 'MWA C — Planning Systems and Components',
-    question: 'On a mechanical drawing, a dashed line connecting two pieces of HVAC equipment typically represents:',
-    options: [
-      'A future equipment connection not yet installed',
-      'A control or signal connection (wiring, pneumatic tubing, or data), as opposed to a solid line representing a physical fluid or air connection',
-      'An equipment connection that must be field-verified',
-      'A refrigerant line operating at pressures below atmospheric'
-    ],
-    correctIndex: 1,
-    explanation: 'In mechanical and P&ID drawing conventions, solid lines represent physical piping or ductwork carrying fluids or air. Dashed lines (or dotted lines, depending on the drawing standard) represent control connections — electrical signal wiring, pneumatic control tubing, or data network connections. Understanding this distinction is essential for reading P&IDs correctly: a dashed line from a temperature sensor to a controller means "this sensor sends a signal to this controller," not "this pipe carries refrigerant between these two components."',
-    order: 0
-  },
-
-  // ============================================================
-  // MWA D — Performs Installation (21 questions)
-  // ============================================================
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-d-installation',
-    topicLabel: 'MWA D — Installing HVAC/R Systems',
-    question: 'When installing a split-system heat pump, the outdoor unit is placed on a rooftop. What installation detail is essential to prevent "hydraulic hammering" (liquid slugging) in the compressor on startup after a cold-soak period?',
-    options: [
-      'Installing a vibration pad under the outdoor unit',
-      'Ensuring the crankcase heater is permanently wired and energized whenever the compressor is off',
-      'Orienting the outdoor unit so the service valves face south',
-      'Installing a larger liquid line between the outdoor and indoor units'
-    ],
-    correctIndex: 1,
-    explanation: 'During cold periods when the compressor is off, refrigerant migrates by vapor pressure differential toward the coldest point — often the compressor crankcase. This refrigerant dissolves in the warm oil, forming a refrigerant/oil solution. When the compressor starts, the sudden pressure drop causes violent boiling of the dissolved refrigerant, creating a compressor-damaging slug of foam and liquid. The crankcase heater keeps the crankcase oil warm (above ambient) to prevent refrigerant migration. It must be wired to be energized whenever the compressor is off, including during off-season storage.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-d-installation',
-    topicLabel: 'MWA D — Installing HVAC/R Systems',
-    question: 'A rooftop unit is installed with flexible duct connectors between the unit and the supply/return ductwork. What is the PRIMARY purpose of these flexible connectors?',
-    options: [
-      'To allow the ductwork to be easily disconnected for cleaning',
-      'To isolate vibration and noise from the RTU fan and compressor from transmitting into the building ductwork and structure',
-      'To compensate for misalignment between the unit and the ductwork',
-      'To reduce the static pressure drop at the supply and return connections'
-    ],
-    correctIndex: 1,
-    explanation: 'RTUs contain rotating equipment (supply fans, condenser fans, compressors) that generate mechanical vibration. If the unit is hard-piped to the building ductwork, this vibration transmits through the metal duct system and can be heard throughout the building as rumble or drumming. Flexible duct connectors (canvas or neoprene) act as vibration isolators, breaking the structural path between the RTU and the ductwork. The connectors must be installed without tension — they must be slack to function as isolators.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-d-installation',
-    topicLabel: 'MWA D — Installing HVAC/R Systems',
-    question: 'A heat pump system uses a refrigerant accumulator on the suction line. What is the function of this component and why is it especially important in heat pump applications?',
-    options: [
-      'The accumulator subcools the liquid refrigerant before the metering device',
-      'The accumulator separates liquid refrigerant from the suction gas, holding liquid refrigerant until it can evaporate safely, protecting the compressor from liquid slugging — particularly important in heat pumps during defrost cycle termination and mode switching',
-      'The accumulator stores excess refrigerant charge when the system operates at part load',
-      'The accumulator filters oil and particulate from the suction gas before it reaches the compressor'
-    ],
-    correctIndex: 1,
-    explanation: 'A suction line accumulator is a vessel with a U-tube outlet that allows vapor to exit while trapping liquid refrigerant in the bottom until it evaporates. In heat pump applications, liquid carryover to the compressor is particularly likely during: defrost cycle termination (where liquid refrigerant that melted the frost can flood back), mode reversal (heating to cooling or vice versa), and low outdoor temperature operation where the outdoor coil has limited capacity to fully evaporate the refrigerant. The accumulator is a critical compressor protection device in these conditions.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-d-installation',
-    topicLabel: 'MWA D — Installing HVAC/R Systems',
-    question: 'When installing copper refrigerant pipe hangers and supports, what material must be used between the copper pipe and a steel hanger or support to prevent a specific type of corrosion?',
-    options: [
-      'Nothing is needed — copper and steel are compatible',
-      'A dielectric isolation material (rubber insert, plastic-coated hanger, or neoprene isolator) to prevent galvanic corrosion where dissimilar metals contact each other in the presence of moisture',
-      'Lead flashing to create a weather-tight seal at the support',
-      'Stainless steel fasteners to match the strength of the copper pipe'
-    ],
-    correctIndex: 1,
-    explanation: 'Copper and steel have different electrochemical potentials. When they are in direct contact in the presence of an electrolyte (condensation, atmospheric moisture), galvanic corrosion occurs — the less noble metal (steel) corrodes preferentially and copper develops a green oxide coating (verdigris). In cold suction line applications, condensation on the pipe provides the electrolyte. Dielectric isolation — plastic-coated hangers, rubber-lined clamps, or neoprene inserts — breaks the electrical connection between the metals and prevents galvanic corrosion.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-d-installation',
-    topicLabel: 'MWA D — Installing HVAC/R Systems',
-    question: 'A condensate drain trap is being installed under a fan coil unit operating in a negative-pressure air handler section. What is the critical dimension that must be calculated for the trap?',
-    options: [
-      'The drain pipe diameter must match the condensate pan outlet exactly',
-      'The trap must be installed with a positive slope of at least 1:100 toward the drain',
-      'The trap depth (seal height) must be greater than the static pressure in the drain pan section (in inches of water column) to prevent the trap from being siphoned out, allowing air to bypass the trap',
-      'The trap must be installed within 300 mm of the condensate pan outlet'
-    ],
-    correctIndex: 2,
-    explanation: 'In negative-pressure sections of air handlers (return side and before the supply fan), the static pressure in the drain pan is negative relative to atmospheric. If the condensate trap seal depth is insufficient, the negative pressure will draw the trap seal out, allowing unconditioned air to bypass the unit through the drain line — this is called "trap pull-out." The trap seal depth (the vertical height of water in the trap) must exceed the maximum negative static pressure at the drain pan location, typically expressed in inches of water column. A common rule of thumb is trap depth = twice the negative static pressure.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-d-installation',
-    topicLabel: 'MWA D — Installing HVAC/R Systems',
-    question: 'When installing a receiver on a refrigeration system, why must the receiver outlet valve (king valve) remain OPEN during normal operation and only be front-seated for service?',
-    options: [
-      'Closing the king valve during operation increases system efficiency',
-      'With the king valve closed, liquid refrigerant cannot flow from the receiver to the metering device, causing the evaporator to be starved and the system to stop cooling — while the high side continues to pump and build pressure',
-      'The king valve regulates the refrigerant flow rate and must be open to avoid excessive subcooling',
-      'A closed king valve causes refrigerant migration to the compressor'
-    ],
-    correctIndex: 1,
-    explanation: "The king valve (receiver outlet service valve) is the only valve between the receiver's liquid refrigerant supply and the rest of the system. Front-seating it during operation immediately starves the entire high side of the refrigerant circuit — the metering device gets no liquid, the evaporator stops cooling, suction pressure drops to near-vacuum, and the compressor continues to operate under potentially damaging conditions. The king valve is used only during service to isolate the receiver or to perform a pump-down procedure that collects the system charge into the receiver.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-d-controls',
-    topicLabel: 'MWA D — Installing Control Systems',
-    question: 'A duct-mounted CO2 sensor is being installed in the return air duct of a demand-controlled ventilation (DCV) system. What does this sensor control and why?',
-    options: [
-      'The CO2 sensor monitors carbon monoxide from gas combustion equipment',
-      'The CO2 sensor modulates the outdoor air damper — as occupancy increases, exhaled CO2 rises, the sensor detects this, and the controller opens the outdoor air damper to bring in more fresh air; as occupancy drops, the damper closes to save energy',
-      'The CO2 sensor acts as a fire detection device, closing dampers in emergency',
-      'The CO2 sensor monitors refrigerant leaks from CO2 (R-744) refrigeration equipment in the building'
-    ],
-    correctIndex: 1,
-    explanation: 'Demand-Controlled Ventilation (DCV) uses CO2 as a proxy for occupancy. People exhale CO2, so indoor CO2 levels rise with occupancy. The CO2 sensor (measuring parts per million) sends a signal to the AHU controller, which modulates the outdoor air damper proportionally — opening it more when CO2 (and therefore occupancy) is high, and closing it when the space is unoccupied. This saves heating and cooling energy by not conditioning outdoor air for empty rooms, while ensuring adequate ventilation when people are present. Outdoor air CO2 is approximately 400–420 ppm; occupied space targets are typically ≤ 1,000 ppm.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-d-controls',
-    topicLabel: 'MWA D — Installing Control Systems',
-    question: 'A chilled water valve actuator is specified as "fail-open" (FO). What does this mean and in which application is it appropriate?',
-    options: [
-      'The valve opens when the actuator motor overheats; used as a safety device on chillers',
-      'The valve spring-returns to the open position if power or control signal is lost; appropriate for cooling coil valves where a loss of cooling on loss of power would cause overheating in a critical area (e.g., a data centre)',
-      'The valve opens to 100% when the BAS commands 0% open',
-      'The valve opens automatically during fire alarm activation'
-    ],
-    correctIndex: 1,
-    explanation: 'Actuator fail position describes where the valve goes when power or control signal is lost. A fail-open (FO) actuator has an internal spring that drives the valve to 100% open on loss of signal/power. This is appropriate for data centres and critical cooling applications where a power failure should default to maximum cooling to protect servers. In contrast, a fail-closed (FC) actuator defaults to shut — appropriate for heating coils where loss of control should not cause overheating. The correct fail position for each valve must be specified based on the consequence of failure.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-d-controls',
-    topicLabel: 'MWA D — Installing Control Systems',
-    question: 'A 0–10V analog output from a DDC controller is connected to a variable frequency drive. When the controller outputs 10V, the VFD runs the fan at 100% speed. When the controller outputs 0V, the VFD runs the fan at 0% (off). During installation, the mechanic notices the fan runs at full speed when the output wire is accidentally disconnected. Why?',
-    options: [
-      'The VFD defaults to full speed on loss of signal as a fail-safe mode — the wiring is correct',
-      'The VFD is interpreting the open circuit (floating input) as a 10V signal — the input must be configured for a 2–10V signal or a fail-safe resistor must be installed to pull the input to 0V on wire break',
-      'The controller output has failed in the high state',
-      'The fan motor is wired in bypass mode'
-    ],
-    correctIndex: 1,
-    explanation: 'An open (disconnected) analog input to a VFD creates a floating voltage that can be interpreted unpredictably — often as a high value (near 10V) due to stray capacitance or noise. The solution is to configure the VFD to use a 2–10V input signal range (where 0V = wire fault, not zero speed) or to install a pull-down resistor (typically 10kΩ) from the signal input to ground, which forces the input to 0V on wire break. This is a common commissioning issue that can cause fans to run at full speed during controller failures or wiring faults.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-d-ductwork',
-    topicLabel: 'MWA D — Installing Air Delivery Systems',
-    question: 'A supply air duct runs through a cold, uninsulated crawlspace. The mechanic notices condensation forming on the outer surface of the insulated duct. What does this indicate and what is the solution?',
-    options: [
-      'The duct insulation is working correctly — surface condensation is expected',
-      'The duct insulation is insufficient — the outer surface of the insulation is below the dew point of the crawlspace air. A vapour barrier must be added over the insulation or the insulation R-value must be increased to keep the outer surface above the dew point.',
-      'The condensation indicates a leak in the duct allowing cold air to escape',
-      'The condensation is from the crawlspace groundwater and is unrelated to the duct'
-    ],
-    correctIndex: 1,
-    explanation: 'Condensation on the outside of duct insulation means the outer surface of the insulation is cold enough to be at or below the dew point of the surrounding air. This happens when the insulation R-value is insufficient to maintain the outer surface temperature above the dew point, or when the vapour barrier (facing) has been damaged or is missing. The moisture will saturate the insulation over time, dramatically reducing its thermal performance and potentially causing mold, structural damage, and air quality problems. The fix is to increase insulation R-value or add an effective vapour barrier over the insulation.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-d-ductwork',
-    topicLabel: 'MWA D — Installing Air Delivery Systems',
-    question: 'Which type of duct fitting creates the LEAST amount of turbulence and pressure drop in a duct system?',
-    options: [
-      'A square elbow with no turning vanes',
-      'A mitered elbow at 90° with sheet metal turning vanes inside',
-      'A radius elbow with a centerline radius equal to 1.5 times the duct width',
-      'A sharp 90° branch takeoff using a straight-cut connection'
-    ],
-    correctIndex: 2,
-    explanation: 'A smooth-radius elbow with a centerline radius of 1.5× the duct width (expressed as R/W = 1.5) creates the lowest pressure drop because it gradually changes airflow direction with minimal flow separation. Square elbows with turning vanes are better than plain square elbows but still create more turbulence than radius elbows. Mitered elbows with turning vanes are used where space constraints prevent radius elbows but have higher loss coefficients. Sharp branch takeoffs create significant turbulence and energy loss at the separation point.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-d-installation',
-    topicLabel: 'MWA D — Installing HVAC/R Systems',
-    question: 'An oil separator is installed in the discharge line of a large reciprocating compressor system. What is the PRIMARY function of this component?',
-    options: [
-      'To cool the hot discharge gas before it enters the condenser',
-      'To separate compressor lubricating oil from the refrigerant discharge gas and return it directly to the compressor crankcase, maintaining proper oil level and preventing oil logging in the system',
-      'To filter particulate from the discharge gas to protect the condenser coil',
-      'To reduce the pressure pulsations in the discharge line from the reciprocating compressor'
-    ],
-    correctIndex: 1,
-    explanation: 'Reciprocating compressors discharge oil-laden gas on every stroke. Without an oil separator, significant oil migrates through the system, logs in the evaporator (reducing heat transfer efficiency and potentially starving the compressor), and changes the refrigerant charge behaviour. An oil separator uses baffles, screens, or centrifugal action to separate oil droplets from the discharge gas stream. The separated oil drains back to the crankcase through a float valve, maintaining proper oil level without the need for complex oil management circuits. Oil separators are standard on systems where reliable oil return is critical.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-d-installation',
-    topicLabel: 'MWA D — Installing HVAC/R Systems',
-    question: 'When installing a glycol secondary cooling loop for a process refrigeration application, why is it important to install an air separator near the pump outlet?',
-    options: [
-      'To remove refrigerant vapour that migrates from the primary circuit into the glycol loop',
-      'To remove entrained air bubbles from the glycol — dissolved and entrained air reduces heat transfer efficiency, causes pump cavitation, accelerates corrosion, and creates air pockets that cause flow problems in the system',
-      'To filter glycol degradation products before they reach the heat exchanger',
-      'To equalize pressure between the primary and secondary circuits'
-    ],
-    correctIndex: 1,
-    explanation: 'Air in a closed glycol loop causes multiple problems: air bubbles insulate heat transfer surfaces, reducing system efficiency; air in the pump impeller eye causes cavitation (damaging the pump); dissolved oxygen reacts with glycol at elevated temperatures to form acidic degradation products that corrode system components; and air pockets cause flow noise, water hammer, and uneven flow distribution. An air separator (magnetic or centrifugal type, installed at the point of highest velocity and lowest pressure — the pump outlet) continuously removes entrained air from the system over time.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-d-controls',
-    topicLabel: 'MWA D — Installing Control Systems',
-    question: 'A hot gas bypass valve is installed between the compressor discharge and the suction line (or evaporator inlet) on a refrigeration system. What is its purpose?',
-    options: [
-      'To provide emergency cooling if the main TXV fails',
-      'To allow the compressor to operate at reduced capacity without short-cycling, by bypassing hot discharge gas to the low side to artificially maintain minimum suction pressure and prevent low-pressure trips at very low loads',
-      'To recover heat from the discharge gas for use in space heating',
-      'To control maximum head pressure during hot ambient conditions'
-    ],
-    correctIndex: 1,
-    explanation: 'At very low system loads (e.g., a refrigeration rack in a near-empty store), suction pressure can drop below the minimum acceptable level, tripping the low-pressure safety and causing short-cycling. A hot gas bypass valve (HGBV) opens when suction pressure drops below a setpoint and injects hot discharge gas into the low side, artificially loading the evaporator to maintain minimum suction pressure and allow the compressor to run continuously. It is a capacity control device of last resort — it wastes energy (the compressor does work that produces no cooling) but prevents damaging operational conditions.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-d-installation',
-    topicLabel: 'MWA D — Installing HVAC/R Systems',
-    question: 'When sizing and installing pipe supports for copper refrigerant suction line in a commercial application, what is the primary factor governing maximum hanger spacing?',
-    options: [
-      'The operating pressure of the refrigerant in the pipe',
-      'The pipe diameter — larger pipes can span further between supports, with maximum spacing typically specified per SMACNA or the local mechanical code based on pipe size and material',
-      'The ambient temperature where the pipe is installed',
-      'The refrigerant type — some refrigerants are heavier than others and require closer hanger spacing'
-    ],
-    correctIndex: 1,
-    explanation: 'Maximum hanger spacing for refrigerant piping is primarily determined by pipe diameter and material — a larger diameter pipe is stiffer and can span greater distances without sagging. SMACNA and most local mechanical codes provide tables specifying maximum hanger spacing (e.g., 1-1/2" copper: support every 2.4 m; 4" copper: every 3.0 m). Inadequate support spacing allows pipes to sag, which disrupts oil return in low-velocity suction lines, creates stress at brazed joints and fittings, and causes vibration-induced fatigue cracks over time.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-d-ductwork',
-    topicLabel: 'MWA D — Installing Air Delivery Systems',
-    question: 'What is the purpose of a "breakaway" duct connection on either side of a fire damper installed in a rated wall assembly?',
-    options: [
-      'To allow the ductwork to be removed easily for cleaning',
-      'To prevent the ductwork from transmitting structural loads to the fire damper sleeve during normal operation',
-      'To allow the ductwork to separate from the damper sleeve during a fire so the sleeve remains embedded in the rated wall assembly without being pulled out by duct movement or thermal expansion',
-      'To provide a visual inspection port for the damper blades'
-    ],
-    correctIndex: 2,
-    explanation: 'In a fire, the building structure and ductwork experience significant thermal expansion and potentially collapse. If the ductwork is rigidly connected to the fire damper sleeve, this movement can pull the sleeve out of the rated wall assembly, destroying the fire separation. A breakaway duct connection (typically a slip-and-drive joint without screws, or a specific breakaway bracket) allows the duct to separate from the sleeve under the forces of a fire without displacing the sleeve. The damper sleeve remains in the wall, maintaining the fire rating. This is a UL listing requirement for fire damper installations.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-d-installation',
-    topicLabel: 'MWA D — Installing HVAC/R Systems',
-    question: 'A multi-circuit evaporator coil for a refrigerated display case uses a distributor to split the refrigerant among multiple refrigerant circuits. If one circuit becomes partially blocked, what happens to the coil\'s performance?',
-    options: [
-      'The other circuits automatically compensate by carrying more refrigerant',
-      'The partially blocked circuit will have less refrigerant flow, resulting in higher superheat and a frosting/icing pattern on that circuit while other circuits remain clear — reducing overall coil capacity',
-      'A blocked distributor circuit causes the entire system to trip on high superheat',
-      'No effect — the TXV automatically adjusts total flow to compensate'
-    ],
-    correctIndex: 1,
-    explanation: 'A distributor divides the refrigerant flow equally among multiple parallel evaporator circuits. If one circuit is blocked (often by oil logging, debris, or ice), less refrigerant enters that circuit and the available heat transfer area is reduced. That circuit will frost up differently than the others (or not defrost fully), causing a visible imbalanced frost pattern. The TXV controls total superheat across all circuits in aggregate — it cannot compensate for an individual blocked circuit. Diagnosing uneven frosting patterns is a key skill for refrigerated display case service.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-d-installation',
-    topicLabel: 'MWA D — Installing HVAC/R Systems',
-    question: 'An evaporative condenser requires a water treatment system. What is the PRIMARY reason for treating the recirculating water in an evaporative condenser?',
-    options: [
-      'To prevent algae growth that would discolour the equipment',
-      'To prevent scale buildup (from mineral precipitation), biological growth (including Legionella bacteria), and corrosion — all of which reduce heat transfer efficiency and risk public health',
-      'To reduce the water consumption of the system',
-      'To prevent the water from freezing during winter operation'
-    ],
-    correctIndex: 1,
-    explanation: "Evaporative condensers recirculate water that continuously evaporates, concentrating dissolved minerals (causing scale on heat transfer surfaces), and the warm, nutrient-rich water is an ideal environment for microbial growth — including Legionella pneumophila (which causes Legionnaires' disease). Ontario's Ontario Water and Sewage Systems Act and ASHRAE 188 (Legionellosis: Risk Management for Building Water Systems) require water treatment programs including biocides, scale inhibitors, corrosion inhibitors, and drift eliminators. Unmanaged evaporative condensers are a public health risk. Scale buildup also significantly reduces condensing efficiency.",
-    order: 0
-  },
-
-  // ============================================================
-  // MWA E — Performs Commissioning (17 questions)
-  // ============================================================
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-e-startup',
-    topicLabel: 'MWA E — Commissioning Systems',
-    question: 'During the first startup of a large commercial rooftop unit, the mechanic notices the supply fan draws 28 amps on all three phases at full speed. The nameplate FLA is 24 amps. What should the mechanic do FIRST?',
-    options: [
-      'Reduce the supply voltage to lower the amperage',
-      'Immediately shut down the unit and investigate — possible causes include incorrect fan speed (wrong sheave or VFD setpoint), high external static pressure, or a blocked filter or coil',
-      'Continue operating — the 4-amp overage is within a 10% tolerance on startup',
-      'Add a second run capacitor to reduce current draw'
-    ],
-    correctIndex: 1,
-    explanation: 'Operating a motor at 28 amps when the nameplate FLA is 24 amps (a 17% overcurrent) will trip the overload relay and will overheat the motor windings if sustained. Causes of overcurrent on a supply fan include: fan spinning faster than designed (wrong sheave diameter or VFD programmed to too high a frequency), higher external static pressure than designed (blocked filter, undersized ductwork, closed damper), or the motor being connected to incorrect voltage. The system must be shut down to investigate rather than running until the overload trips, which adds thermal stress to the motor.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-e-startup',
-    topicLabel: 'MWA E — Commissioning Systems',
-    question: 'A new refrigeration system with a fixed-orifice metering device (piston) is being charged. What measurement is used to determine the correct charge for this type of metering device?',
-    options: [
-      'Subcooling at the liquid line — charge until subcooling reaches 10–15°C',
-      'Total (compressor inlet) superheat — charge is added or removed until total superheat falls within the manufacturer\'s target range based on outdoor ambient and indoor wet-bulb temperature',
-      'System weight charge — add exactly the amount printed on the nameplate',
-      'Discharge pressure — charge until discharge pressure matches the P/T chart at the current ambient temperature'
-    ],
-    correctIndex: 1,
-    explanation: 'Fixed-orifice metering devices (pistons, capillary tubes) do not modulate flow. The amount of refrigerant in the system directly determines how much liquid reaches the metering device and how much evaporator surface is active. The correct charging indicator for fixed-orifice systems is total (compressor inlet) superheat, measured as: suction line temperature at the compressor inlet minus the saturation temperature at the measured suction pressure. Manufacturers provide target total superheat tables based on outdoor dry-bulb and indoor wet-bulb — this two-variable approach accounts for varying load conditions. Subcooling is the target measurement for TXV systems.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-e-startup',
-    topicLabel: 'MWA E — Commissioning Systems',
-    question: 'During commissioning of a refrigeration system with an electronic expansion valve (EEV), the mechanic observes the valve hunting — rapidly opening and closing, causing suction pressure to oscillate. What is the MOST likely cause?',
-    options: [
-      'The EEV is stuck partially open due to debris in the valve seat',
-      'The control parameters (PID gains, superheat target, or response time) are not tuned for the system — the valve is over-responding to small changes in superheat',
-      'The refrigerant charge is too low, causing the valve to search for liquid',
-      'The suction pressure transducer is installed in the wrong location'
-    ],
-    correctIndex: 1,
-    explanation: 'Electronic expansion valves are controlled by a PID algorithm that adjusts valve position to maintain a superheat setpoint. If the proportional gain is too high, or the response time constant is too fast for the thermal mass of the system, the valve over-reacts: it opens more than needed, causing suction pressure to rise; it then closes more than needed, causing suction pressure to drop — this hunting cycle continues. The solution is to tune the EEV controller parameters to match the system\'s thermal response characteristics. EEV controllers typically allow adjustment of superheat setpoint, proportional band, integral time, and minimum opening.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-e-startup',
-    topicLabel: 'MWA E — Commissioning Systems',
-    question: 'A mechanic is commissioning a new installation and notices oil pooling in the bottom of a suction line P-trap that was installed at the base of a vertical riser. This oil accumulation is observed after several hours of operation. What does this indicate?',
-    options: [
-      'The system is operating correctly — P-traps are designed to collect oil',
-      'There is an excess oil charge in the system that needs to be removed',
-      'The gas velocity in the suction riser is too low to carry oil droplets upward — the oil is collecting in the trap rather than being returned to the compressor. The pipe may be oversized, the load is too low, or a double riser is needed.',
-      'The compressor is pumping excessive oil — the oil separator must be serviced'
-    ],
-    correctIndex: 2,
-    explanation: "A P-trap at the base of a suction riser is designed to collect oil during off-cycles and re-entrain it into the gas stream when the system starts. However, if gas velocity in the riser is consistently too low to carry oil upward during operation (typically < 500 fpm in horizontal lines, < 1,000 fpm in vertical risers), oil will accumulate in the trap rather than being transported. The growing oil mass reduces compressor oil level, eventually causing bearing damage. Solutions include reducing pipe diameter (if oversized), a double riser, or ensuring the system doesn't operate at excessively low loads for extended periods.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-e-performance',
-    topicLabel: 'MWA E — Performance Verification',
-    question: 'During commissioning of a chilled water air handler coil, the entering water temperature is 7°C and the leaving water temperature is 13°C. The design calls for a 6°C water temperature rise. The measured air temperature drop across the coil is only 6°C instead of the designed 10°C. What is the MOST likely cause?',
-    options: [
-      'The chilled water temperature is too cold',
-      'The chilled water flow rate through the coil is higher than the design GPM — too much water flow reduces the temperature rise across the coil (less heat extracted per litre) while also reducing air cooling',
-      'The air coil is oversized for this application',
-      'The chilled water flow is too low, reducing the coil\'s heat transfer capacity'
-    ],
-    correctIndex: 1,
-    explanation: 'This is a classic high-flow condition. Water side: entering 7°C, leaving 13°C = 6°C rise (matches design). Air side: only 6°C drop instead of 10°C. If water flow is too high, water passes through the coil too quickly to exchange enough heat with the air — the water temperature rise is maintained at 6°C because both the numerator (heat transferred) and denominator (flow rate) are proportionally higher, but the coil cooling capacity is limited by the air-side heat transfer area. Actually, the water ΔT matches but air side is low — this points to insufficient coil surface contact time for air, meaning airflow is too high, not water flow. (At high air flow, air moves too fast across the coil for adequate heat exchange.)',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-e-performance',
-    topicLabel: 'MWA E — Performance Verification',
-    question: 'After commissioning a split-system air conditioner, the unit\'s energy efficiency ratio (EER) is estimated to be significantly lower than the rated value. Which of the following conditions would MOST reduce the EER in the field versus the lab rating?',
-    options: [
-      'Outdoor ambient temperature of 33°C versus the 35°C AHRI rating condition',
-      'Extended refrigerant line set (longer than factory standard) combined with a dirty condenser coil and slightly elevated suction superheat',
-      'Slightly undersized supply ductwork reducing airflow by 5%',
-      'A programmable thermostat instead of a standard thermostat'
-    ],
-    correctIndex: 1,
-    explanation: 'EER (Energy Efficiency Ratio) = Cooling Capacity (BTU/h) ÷ Power Input (Watts). EER decreases when: cooling capacity is reduced (by dirty coil limiting heat rejection, raising head pressure) AND power input is increased (compressor works harder against higher head pressure). A long line set adds pressure drop and refrigerant heat gain that reduces system capacity. Combined, these factors can reduce actual EER by 15–25% below the nameplate rating — a significant difference in operating costs. Slightly lower ambient temperature would slightly improve EER, and minor airflow or thermostat changes would have minimal effect.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-e-performance',
-    topicLabel: 'MWA E — Performance Verification',
-    question: 'What is a "punch list" in the context of HVAC/R commissioning?',
-    options: [
-      'A list of all tools and materials used during the commissioning process',
-      'A formal document listing all deficiencies, incomplete items, and corrections required before the system is accepted by the building owner or general contractor',
-      'A checklist of pre-startup inspection items the mechanic completes before first system start',
-      'A billing document recording the labour hours spent on commissioning activities'
-    ],
-    correctIndex: 1,
-    explanation: "A punch list is a contractual document used in construction project closeout. It lists every deficiency identified during commissioning and final inspection — items that don't meet the specification, equipment that doesn't function correctly, missing components, or incomplete work. The contractor must resolve every item on the punch list before final payment is released. Items might include: a supply fan not achieving design CFM, a safety device that doesn't function, a missing label, or a seal that leaks. The punch list drives accountability for project completion.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-e-performance',
-    topicLabel: 'MWA E — Performance Verification',
-    question: 'During commissioning verification, a high-pressure safety cut-out on a new system is tested. The system nameplate specifies a cut-out setting of 4,150 kPa. The safety trips at 3,800 kPa during testing. What is the appropriate action?',
-    options: [
-      'Accept this result — the safety tripped below the maximum, which provides more protection',
-      'Adjust the safety cut-out setpoint upward to match the nameplate specification, or replace the switch if it cannot be calibrated to the correct setpoint',
-      'No action is needed — a 350 kPa variance is within acceptable tolerance',
-      'Reduce the system refrigerant charge to lower the maximum achievable pressure'
-    ],
-    correctIndex: 1,
-    explanation: 'Safety controls must trip at their specified setpoints — both too high AND too low is a problem. If a high-pressure cut-out trips at 3,800 kPa when set for 4,150 kPa, it may cause nuisance trips during normal high ambient operating conditions, short-cycling the compressor unnecessarily and interfering with system performance. Safety switches have calibrated setpoints for a reason — system designers calculated the correct trip pressures based on design operating conditions and maximum allowable pressure ratings. The switch must be adjusted to the correct setting or replaced if it cannot hold calibration.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-e-performance',
-    topicLabel: 'MWA E — Performance Verification',
-    question: 'When verifying the performance of a new air-cooled chiller, the mechanic calculates the COP (Coefficient of Performance). The chiller produces 105 kW of cooling and draws 35 kW of electrical power. What is the COP?',
-    options: [
-      '0.33',
-      '1.0',
-      '3.0',
-      '3.5'
-    ],
-    correctIndex: 2,
-    explanation: 'COP (Coefficient of Performance) = Cooling Capacity ÷ Power Input = 105 kW ÷ 35 kW = 3.0. A COP of 3.0 means the chiller delivers 3 kW of cooling for every 1 kW of electrical power consumed — significantly more efficient than direct electric heating/cooling (COP = 1.0). For comparison, the chiller rejects 105 + 35 = 140 kW through the condenser. Modern high-efficiency chillers can achieve COPs of 5–7 under favourable conditions. COP is the metric system equivalent of EER (1 EER ≈ 0.293 COP; or COP × 3.41 = EER in BTU/Wh).',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-e-startup',
-    topicLabel: 'MWA E — Commissioning Systems',
-    question: 'A new installation uses a multi-circuit refrigeration rack with electronic controllers. Before start-up, the mechanic downloads the equipment configuration from the manufacturer\'s software. What is this process called and why is it necessary?',
-    options: [
-      'Firmware update — to install the latest manufacturer software patches',
-      'Parameterization (or programming) — loading the site-specific setpoints, safety limits, refrigerant type, sensor calibration offsets, and sequence-of-operations logic that matches the specific installation into the controller before it can control the system correctly',
-      'Network mapping — assigning IP addresses to the controllers',
-      'Commissioning backup — saving the controller state in case of future memory loss'
-    ],
-    correctIndex: 1,
-    explanation: "Electronic refrigeration controllers (such as those from Danfoss, Emerson, or Dixell) ship from the factory with default parameters. Before the first start, they must be parameterized (programmed) with the site-specific configuration: the refrigerant type (determines the P/T relationship used by the controller), safety trip points, superheat targets, defrost schedule, suction pressure setpoints, and sensor calibration values. A controller running on default parameters in a different refrigerant application than it's programmed for will operate incorrectly and may damage the system.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-e-performance',
-    topicLabel: 'MWA E — Performance Verification',
-    question: 'A heat recovery ventilator (HRV) is being commissioned in a new residential building. What is the correct measurement to verify it is achieving its rated heat recovery efficiency?',
-    options: [
-      'Measure the outdoor air temperature only — if it is below 0°C, the HRV is working',
-      'Measure the exhaust air entering and leaving the heat exchanger core, and the supply air entering and leaving the core, then calculate sensible efficiency = (Supply air leaving − Supply air entering) ÷ (Exhaust air entering − Supply air entering) × 100%',
-      'Measure the static pressure drop across the HRV core on both the supply and exhaust sides',
-      'Verify that the HRV produces equal airflow on both the supply and exhaust sides'
-    ],
-    correctIndex: 1,
-    explanation: 'HRV sensible efficiency (also called "apparent sensible effectiveness" or "temperature efficiency") measures how effectively heat is transferred from the warm exhaust air to the cold incoming supply air. The formula compares the actual temperature rise of the supply air to the maximum possible temperature rise (the difference between exhaust inlet and supply inlet temperatures). A well-performing HRV should achieve 65–85% sensible efficiency at 0°C outdoor conditions. Simply verifying equal flows or pressure drops does not confirm heat transfer performance.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-e-performance',
-    topicLabel: 'MWA E — Performance Verification',
-    question: 'During a commissioning test of a commercial walk-in freezer, the pulldown time from +20°C (product loading temperature) to −18°C (design setpoint) takes 8 hours. The design pulldown time was 5 hours. What is the MOST productive diagnostic step?',
-    options: [
-      'Add more refrigerant charge immediately',
-      'Verify that the evaporator airflow is correct, that the defrost cycle is not activating during pulldown, that the door seals are intact, and that the refrigeration system is meeting its design suction and discharge pressures under full load',
-      'Replace the evaporator fans with higher-speed motors',
-      'Reduce the setpoint to −25°C to compensate for the slower pulldown'
-    ],
-    correctIndex: 1,
-    explanation: 'Slow pulldown is a systematic problem that requires systematic diagnosis. Check: (1) Is the refrigerant circuit performing correctly (correct suction/discharge pressures, superheat, subcooling under full load)? (2) Is the evaporator receiving the correct airflow (fans all running, coil not prematurely frosted)? (3) Are the box panels and door seals intact (no air infiltration adding load)? (4) Is the defrost system disabling fans or applying heat during pulldown? Only after ruling out these common causes should unusual causes like refrigerant charge be suspected.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-e-performance',
-    topicLabel: 'MWA E — Performance Verification',
-    question: 'A building automation system displays a chiller\'s "kW/ton" metric at 0.75. What does this mean and is it a good or poor performance indicator for a modern centrifugal chiller?',
-    options: [
-      '0.75 kW per ton of cooling capacity; this is excellent performance for a centrifugal chiller (modern high-efficiency centrifugal chillers typically achieve 0.45–0.65 kW/ton at design conditions)',
-      '0.75 kW per ton; this is poor performance — modern centrifugal chillers always operate at under 0.3 kW/ton',
-      '0.75 kW per ton; this is acceptable for all chiller types at all conditions',
-      '0.75 kW represents the chiller\'s minimum power consumption'
-    ],
-    correctIndex: 0,
-    explanation: 'kW/ton (kilowatts per ton of refrigeration) is the primary energy efficiency metric for chillers in North America. Lower kW/ton = more efficient. A modern high-efficiency centrifugal chiller typically achieves 0.45–0.65 kW/ton at AHRI rating conditions. A kW/ton of 0.75 indicates the chiller is operating less efficiently than optimal — possible causes include a dirty condenser, operating at off-design conditions (higher chilled water supply temperature, higher condenser water temperature), or a degraded chiller requiring service. For comparison, a screw chiller might achieve 0.55–0.75 kW/ton and a reciprocating chiller 0.8–1.2 kW/ton.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-e-startup',
-    topicLabel: 'MWA E — Commissioning Systems',
-    question: 'During the final stage of commissioning, what is the purpose of "trend logging" in the building automation system?',
-    options: [
-      'To record contractor hours for billing verification',
-      'To automatically log values from sensors and control outputs at regular intervals over time, allowing the mechanic and owner to verify that the system is operating correctly across varying load conditions, time of day, and seasons',
-      'To backup the control programming in case the controller memory is lost',
-      'To monitor energy consumption for utility billing purposes only'
-    ],
-    correctIndex: 1,
-    explanation: "Trend logging captures time-stamped historical data from BAS points (temperatures, pressures, valve positions, flow rates, equipment states) at configurable intervals (e.g., every 1–5 minutes). This allows verification that the system performs correctly not just at the commissioning snapshot, but over hours, days, and weeks — catching issues like: night setback not activating, economizer not engaging during cool weather, a zone that never reaches setpoint during peak hours, or equipment short-cycling. Trend data is also used for fault detection, warranty support, and performance benchmarking over the system's life.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-e-startup',
-    topicLabel: 'MWA E — Commissioning Systems',
-    question: 'A refrigeration system uses a suction pressure regulator (SPR) valve between the evaporator and the compressor. What is the function of this component?',
-    options: [
-      'To limit the maximum suction pressure, protecting the compressor from high suction pressures during pulldown or defrost termination',
-      'To boost suction pressure to the compressor during low-load conditions',
-      'To filter refrigerant vapour before it enters the compressor suction',
-      'To maintain a constant suction pressure regardless of the refrigerant charge level'
-    ],
-    correctIndex: 0,
-    explanation: "A suction pressure regulator (also called an evaporator pressure regulator or crankcase pressure regulator) limits the maximum suction pressure seen by the compressor. This is critical during system pulldown (when the suction pressure is initially high), defrost cycle termination (where hot gas can raise evaporator pressure rapidly), or on high-temperature loads. Without an SPR, an excessively high suction pressure causes the compressor motor to draw very high current (overloading it) and creates excessive head pressure. The SPR throttles the suction line to keep compressor inlet pressure at or below its setpoint.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-e-performance',
-    topicLabel: 'MWA E — Performance Verification',
-    question: 'A mechanic completing commissioning documentation must complete an "as-built" markup. What does this require?',
-    options: [
-      'Writing a detailed narrative report describing every installation step taken',
-      'Redlining (marking in red ink or on digital drawings) all field deviations from the original design drawings — including actual equipment locations, pipe routing changes, valve locations, and any substituted components — and submitting updated drawings for the project record',
-      'Photographing every component installed and attaching photos to the service report',
-      'Calculating the actual energy consumption of the installed system'
-    ],
-    correctIndex: 1,
-    explanation: "As-built drawings are the final record of what was actually installed versus what was originally designed. In the field, changes are inevitable: equipment is shifted for clearance, pipe routing is modified to avoid structural conflicts, substituted components have different connection sizes. Without updated drawings, future service technicians and facility managers don't know what's actually in the walls and ceilings. As-built drawings are a contract deliverable, a legal record, and an operational necessity. They are typically created by redlining paper prints or using digital markup tools, then formally drafted into updated CAD drawings by the engineer or designer.",
-    order: 0
-  },
-
-  // ============================================================
-  // MWA F — Maintenance and Service (25 questions)
-  // ============================================================
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-maintenance',
-    topicLabel: 'MWA F — Performing Maintenance',
-    question: 'A commercial refrigeration system uses a brazed-plate heat exchanger as a condenser on a water-cooled application. During maintenance, the mechanic notices the entering and leaving condenser water temperatures are 29°C and 31°C respectively under a full load condition. The design specifies a leaving water temperature of 35°C. What does this indicate?',
-    options: [
-      'The system is operating very efficiently — lower leaving water temperature is always better',
-      'The condenser water flow rate is higher than the design GPM — water is flowing too fast through the heat exchanger, resulting in insufficient heat transfer contact time and a lower-than-design temperature rise',
-      'The system is undercharged with refrigerant',
-      'The heat exchanger is fouled with scale, reducing heat transfer'
-    ],
-    correctIndex: 1,
-    explanation: "The heat exchanger is transferring heat, but the water is picking it up at a lower temperature rise than designed. If the flow rate is too high, more water passes through per unit of time — each litre carries away less heat, so the rise is small. The total heat rejection may still be adequate, but the system is not matched to its design condition. Consequences include: the cooling tower must work with lower entering water temperature (less efficient), and the chiller/condenser may operate at a lower condensing temperature than intended. The balancing valve should be adjusted to reduce flow to the design GPM.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-maintenance',
-    topicLabel: 'MWA F — Performing Maintenance',
-    question: 'During an annual PM inspection of a belt-driven fan, the mechanic observes a glazed (shiny, hardened) belt surface and black powder residue around the sheaves. What caused this and what is the required maintenance action?',
-    options: [
-      'The belt is new and has not yet broken in — no action required',
-      'The belt has been slipping on the sheaves due to insufficient tension or misaligned sheaves, generating heat that glazes the rubber surface; the belt must be replaced and the cause (tension or alignment) corrected',
-      'The belt is the wrong type — switch to a notched V-belt',
-      'The sheaves are the wrong size — recalculate the drive ratio'
-    ],
-    correctIndex: 1,
-    explanation: 'Belt glazing (a hard, shiny surface) is caused by belt slip — the belt is not gripping the sheave properly and slides on the surface. The friction generates heat that hardens and glazes the rubber, which further reduces the coefficient of friction and worsens slipping. Black dust is degraded rubber material. A glazed belt cannot be restored — it must be replaced. Before replacing, the mechanic must identify and correct the root cause: most commonly insufficient belt tension (adjust the motor mount) or sheave misalignment (realign to within 1/16" per foot of center distance). Simply replacing the belt without fixing the cause means the new belt will glaze within days.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-maintenance',
-    topicLabel: 'MWA F — Performing Maintenance',
-    question: 'When lubricating a fan motor bearing with a grease gun during PM, the mechanic continues injecting grease until it comes out the other side of the bearing. Why is this incorrect?',
-    options: [
-      'It is correct — overfilling ensures maximum bearing protection',
-      'Overfilling forces grease into the motor windings, causing insulation breakdown and motor failure; bearing housings should be filled to only 1/3 to 1/2 of their free space with the correct grease type',
-      'Overfilling wastes expensive grease but has no mechanical effect',
-      'The grease coming out the other side means the bearing is already full and no more should have been added'
-    ],
-    correctIndex: 1,
-    explanation: "Bearing lubrication is a precise task, not a 'more is better' situation. Overfilling a bearing housing increases churning losses (the grease becomes an obstacle), which generates heat that liquefies the grease and causes it to migrate — often into the motor windings. Grease contaminating windings degrades insulation and can cause motor failure. The correct procedure is to add a small amount (per the manufacturer's specification, typically measured in grams), run the motor briefly to distribute the grease, and stop when excess exits the relief port. Many motors have grease relief ports specifically to prevent overfilling.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-maintenance',
-    topicLabel: 'MWA F — Performing Maintenance',
-    question: 'A cooling tower is being prepared for seasonal startup after winter shutdown. Which component should be tested before any water is introduced to ensure safety?',
-    options: [
-      'The fan motor bearings — check for rust that developed over winter',
-      'The basin heater — confirm it is working before needing it for freeze protection',
-      'The drift eliminators — ensure they are not degraded from winter conditions',
-      'The Legionella risk assessment and water treatment system — commission the biocide dosing system and ensure the tower is properly disinfected before startup per ASHRAE 188 and the facility\'s water management plan'
-    ],
-    correctIndex: 3,
-    explanation: 'Cooling towers that sit dormant over winter accumulate sediment, biological scale, and potentially Legionella bacteria in residual water and biofilm on wetted surfaces. ASHRAE 188 and Health Canada guidelines require that before seasonal startup, the tower undergo a documented disinfection procedure (typically hyperchlorination or biocide treatment) and that the water management plan (including Legionella risk assessment) be reviewed. Starting a tower with contaminated water without disinfection aerosolizes potentially Legionella-laden droplets — a serious public health risk that has caused deadly outbreaks.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-diagnostics',
-    topicLabel: 'MWA F — Diagnosing Systems',
-    question: 'A customer reports that their split-system air conditioner is running continuously but the house is not cooling. The outdoor unit\'s compressor and condenser fan are both running. The indoor fan is blowing air but it is not cold. What is the FIRST thing to check?',
-    options: [
-      'Check the refrigerant charge immediately',
-      'Check whether the indoor evaporator coil is completely frozen over (iced up), which would block all airflow and heat transfer — caused by low airflow (dirty filter) or low refrigerant charge',
-      'Replace the thermostat',
-      'Check the outdoor unit disconnect fuse'
-    ],
-    correctIndex: 1,
-    explanation: "A running system that blows uncooled air despite all components running points to either no heat transfer occurring or airflow being blocked. A completely iced evaporator is the most common single cause — ice insulates the coil surface and blocks airflow. Before refrigerant testing (which requires gauges and time), the mechanic should visually inspect or feel the indoor unit: an ice-covered coil is immediately apparent. The ice itself is typically caused by either very low airflow (check/replace air filter first) or a low refrigerant charge causing evaporator temperature to drop below 0°C. The system must be shut down (fan only mode) to thaw the coil before further diagnosis.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-diagnostics',
-    topicLabel: 'MWA F — Diagnosing Systems',
-    question: 'An ammonia (R-717) refrigeration system has a suspected refrigerant leak. Which leak detection method is APPROVED and APPROPRIATE for ammonia?',
-    options: [
-      'An electronic halide leak detector (the type used for HFCs)',
-      'A sulfur candle or incense stick — the smoke will change colour in the presence of ammonia',
-      'An electrochemical ammonia-specific gas detector, pH paper (turns blue in ammonia), or a commercial "snoop"-type soapy solution at joints, along with a personal ammonia detector worn by the mechanic',
-      'UV dye injected into the system — the dye glows under UV light at the leak point'
-    ],
-    correctIndex: 2,
-    explanation: "Ammonia (R-717) requires specific detection methods. Electronic halide detectors are designed for halogenated refrigerants and do NOT detect ammonia. UV dye is not used in ammonia systems (incompatible chemistry). Approved methods include: (1) Electrochemical gas detectors calibrated for ammonia, (2) pH-sensitive paper or wet litmus paper held near suspect joints (ammonia is alkaline and turns pH paper blue), (3) Electronic sniffers specifically rated for ammonia. All ammonia leak detection must be performed with ammonia-rated PPE, and the mechanic should wear a personal ammonia monitor whenever working on or near ammonia systems.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-diagnostics',
-    topicLabel: 'MWA F — Diagnosing Systems',
-    question: 'A commercial walk-in freezer operating at −18°C setpoint has a suction pressure corresponding to a saturation temperature of −28°C. The evaporator is clean and the fans are running. What does the 10°C difference between box temperature and saturation temperature suggest?',
-    options: [
-      'This is normal — a 10°C temperature difference (TD) between box and coil surface is typical for commercial freezers and represents the coil\'s driving temperature difference for heat transfer',
-      'The evaporator coil is severely undersized for the freezer load',
-      'There is a refrigerant leak causing low suction pressure',
-      'The evaporator fans are running backward'
-    ],
-    correctIndex: 0,
-    explanation: "The temperature difference (TD) between the freezer air temperature (−18°C) and the refrigerant saturation temperature in the evaporator (−28°C) is the driving force for heat transfer across the evaporator coil. For commercial refrigeration, a TD of 8–12°C is typical and intentional — the coil must be colder than the air to absorb heat from it. A very small TD would mean the coil has little ability to draw heat from the box (undersized or dirty coil at marginal conditions); a very large TD (>15°C) might indicate a restricted metering device or low charge. 10°C is squarely in the normal range.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-diagnostics',
-    topicLabel: 'MWA F — Diagnosing Systems',
-    question: 'A multi-zone VRF (Variable Refrigerant Flow) system has one indoor unit that is not cooling despite the outdoor unit running and all other indoor units cooling normally. The faulty indoor unit\'s refrigerant line connections feel warm. What is the MOST likely cause?',
-    options: [
-      'The outdoor unit compressor is failing and cannot supply enough refrigerant to all zones',
-      'The faulty indoor unit\'s electronic expansion valve (EEV) is stuck closed or has failed in the closed position, preventing refrigerant flow to that unit while other units operate normally',
-      'The refrigerant charge is low — add refrigerant until all units cool properly',
-      'The indoor unit\'s fan motor has failed'
-    ],
-    correctIndex: 1,
-    explanation: 'VRF systems use individually controlled EEVs in each indoor unit to modulate refrigerant flow to that zone independently. If one unit\'s EEV is stuck closed (electrical failure, stuck valve, or controller fault), no refrigerant flows to that unit — the lines will be warm (or ambient temperature) rather than cold. All other units are unaffected because their EEVs are independent. This is diagnosed by: checking the indoor unit controller for EEV fault codes, measuring line temperatures, and using a VRF service tool to command the EEV to open manually.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-diagnostics',
-    topicLabel: 'MWA F — Diagnosing Systems',
-    question: 'A centrifugal chiller is experiencing "surging" — a rhythmic booming sound with fluctuating suction and discharge pressures. What condition typically causes surge in a centrifugal compressor?',
-    options: [
-      'The chilled water supply temperature is set too cold',
-      'The compressor is operating at a very low load (low lift condition) where the impeller can no longer maintain the required pressure ratio, causing flow reversal through the impeller in a cyclic pattern',
-      'The refrigerant charge is too high, causing liquid carryover to the compressor',
-      'The condenser water temperature is too cold, causing the condensing pressure to be too low for stable operation'
-    ],
-    correctIndex: 3,
-    explanation: 'Centrifugal compressor surge occurs when the pressure ratio the compressor must produce exceeds the compressor\'s capability at the current speed and flow. This is more commonly caused by very LOW lift (not high load) — when condensing pressure is too low (cold condenser water), the compressor operates far left of its surge line. Cold condenser water in spring or fall can actually cause surge. Additionally, it can occur at low load with hot gas bypass insufficient to maintain minimum flow. The surge line on a chiller performance map shows the boundary — operating left of the surge line causes the cyclic flow reversal. The operator typically responds by raising chilled water temperature setpoint or limiting minimum condenser water temperature.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-diagnostics',
-    topicLabel: 'MWA F — Diagnosing Systems',
-    question: 'A mechanic is called to a refrigerated warehouse where the refrigeration system is running but the freezer is slowly warming up over several days. The suction pressure is slightly low and the superheat is higher than normal. The system was serviced 6 months ago. What is the MOST systematic first diagnostic approach?',
-    options: [
-      'Add refrigerant immediately to correct the low suction pressure and high superheat',
-      'Perform a complete set of operational measurements: suction and discharge pressures, suction and liquid line temperatures (superheat and subcooling), compressor amperage, and box temperature — compare to previous service records to identify what has changed over 6 months',
-      'Replace the TXV — the high superheat indicates valve failure',
-      'Check for refrigerant leaks using only an electronic detector'
-    ],
-    correctIndex: 1,
-    explanation: "Good diagnostic practice requires establishing a complete operational baseline before taking any corrective action. 'Slightly low suction, slightly high superheat' could be caused by: a slow refrigerant leak, a gradually clogging filter-drier, a slowly degrading TXV, or increasing box load. Without comparing current measurements to previous service records, the mechanic cannot determine which cause is responsible. Adding refrigerant without finding and repairing a leak wastes refrigerant and delays resolving the root cause. A complete measurement set takes 10 minutes and eliminates most of the differential diagnosis.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-repair',
-    topicLabel: 'MWA F — Repairing Systems',
-    question: 'When replacing a compressor in a system that used POE oil, what must be done with the oil in the new replacement compressor if it ships with a mineral oil factory fill?',
-    options: [
-      'Nothing — small amounts of mineral oil are compatible with POE in the system',
-      'The mineral oil factory fill must be drained and replaced with the correct POE oil before installation, as mineral oil and HFC refrigerants are not miscible and will cause compressor damage',
-      'Add extra POE oil to the system to dilute the mineral oil to an acceptable level',
-      'Use the compressor as shipped — the system\'s existing POE oil will flush the mineral oil out within 24 hours'
-    ],
-    correctIndex: 1,
-    explanation: "HFC refrigerants require POE oil for miscibility (the oil must mix with the refrigerant to be circulated throughout the system). Mineral oil is not miscible with HFCs — it separates from the refrigerant and coats heat exchanger surfaces (reducing efficiency) and pools in low points (causing oil starvation at the compressor). Some replacement compressors ship with a mineral oil factory fill for preservation. The mechanic must drain this mineral oil, refill with the correct grade of POE oil per the manufacturer's specification, and then install the compressor. Mixing even 5% mineral oil into a POE system can exceed the maximum allowable contamination level.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-repair',
-    topicLabel: 'MWA F — Repairing Systems',
-    question: 'After replacing a leaking brazed-plate heat exchanger on a chilled water system, the mechanic pressure tests the refrigerant circuit. The test pressure holds for one hour. What must be done BEFORE connecting the chilled water piping back to the new heat exchanger?',
-    options: [
-      'Nothing — if the refrigerant side holds pressure, the water side is ready to connect',
-      'The water side of the heat exchanger must also be pressure tested separately, as the refrigerant-side test only verifies the refrigerant passages and internal plates — the water passages and nozzle connections must be independently verified leak-free',
-      'Flush the new heat exchanger with refrigerant to remove manufacturing debris',
-      'Apply thread sealant to all water-side connections before reconnecting'
-    ],
-    correctIndex: 1,
-    explanation: 'A brazed-plate heat exchanger has two completely separate fluid circuits — the refrigerant circuit and the water circuit — separated by thin stainless steel plates. A pressure test on the refrigerant side only tests the refrigerant passages and the integrity of the plate-to-plate brazed joints on the refrigerant side. The water-side nozzle connections, threaded fittings, and water-side face of the plates must be separately verified for leaks before the water piping is reconnected and the system is filled with chilled water. A small leak in the water-side piping connections would cause both refrigerant contamination and water damage.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-repair',
-    topicLabel: 'MWA F — Repairing Systems',
-    question: 'After completing a compressor replacement and system cleanup on a refrigeration rack following a burnout, the mechanic installs a new liquid-line filter-drier and a suction-line acid drier. When should the suction-line acid drier be replaced?',
-    options: [
-      'After 1 year of operation — the same as a standard annual PM schedule',
-      'The suction-line drier never needs replacement — it regenerates itself',
-      'After the first 24–48 hours of operation, and then again after each subsequent oil change, until acid test results (TAN) confirm the system oil and refrigerant are clean — typically 2–4 changes',
-      'Only if suction pressure drop across the drier exceeds 35 kPa'
-    ],
-    correctIndex: 2,
-    explanation: "The suction-line acid drier is installed specifically to capture acid, carbon, and moisture from the contaminated system during the cleanup process. It becomes saturated much faster than a standard liquid-line drier because it is actively capturing contaminants in every pound of refrigerant that flows through it. The drier is changed along with each oil change (every 24–48 hours of operation) during the cleanup protocol. Once the oil acid test shows clean results (TAN < 0.05 mg KOH/g), the suction-line drier is replaced with a standard filter-drier and the system is returned to normal monitoring.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-repair',
-    topicLabel: 'MWA F — Repairing Systems',
-    question: 'A refrigerant solenoid valve on the liquid line of a refrigeration system fails in the OPEN position. What is the immediate consequence during the off cycle?',
-    options: [
-      'No consequence — the metering device will prevent refrigerant migration during the off cycle',
-      'Liquid refrigerant floods through the open solenoid and metering device into the evaporator and suction line during the off cycle, and can migrate to the compressor crankcase, causing liquid slugging on the next startup',
-      'The high-pressure safety will trip as refrigerant pressure builds in the condenser',
-      'The compressor will start and stop rapidly as the solenoid cycles rapidly'
-    ],
-    correctIndex: 1,
-    explanation: "The liquid-line solenoid valve is specifically designed to close during the off cycle to prevent refrigerant migration from the warm high side to the cold low side (through the metering device) while the compressor is not running. If the solenoid fails open, liquid refrigerant follows the pressure gradient through the metering device and floods the evaporator and suction line. On the next startup, the compressor ingests liquid refrigerant (liquid slugging) — which, unlike vapor, is incompressible and bends connecting rods, breaks valve plates, and destroys the compressor. This is one of the most common compressor failure modes related to electrical control failures.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-repair',
-    topicLabel: 'MWA F — Repairing Systems',
-    question: 'A VFD controlling a chilled water pump trips on "Ground Fault" fault code. What does this indicate and what is the first step in diagnosis?',
-    options: [
-      'The VFD cooling fan has failed — clean the heat sink and restart',
-      'There is an insulation breakdown between one of the motor windings and the motor frame/ground — de-energize and LOTO, then test the motor winding insulation resistance with a megohmmeter (500V DC) to confirm the fault location',
-      'The VFD programming has been corrupted — restore default parameters',
-      'The input fuses have blown — replace with the correct rating'
-    ],
-    correctIndex: 1,
-    explanation: 'A ground fault occurs when current finds a path from a live conductor to ground (earth) through a fault in insulation rather than through the intended circuit. On a VFD-driven pump motor, this typically means the motor winding insulation has broken down — possibly from moisture ingress, age, overheating, or physical damage. The VFD detects this abnormal current path and trips to prevent electrical shock hazard and further damage. After LOTO, a megohmmeter test at 500V DC between each winding and the motor frame will confirm whether the insulation is compromised. An insulation resistance below 1 MΩ indicates the motor requires replacement.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-repair',
-    topicLabel: 'MWA F — Repairing Systems',
-    question: 'A reciprocating compressor is replaced on a large refrigeration system. After installation, the mechanic runs the system and checks the oil level in the crankcase sight glass. The oil level appears correct initially but drops significantly after one hour of operation. What is the MOST likely cause?',
-    options: [
-      'The new compressor has a crankshaft seal leak causing external oil loss',
-      'The oil charge in the system was insufficient — the oil is distributing to the rest of the refrigerant circuit and not returning because oil return velocity in the suction piping is inadequate or the system has excessive oil in the piping from the previous compressor failure',
-      'The sight glass is giving a false reading due to refrigerant flashing',
-      'The compressor oil pump has failed, causing the oil to be pumped into the suction line'
-    ],
-    correctIndex: 1,
-    explanation: 'After a compressor replacement, oil loss from the crankcase into the system is normal as the circulation process re-establishes equilibrium. However, if the oil level drops significantly and does not recover, it indicates a system-level oil return problem: the oil is migrating into the refrigerant circuit but not returning at the same rate. Possible causes: oil velocity in the suction line is insufficient for oil return (oversized pipe, low load), the previous burnout left oil distributed throughout the system that is now mixing with the new oil, or accumulated oil in low points is not being swept back. The suction line oil return design must be verified.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-repair',
-    topicLabel: 'MWA F — Repairing Systems',
-    question: 'A head pressure control valve (HPC) is installed on an air-cooled condensing unit to maintain minimum condensing pressure during cold weather. The valve is found to be stuck in the full-open position in winter. What is the consequence?',
-    options: [
-      'The system will run more efficiently due to lower condensing pressure',
-      'Condensing pressure will be too low in cold weather, causing the TXV to lose sufficient pressure differential to feed the evaporator properly, resulting in low suction pressure, high superheat, and possible low-pressure trips',
-      'The compressor will overheat due to low discharge pressure',
-      'The fan cycling control will be unable to modulate condenser capacity'
-    ],
-    correctIndex: 1,
-    explanation: 'Head pressure control valves (also called condenser pressure regulating valves) maintain a minimum condensing pressure during cold ambient conditions. Without adequate head pressure: (1) the liquid line pressure drops below the minimum required by the TXV to create enough pressure differential across the metering orifice; (2) flash gas forms in the liquid line before the TXV; (3) the evaporator is starved of liquid refrigerant; (4) superheat rises and suction pressure drops; and (5) low-pressure cut-outs trip. This is why many outdoor refrigeration systems that operate year-round require head pressure control, especially in Canadian winters.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-diagnostics',
-    topicLabel: 'MWA F — Diagnosing Systems',
-    question: 'An electronic leak detector is used to locate a refrigerant leak on a running system. The alarm sounds near a brazed joint on the liquid line. Before condemning the joint and opening the system for repair, what should the mechanic do to confirm the leak location?',
-    options: [
-      'Immediately recover the refrigerant and open the joint for inspection',
-      'Use a secondary confirmation method — apply an approved soapy bubble solution to the suspect joint, or use a second detector with a different sensing technology, to confirm the leak is at that specific location before opening the system',
-      'Wrap the joint with foil tape temporarily and monitor system pressures',
-      'Add sealant additive to the refrigerant circuit to stop the leak'
-    ],
-    correctIndex: 1,
-    explanation: "Electronic detectors can produce false alarms from: residual refrigerant from a previous service, refrigerant that has settled at a low point (not the actual leak source), or contamination on the sensor tip. Before opening the refrigerant circuit (which is expensive and must be done correctly), a secondary confirmation prevents wasted effort. A soap bubble test at the exact suspect location provides visual confirmation of the leak point and rate. Alternatively, a different detector technology (e.g., ultrasonic vs. electrochemical) at the same spot provides independent confirmation. Opening the system based solely on an unconfirmed electronic detection alarm is premature.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-diagnostics',
-    topicLabel: 'MWA F — Diagnosing Systems',
-    question: 'A heat pump is operating in heating mode. The outdoor coil (acting as the evaporator) is developing heavy frost at −5°C outdoor temperature. The system initiates defrost at regular intervals but the coil frost is not clearing fully. What is the MOST likely cause of incomplete defrost?',
-    options: [
-      'The refrigerant charge is too high, flooding the outdoor coil with liquid',
-      'The defrost heater is too small for the coil size',
-      'The defrost cycle termination thermostat or timer is ending the defrost cycle before the coil is fully clear — the defrost time or thermostat setpoint may need adjustment, or a refrigerant issue is limiting heat delivery to the coil during reverse-cycle defrost',
-      'The outdoor fan is continuing to run during defrost, removing heat from the coil before it can melt the frost'
-    ],
-    correctIndex: 2,
-    explanation: 'Most heat pumps use "reverse-cycle" defrost — the reversing valve switches to cooling mode, directing hot refrigerant gas into the outdoor coil to melt the frost from the inside. The defrost cycle ends when either a timer expires or a defrost termination thermostat mounted on the outdoor coil reaches a set temperature (typically 5–10°C), confirming all frost has melted. If the thermostat setpoint is too low, defrost ends too early. If the hot gas flow is insufficient (refrigerant issue), the coil may not reach the termination temperature within the allowed time, and the system reverts to heating mode with residual frost. The outdoor fan is correctly OFF during reverse-cycle defrost.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-repair',
-    topicLabel: 'MWA F — Repairing Systems',
-    question: 'After a service call, a mechanic writes a service report and lists three recommendations for the building owner. According to professional service standards, what is the purpose of listing recommendations on a service report?',
-    options: [
-      'To increase the invoice value by suggesting additional work',
-      'To document observed conditions (worn belts, elevated acid in oil, marginal bearing noise) that may lead to future failures — providing the owner with the information needed to make preventive maintenance decisions, and protecting the contractor from liability if those items later cause a failure that the owner was not warned about',
-      'Recommendations are not required and are optional commentary only',
-      'To satisfy the equipment manufacturer\'s warranty inspection requirements'
-    ],
-    correctIndex: 1,
-    explanation: "Recommendations on service reports serve two professional purposes: (1) They inform the building owner of developing issues they may wish to address before they become failures — this is genuine value-add service that builds trust. (2) They protect the contractor from liability. If a mechanic notes 'compressor insulation resistance is 0.9 MΩ — approaching end of life, recommend replacement planning' and the owner declines to act, the contractor cannot be held responsible when the compressor fails three months later. A signed acknowledgment of the recommendation further strengthens this protection. Professional recommendations are factual observations, not sales tactics.",
-    order: 0
-  },
-
-  // ============================================================
-  // Additional questions to complete 100 total
-  // ============================================================
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-a-safety',
-    topicLabel: 'MWA A — Safety and Healthy Workplace',
-    question: 'A mechanic is asked to work on a rooftop without fall protection because the job will only take 10 minutes. What is the correct response?',
-    options: [
-      'Proceed — short-duration tasks do not require fall protection under Ontario regulations',
-      'Proceed only if a co-worker is present to watch',
-      'Refuse until appropriate fall protection (guardrails, travel restraint, or fall arrest system) is in place — Ontario OHSA requires fall protection at any unprotected edge above 3 metres, regardless of task duration',
-      'Tie off only if the roof slope exceeds 20 degrees'
-    ],
-    correctIndex: 2,
-    explanation: "Ontario Regulation 213/91 (Construction Projects) and O. Reg. 67/93 (Industrial Establishments) both require fall protection at unprotected edges above 3 metres, with no exception for task duration. The '10 minutes' argument is frequently cited on job sites and is incorrect — falls take less than a second. The mechanic has the legal right (and duty) to refuse unsafe work under Section 43 of the OHSA. Appropriate fall protection must be selected and donned before approaching any unprotected roof edge.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-b-tools',
-    topicLabel: 'MWA B — Tools and Equipment',
-    question: 'An acetylene cylinder must be stored and used in which orientation, and why?',
-    options: [
-      'Horizontally — to keep the porous filler material evenly distributed',
-      'At any angle — acetylene cylinders are safe in any position',
-      'Upright (valve end up) — acetylene is dissolved in liquid acetone inside the porous filler; if the cylinder is tipped, liquid acetone can enter the regulator and torch, contaminating the flame and potentially causing equipment damage',
-      'Inverted (valve end down) — so the acetylene gas rises naturally toward the valve'
-    ],
-    correctIndex: 2,
-    explanation: "Acetylene cylinders contain acetylene gas dissolved under pressure in liquid acetone, which is absorbed in a porous filler material (such as calcium silicate). If the cylinder is used or stored on its side or inverted, liquid acetone can flow through the porous material toward the valve and enter the regulator and hoses. Acetone in the gas stream contaminates the flame (yellow, sooty) and can damage seals and diaphragms in the regulator. Always store and use acetylene cylinders upright. If a cylinder has been tipped, stand it upright for at least one hour before using it.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-b-refrigerants',
-    topicLabel: 'MWA B — Refrigerants and Oils',
-    question: 'R-290 (propane) is being used as a refrigerant in a new self-contained display case. What specific service practice is CRITICAL when performing any repair involving opening the refrigerant circuit on this system?',
-    options: [
-      'R-290 requires POE oil, so the oil must be changed at every service event',
-      'R-290 must be charged as a liquid to prevent fractionation',
-      'All ignition sources must be eliminated from the work area before opening the circuit — R-290 is an A3 (highly flammable) refrigerant with a very low ignition energy, and any spark or open flame can ignite a leak',
-      'R-290 requires a special recovery machine rated for 600 PSI minimum working pressure'
-    ],
-    correctIndex: 2,
-    explanation: "R-290 (propane) has an ASHRAE A3 safety classification — highly flammable, with a lower flammability limit (LFL) of 2.1% by volume and a very low minimum ignition energy (0.25 mJ — less than a static discharge from a human hand). When opening an R-290 circuit, any spark from tools, electrical equipment, or static can ignite a refrigerant/air mixture. Strict ignition source elimination includes: powering off all electrical equipment in the area, using non-sparking tools, eliminating open flames, grounding the equipment and mechanic, and ensuring ventilation. The system's small charge size (typically < 150 g per circuit) limits the quantity, but does not eliminate the risk.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-c-load',
-    topicLabel: 'MWA C — Load Calculations and Component Sizing',
-    question: 'An HVAC system is designed for a building in Ottawa, Ontario. The designer selects an outdoor design temperature of −27°C for heating load calculations. This temperature represents which design standard?',
-    options: [
-      'The absolute coldest temperature ever recorded in Ottawa',
-      'The ASHRAE 99% heating design dry-bulb temperature — the temperature that is equalled or exceeded 99% of all hours in a typical year (or below which outdoor temperature falls only 1% of the time)',
-      'The average winter temperature in Ottawa',
-      'The temperature at which all HVAC equipment must be rated for operation'
-    ],
-    correctIndex: 1,
-    explanation: "ASHRAE 99% heating design conditions represent the temperature exceeded by 99% of the annual hours (8,760 total) — meaning outdoor temperature falls below this value for approximately 88 hours per year. This is the accepted industry standard for sizing heating systems: equipment sized to maintain setpoint at this condition will be adequate for all but the coldest 1% of hours (which may fall slightly short but for brief periods). Using the all-time record low would result in massive oversizing with high capital cost and poor part-load performance. Ottawa's ASHRAE 99% heating design temperature is approximately −27°C.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-d-installation',
-    topicLabel: 'MWA D — Installing HVAC/R Systems',
-    question: 'A mechanic is installing refrigerant piping through a fire-rated wall assembly. After the pipe is brazed, what additional step is REQUIRED before the installation is considered complete?',
-    options: [
-      'Apply refrigerant-rated pipe insulation over the penetration',
-      'Seal the annular space around the pipe with a listed fire-stopping sealant or system that maintains the fire resistance rating of the wall assembly',
-      'Install a pressure relief valve within 300 mm of the penetration',
-      'Wrap the pipe with aluminum foil tape at the wall penetration'
-    ],
-    correctIndex: 1,
-    explanation: 'The Ontario Building Code (OBC), the National Building Code (NBC), and NFPA 13 all require that any penetration through a fire-rated assembly (wall, floor, ceiling) be sealed with a listed fire-stopping system that restores the rated fire resistance of the assembly. The fire-stopping material (intumescent sealant, firestop collar, or putty pad) must be installed per the manufacturer\'s UL/ULC listing, which specifies the exact sealant depth, backing material, and applicable pipe sizes. Failing to firestop a pipe penetration violates code and can allow fire and smoke to spread between fire compartments.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-d-controls',
-    topicLabel: 'MWA D — Installing Control Systems',
-    question: 'An outdoor air temperature sensor for a building automation system must be installed on the building exterior. Where is the MOST appropriate mounting location?',
-    options: [
-      'On the south-facing wall in direct sunlight for maximum solar gain measurement',
-      'On the north-facing wall or in a shaded location, protected from direct solar radiation, precipitation, and local heat sources such as exhaust fans or mechanical equipment',
-      'Inside the fresh air intake ductwork, behind the outdoor air damper',
-      'On the rooftop next to the condenser exhaust fan discharge'
-    ],
-    correctIndex: 1,
-    explanation: "An outdoor air temperature sensor must measure true outdoor ambient temperature — the temperature of the air the building is actually exposed to. Direct solar radiation on an unshielded sensor can read 10–20°C above actual air temperature. Mounting near exhaust fans or mechanical equipment introduces local heat sources. Mounting inside the fresh air intake measures the air temperature after it has been affected by solar gain on the intake grille and ductwork. A north-facing location (no direct sun in the northern hemisphere) or a sensor with a radiation shield provides the most accurate outdoor air temperature reading for economizer and heating controls.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-e-startup',
-    topicLabel: 'MWA E — Commissioning Systems',
-    question: 'During commissioning of a rooftop unit with an integrated economizer, the mechanic must verify that the economizer controls are functioning correctly. At what outdoor condition should the economizer be fully open (100% outdoor air)?',
-    options: [
-      'When outdoor temperature exceeds the return air temperature',
-      'When the outdoor air enthalpy (or dry-bulb temperature, depending on the control strategy) is below the setpoint that indicates free cooling is available — typically when outdoor air is cool enough to meet the supply air setpoint without mechanical cooling',
-      'The economizer is always fully open during occupied hours to maximize ventilation',
-      'When outdoor humidity exceeds 60% relative humidity'
-    ],
-    correctIndex: 1,
-    explanation: "Economizer controls open the outdoor air damper to 100% when outdoor conditions are favourable for free cooling — meaning outdoor air is cool (and/or dry) enough to cool the space without running the compressor. The specific control logic depends on the strategy: dry-bulb control opens on outdoor temperature below a fixed setpoint (e.g., 16°C); differential dry-bulb opens when outdoor air is cooler than return air by a defined margin; enthalpy-based control compares total heat content (temperature + humidity). The economizer closes or modulates back when mechanical cooling is needed. Verifying correct operation at both above- and below-setpoint conditions is a commissioning requirement.",
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-maintenance',
-    topicLabel: 'MWA F — Performing Maintenance',
-    question: 'During a PM inspection of an air-cooled condensing unit, the mechanic measures a voltage imbalance of 3.5% across the three phases supplying a scroll compressor. What action should be taken?',
-    options: [
-      'No action — up to 5% voltage imbalance is acceptable for scroll compressors',
-      'Document the finding, notify the electrical contractor or utility, and advise the building owner — NEMA MG-1 specifies a maximum 1% voltage imbalance for motors; a 3.5% voltage imbalance causes disproportionately higher current imbalance (approximately 6–10× the voltage imbalance percentage) that will overheat the motor',
-      'Add a capacitor to the phase with the lowest voltage to correct the imbalance',
-      'Swap any two of the three phase leads to redistribute the imbalance'
-    ],
-    correctIndex: 1,
-    explanation: 'NEMA MG-1 specifies that motor voltage imbalance should not exceed 1%. The relationship between voltage and current imbalance is highly amplified: a 3.5% voltage imbalance typically causes a current imbalance of 15–35% on the affected phase. This high current overheats the motor windings, accelerates insulation degradation, and causes the thermal overload to trip. The voltage imbalance originates in the supply (often a utility issue, a high-resistance connection, or an unequally loaded distribution panel) and must be corrected at the source — not by altering the motor connections. The compressor should be monitored closely until the supply is corrected.',
-    order: 0
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'mwa-f-repair',
-    topicLabel: 'MWA F — Repairing Systems',
-    question: 'When a refrigerant recovery cylinder is returned to the reclaimer, what information MUST be labeled on the cylinder?',
-    options: [
-      'Only the weight of the refrigerant inside',
-      'The refrigerant type, whether it is mixed with another refrigerant, the system it came from, and the gross weight — mixing different refrigerants in the same recovery cylinder renders the refrigerant unrecyclable and is a regulatory violation',
-      'The date the cylinder was last hydrostatically tested',
-      'The contractor\'s company name and GST number'
-    ],
-    correctIndex: 1,
-    explanation: "Recovered refrigerant must be labeled with: the specific refrigerant type (e.g., R-410A), an indication of whether it may be contaminated or mixed with other refrigerants, and the gross weight. Mixing different refrigerant types in the same recovery cylinder is prohibited — the resulting mixture is a non-specification blend that cannot be reclaimed or recycled (it must be destroyed, at significant cost). If a mechanic is uncertain whether a cylinder contains a different refrigerant, a separate cylinder must be used. Cylinders with mixed or unknown refrigerants must be labeled 'mixed/contaminated' before sending to the reclaimer.",
-    order: 0
-  },
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'C',
-    topicLabel: 'Common Occupational Skills (MWA A)',
-    question: 'When sizing a suction line for a refrigeration system with a 40-foot vertical riser, what is the primary design concern?',
-    options: [
-      'Minimizing total pressure drop to under 1 PSIG for maximum efficiency.',
-      'Maintaining a refrigerant gas velocity high enough to carry oil droplets back to the compressor.',
-      'Reducing the amount of liquid refrigerant trapped in the riser at shutdown.',
-      'Ensuring the pipe is large enough to prevent high compressor discharge temperatures.'
-    ],
-    correctIndex: 1,
-    explanation: 'In vertical suction risers, the gas must flow upward and must carry entrained oil droplets with it. A minimum gas velocity of approximately 1,000–1,500 fpm is required for oil return in risers. If the pipe is oversized, velocity drops below this threshold, and oil will accumulate in the riser, eventually starving the compressor. P-traps are installed at the base of risers to assist with oil return at low loads.'
-  },
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Routine Trade Activities (MWA B)',
-    question: 'Where should a liquid-line sight glass be installed for the most accurate indication of a fully subcooled refrigerant charge?',
-    options: [
-      'Immediately after the condenser outlet, before the receiver.',
-      'After the receiver outlet but before the filter-drier.',
-      'As close to the metering device as possible, after the filter-drier.',
-      'In the bypass line of the head pressure control valve.'
-    ],
-    correctIndex: 2,
-    explanation: 'Placing the sight glass immediately upstream of the TXV (and downstream of the filter-drier) tells you the actual state of the refrigerant entering the metering device. This is the most critical location: a flash (bubbles) here indicates either an undercharge or a restriction in the filter-drier causing a pressure drop. A clear glass does not guarantee correct charge — it confirms there is a solid column of liquid at that specific point.'
-  },
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'E',
-    topicLabel: 'Plans Installation (MWA C)',
-    question: 'During commissioning of a 3-phase scroll compressor system, the unit starts and runs but suction pressure remains high and discharge pressure remains low. What is the most likely cause?',
-    options: [
-      'The system is severely undercharged with refrigerant.',
-      'The compressor is rotating in the wrong direction due to incorrect phase sequencing.',
-      'The TXV is stuck in the wide-open position.',
-      'The crankcase heater was not energized prior to startup.'
-    ],
-    correctIndex: 1,
-    explanation: 'Scroll compressors are direction-sensitive — reverse rotation causes the scroll geometry to pump backward, resulting in near-equal suction and discharge pressures (the compressor is not "pumping"). This is diagnosed by swapping any two of the three phase leads and observing whether pressures immediately separate. This is the first thing to check on any 3-phase scroll or screw compressor that is running but not building differential.'
-  },
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Installation (MWA D)',
-    question: 'An air-cooled AC system has HIGH suction pressure, LOW discharge pressure, and HIGH superheat. What is the most likely diagnosis?',
-    options: [
-      'Inefficient compressor (leaking internal valves or worn scrolls).',
-      'Restricted metering device (TXV stuck partially closed).',
-      'Dirty condenser coil.',
-      'Overcharged refrigerant system.'
-    ],
-    correctIndex: 0,
-    explanation: 'An inefficient compressor (bad valves, worn scrolls, or broken piston rings) cannot compress the refrigerant effectively — hot gas flows backward across the worn seals, raising suction pressure and lowering discharge pressure. High superheat results because the compressor is also not pulling adequate suction. This differs from a restriction (which causes LOW suction, LOW discharge, HIGH superheat) and differs from an overcharge (HIGH discharge, LOW superheat).'
-  },
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    question: 'After a major compressor motor burnout, which specific component MUST be installed to protect the replacement compressor?',
-    options: [
-      'A high-capacity liquid-line filter-drier with a sight glass.',
-      'An oil separator in the discharge line.',
-      'A suction-line filter-drier with acid-removing desiccant, installed upstream of the new compressor.',
-      'A new crankcase heater with a larger watt rating.'
-    ],
-    correctIndex: 2,
-    explanation: "After a burnout, the entire refrigerant circuit contains acid, carbon soot, and moisture. A suction-line drier with acid-neutralizing desiccant (activated alumina or a combination desiccant) is the only way to intercept these contaminants before they enter the new compressor's bearings and valves. A liquid-line drier alone will not protect the compressor because contaminants in the suction piping bypass it entirely."
-  },
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'A',
-    topicLabel: 'Common Occupational Skills (MWA A)',
-    question: 'Which safety procedure must be performed before working on a system with a variable frequency drive (VFD)?',
-    options: [
-      'Immediate discharge of capacitors using a grounded screwdriver.',
-      'Waiting for the manufacturer-specified time for capacitors to discharge after lock-out, then verifying zero voltage with a calibrated multimeter.',
-      'Shorting the DC bus terminals to the chassis with a jumper wire.',
-      'Verifying zero voltage with a standard non-contact voltage tester only.'
-    ],
-    correctIndex: 1,
-    explanation: 'VFDs contain large DC bus capacitors that store a lethal charge (up to 800V DC) even minutes after power is disconnected. You must wait the time specified on the unit (usually 5–10 minutes) and then verify with a calibrated, rated multimeter set to DC voltage — not a non-contact tester, which is only reliable for AC.'
-  },
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'B',
-    topicLabel: 'Routine Trade Activities (MWA B)',
-    question: "A system is being evacuated and the micron gauge levels off at 2,000 microns and holds steady after the pump is isolated. What does this most likely indicate?",
-    options: [
-      'A deep vacuum has been achieved and the system is ready to charge.',
-      'There is a leak in the system.',
-      'There is moisture still present in the system that is boiling off.',
-      'The vacuum pump oil is saturated and the pump must be serviced.'
-    ],
-    correctIndex: 2,
-    explanation: 'When a vacuum levels off above 500 microns and holds at a steady value after the pump is isolated (no continuous rise), it indicates moisture boiling off at that vacuum level. If the reading continuously rises (decays) after isolation, that indicates a leak. These require different responses: moisture requires continued evacuation or triple evacuation; a leak requires finding and repairing the joint before re-evacuating.'
-  },
-  // ============================================================
-
-  // ============================================================
-  // MWA A — Common Occupational Skills (~8 questions)
-  // ============================================================
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'A',
-    topicLabel: 'Common Occupational Skills (MWA A)',
-    chapter: 2,
-    difficulty: 'easy',
-    question: 'Before beginning work on an HVAC/R system, a mechanic must complete a hazard assessment. Under the Ontario Occupational Health and Safety Act (OHSA), who is ultimately responsible for ensuring this is done?',
-    options: [
-      'The apprentice assigned to the job.',
-      'The employer and the supervisor.',
-      'The Authority Having Jurisdiction (AHJ).',
-      'The building owner or property manager.'
-    ],
-    correctIndex: 1,
-    explanation: 'Under OHSA, the employer has the primary duty to ensure a safe workplace, and supervisors are responsible for ensuring workers follow safe work practices. While workers also have duties, the employer and supervisor bear ultimate legal responsibility for hazard assessment on site.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'A',
-    topicLabel: 'Common Occupational Skills (MWA A)',
-    chapter: 2,
-    difficulty: 'medium',
-    question: 'A mechanic is about to perform maintenance on a rooftop air handler. Which of the following correctly describes the "one person, one lock" rule in a LOTO procedure?',
-    options: [
-      'Only one mechanic is allowed to work on the equipment at a time.',
-      'Every worker performing maintenance must apply their own personal lock to every isolation point.',
-      'One supervisor applies a single lock on behalf of the entire crew.',
-      'A single lock is applied to the main electrical disconnect only.'
-    ],
-    correctIndex: 1,
-    explanation: 'The "one person, one lock" rule means that each individual worker who is exposed to the hazard must apply their own personal lock to every energy isolation point. No single person can remove another\'s lock. This ensures the equipment cannot be re-energized while any worker is still in the danger zone.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'A',
-    topicLabel: 'Common Occupational Skills (MWA A)',
-    chapter: 2,
-    difficulty: 'hard',
-    question: 'A mechanic isolates power to a rooftop unit at the disconnect and applies a personal lock. Before opening the control panel, what additional energy source MUST be verified?',
-    options: [
-      'The gas line shutoff valve must be verified closed.',
-      'The suction and liquid service valves must be front-seated.',
-      'Any stored charge in capacitors (motor run, motor start, VFD bus) must be allowed to dissipate and verified at zero volts.',
-      'The condensate drain must be plugged to prevent spills.'
-    ],
-    correctIndex: 2,
-    explanation: 'Capacitors in motor start circuits, motor run circuits, and especially VFD DC bus sections store potentially lethal charge even after the main disconnect is opened. LOTO on HVAC equipment must include waiting for the manufacturer-specified discharge time and then confirming zero voltage with a calibrated meter before touching any internal component.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'A',
-    topicLabel: 'Common Occupational Skills (MWA A)',
-    chapter: 2,
-    difficulty: 'easy',
-    question: 'A mechanic is working in a mechanical room where ammonia (R-717) refrigerant is used. What type of respiratory protection is required if an ammonia leak is detected?',
-    options: [
-      'An N95 particulate mask.',
-      'A half-face respirator with organic vapor cartridges.',
-      'A supplied-air (SCBA or airline) respirator rated for ammonia.',
-      'No respirator is needed if the room has natural ventilation.'
-    ],
-    correctIndex: 2,
-    explanation: 'Ammonia is both toxic and has a very low IDLH (Immediately Dangerous to Life or Health) of 300 ppm. Standard half-face respirators with OV/P100 cartridges do not provide adequate protection at concentrations near a leak. A supplied-air respirator (SCBA or airline breathing apparatus) is required for entry into an area with a known ammonia leak.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'A',
-    topicLabel: 'Common Occupational Skills (MWA A)',
-    chapter: 2,
-    difficulty: 'medium',
-    question: 'A permit-required confined space is identified at a job site. Which THREE conditions would require a confined space entry permit?',
-    options: [
-      'The space is large enough to enter, has limited means of entry/exit, and contains a potential hazardous atmosphere.',
-      'The space requires a ladder for access, is outdoors, and is used regularly by building staff.',
-      'The space is a walk-in cooler with a standard door, even if the refrigeration system is operating.',
-      'The space has restricted headroom but multiple doors and windows.'
-    ],
-    correctIndex: 0,
-    explanation: 'A permit-required confined space meets all three criteria: (1) large enough to bodily enter and perform work, (2) limited means of entry or exit, and (3) is not designed for continuous occupancy AND contains or has the potential to contain a serious hazard (hazardous atmosphere, engulfment hazard, converging walls, or another serious safety hazard).'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'A',
-    topicLabel: 'Common Occupational Skills (MWA A)',
-    chapter: 3,
-    difficulty: 'easy',
-    question: 'A new generation of mildly flammable refrigerants (A2L classification) is increasingly being used in equipment. What is the BEST resource for a mechanic to get current, accurate information on safe service procedures for these refrigerants?',
-    options: [
-      'Advice from a colleague who recently worked with a similar system.',
-      'Manufacturer-specific installation and service manuals, combined with ASHRAE Standard 15 and refrigerant safety data sheets.',
-      'General HVAC/R textbooks printed before 2020.',
-      'Online forums and trade blogs.'
-    ],
-    correctIndex: 1,
-    explanation: 'Primary sources — manufacturer documentation, CSA/ASHRAE standards, and SDS sheets — are the only reliable basis for safe service on equipment with A2L refrigerants. These refrigerants have specific requirements for leak detection, recovery equipment ratings, and ignition source elimination that are not consistently covered in older textbooks or informal sources.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'A',
-    topicLabel: 'Common Occupational Skills (MWA A)',
-    chapter: 4,
-    difficulty: 'medium',
-    question: 'A journeyperson mechanic completes a service call and adds 1.2 kg of R-410A to a commercial rooftop unit. What documentation is legally required in most Canadian provinces?',
-    options: [
-      'No documentation is required for amounts under 2 kg.',
-      'A refrigerant log recording the date, amount added, system identifier, and mechanic certification number.',
-      'A full commissioning report must be filed with the manufacturer.',
-      'A notification must be sent to Environment and Climate Change Canada within 24 hours.'
-    ],
-    correctIndex: 1,
-    explanation: "Canada's Ozone-depleting Substances and Halocarbon Alternatives Regulations require that records be kept for all refrigerant purchases, additions, recoveries, and disposals. The refrigerant log must include the substance type, quantity, date, system identifier, and the certification number of the technician. These records must be kept for a minimum of 5 years and made available for inspection."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'A',
-    topicLabel: 'Common Occupational Skills (MWA A)',
-    chapter: 4,
-    difficulty: 'medium',
-    question: 'When supervising an apprentice performing a brazing task for the first time, which instructional approach is MOST effective?',
-    options: [
-      'Hand the apprentice the torch and let them learn by trial and error.',
-      'Demonstrate the complete task, then observe the apprentice perform it, and provide specific corrective feedback immediately.',
-      'Describe the process verbally and ask the apprentice to read the textbook chapter before attempting.',
-      'Have the apprentice watch a video and then complete the task unsupervised.'
-    ],
-    correctIndex: 1,
-    explanation: 'The "show-do-review" (or "I do, you do, we review") model is recognized as the most effective instructional method for trade skills. The journeyperson demonstrates the full task correctly, the apprentice replicates it under direct observation, and feedback is given immediately while the experience is fresh. This approach builds both competency and confidence safely.'
-  },
-
-  // ============================================================
-  // MWA B — Routine Trade Activities (~16 questions)
-  // ============================================================
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'B',
-    topicLabel: 'Routine Trade Activities (MWA B)',
-    chapter: 6,
-    difficulty: 'easy',
-    question: 'When brazing copper-to-copper refrigerant fittings, which filler metal does NOT require flux?',
-    options: [
-      '45% silver solder (Sil-Fos 45)',
-      'Phosphor-copper (PhosCopper / BCuP-2)',
-      'Brass filler rod',
-      '15% silver solder'
-    ],
-    correctIndex: 1,
-    explanation: 'Phosphor-copper (BCuP-2, ~94% copper / 6% phosphorus) is self-fluxing on copper-to-copper joints because the phosphorus acts as a deoxidizer. Flux is required when brazing copper to brass, copper to steel, or when using 45% silver alloys, as these do not contain a self-fluxing element.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'B',
-    topicLabel: 'Routine Trade Activities (MWA B)',
-    chapter: 6,
-    difficulty: 'medium',
-    question: 'When cutting copper refrigerant tubing with a tube cutter, why is it critical to ream the cut end before brazing?',
-    options: [
-      'To increase the surface area for a stronger brazed joint.',
-      'To remove the internal burr that restricts flow and can break off into the system.',
-      'To allow the fitting to slide on more easily.',
-      'To create a flared end for a mechanical connection.'
-    ],
-    correctIndex: 1,
-    explanation: 'A tube cutter creates a smooth, square cut but rolls a burr into the inside of the tube. This burr reduces the internal cross-sectional area (increasing pressure drop) and, more critically, can break free during brazing or operation and travel through the system to clog a TXV orifice or strainer. Reaming restores full internal diameter before every brazed joint.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'B',
-    topicLabel: 'Routine Trade Activities (MWA B)',
-    chapter: 6,
-    difficulty: 'hard',
-    question: 'A recovery cylinder bears a yellow shoulder band and is rated at 400 PSI working pressure. It currently contains some R-410A liquid. What is the maximum fill level permitted before returning the cylinder?',
-    options: [
-      '100% of the cylinder\'s water volume capacity.',
-      '90% of the cylinder\'s water volume capacity.',
-      '80% of the cylinder\'s water volume capacity.',
-      '60% of the cylinder\'s water volume capacity.'
-    ],
-    correctIndex: 2,
-    explanation: 'DOT/TC regulations limit recovery cylinders to 80% of their water volume capacity (by weight). This 20% vapor space is mandatory to allow for thermal expansion of the liquid refrigerant. Overfilling a recovery cylinder is a serious safety violation — a liquid-full cylinder subjected to heat has no vapor space to absorb expansion and will hydrostatically rupture.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'B',
-    topicLabel: 'Routine Trade Activities (MWA B)',
-    chapter: 6,
-    difficulty: 'medium',
-    question: 'During evacuation, a micron gauge reads 450 microns. The vacuum pump is then isolated from the system. After 10 minutes, the reading has risen to 2,800 microns and is still climbing steadily. What does this indicate?',
-    options: [
-      'The system has achieved an acceptable vacuum.',
-      'There is residual moisture in the system boiling off.',
-      'There is a leak in the system or the hose connections.',
-      'The micron gauge battery is low and giving a false reading.'
-    ],
-    correctIndex: 2,
-    explanation: "A continuously rising (decaying) micron reading after the pump is isolated indicates a leak. The pressure rises because outside air (or system gases from an incompletely sealed joint) is entering the evacuated space. This is distinguished from moisture: moisture causes the reading to level off and hold at a steady mid-range value (typically 1,000–3,000 microns) rather than continuously climbing."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'B',
-    topicLabel: 'Routine Trade Activities (MWA B)',
-    chapter: 6,
-    difficulty: 'hard',
-    question: 'A 4-leg synthetic web sling is used to lift a 1,200 kg condensing unit. The slings form a 45° angle from vertical. The sling\'s rated WLL in a straight vertical lift is 800 kg per leg. Is this lift within the WLL?',
-    options: [
-      'Yes — four legs at 800 kg each provides 3,200 kg capacity, well over 1,200 kg.',
-      'No — at a 45° sling angle, the capacity factor is approximately 0.71, reducing each leg\'s effective WLL to ~568 kg; total effective capacity is ~2,272 kg which is adequate.',
-      'No — at a 45° sling angle, the capacity factor is approximately 0.71; however, a 4-leg sling is only rated as a 2-leg lift in calculations; total = 2 × 568 = 1,136 kg, which is BELOW the 1,200 kg load.',
-      'Yes — the angle has no effect on the WLL; the rating applies at any angle.'
-    ],
-    correctIndex: 2,
-    explanation: 'This is a critical rigging concept. First, the sling angle reduces capacity: at 45° from vertical, the sling tension factor is 1/sin(45°) ≈ 1.41, so each leg\'s effective WLL is 800 ÷ 1.41 ≈ 568 kg. Second, for multi-leg slings, engineering standards (ASME B30.9) rate a 4-leg sling as equivalent to 2 legs because load distribution is never perfectly equal. Effective capacity = 2 × 568 = 1,136 kg, which is below the 1,200 kg load. This lift is NOT safe as configured.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'B',
-    topicLabel: 'Routine Trade Activities (MWA B)',
-    chapter: 7,
-    difficulty: 'medium',
-    question: 'Why is dry nitrogen flowed through copper refrigerant tubing at low pressure (1–2 PSI) during the brazing process?',
-    options: [
-      'To cool the pipe and prevent the braze joint from overheating.',
-      'To prevent oxidation (scale/soot) on the internal pipe wall that would contaminate the system.',
-      'To test for leaks at the joint immediately after brazing.',
-      'To remove moisture from the pipe before sealing the system.'
-    ],
-    correctIndex: 1,
-    explanation: "When copper is heated to brazing temperatures in the presence of oxygen, copper oxide (black soot/scale) forms on the internal pipe wall. This scale flakes off during operation and can clog TXV orifices, strainer screens, and compressor valve ports. A slight positive pressure of dry nitrogen (1–2 PSI) displaces the oxygen from inside the pipe during heating, preventing oxidation entirely. The nitrogen flow must be maintained throughout the heat-up and cool-down phases."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'B',
-    topicLabel: 'Routine Trade Activities (MWA B)',
-    chapter: 7,
-    difficulty: 'hard',
-    question: 'A CO2 (R-744) transcritical refrigeration system requires a high-side pressure test before commissioning. What is the MOST important equipment consideration compared to testing a conventional R-404A system?',
-    options: [
-      'CO2 requires a lower test pressure than R-404A.',
-      'A standard nitrogen regulator is adequate for CO2 pressure testing.',
-      'CO2 high-side test pressures can exceed 1,400 kPa (200 PSI); a high-pressure-rated regulator and fittings rated for these pressures are required.',
-      'CO2 systems are tested with refrigerant vapor, not nitrogen.'
-    ],
-    correctIndex: 2,
-    explanation: 'CO2 (R-744) operates at dramatically higher pressures than conventional refrigerants. High-side design pressures for transcritical CO2 systems typically range from 12–14 MPa (1,740–2,030 PSI). Test pressures are correspondingly high. Standard nitrogen regulators (max output ~1,000 kPa / 145 PSI) are completely inadequate. High-pressure-rated regulators, hoses, and fittings rated for CO2 service are mandatory, and all personnel must be behind a blast shield during pressurization.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'B',
-    topicLabel: 'Routine Trade Activities (MWA B)',
-    chapter: 7,
-    difficulty: 'medium',
-    question: 'A system originally charged with R-410A develops a large leak in the vapor phase. After repairing the leak, the remaining charge in the system should be:',
-    options: [
-      'Topped up with new R-410A vapor to reach the correct charge weight.',
-      'Fully recovered, and the system recharged with a fresh, verified charge of R-410A liquid.',
-      'Left in place, as R-410A is a near-azeotropic blend that does not fractionate.',
-      'Supplemented with R-32 to compensate for the R-32 that leaked out preferentially.'
-    ],
-    correctIndex: 1,
-    explanation: "R-410A is a zeotropic blend of R-32 and R-125. Although it has very low temperature glide (~0.1°C) and is often called near-azeotropic, it CAN fractionate during vapor-phase leaks. R-32 has a higher vapor pressure and leaks out preferentially, changing the composition of the remaining blend. The correct procedure after a vapor-phase leak on any blended refrigerant is to recover the remaining charge fully, weigh it, and recharge with a fresh, verified-composition cylinder of liquid R-410A."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'B',
-    topicLabel: 'Routine Trade Activities (MWA B)',
-    chapter: 7,
-    difficulty: 'easy',
-    question: 'Which lubricating oil is REQUIRED in a system using an HFC refrigerant such as R-134a?',
-    options: [
-      'Mineral oil (MO)',
-      'Alkylbenzene oil (AB)',
-      'Polyolester oil (POE)',
-      'Polyalkylene glycol oil (PAG)'
-    ],
-    correctIndex: 2,
-    explanation: 'HFC refrigerants are not miscible with mineral oil or alkylbenzene oil. These oils would separate from the refrigerant and accumulate on heat-transfer surfaces, dramatically reducing efficiency and potentially starving bearings of lubrication. Polyolester (POE) oil is miscible with HFCs and is the standard lubricant for all HFC and most HFO refrigerant systems. PAG oil is primarily limited to automotive AC applications.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'B',
-    topicLabel: 'Routine Trade Activities (MWA B)',
-    chapter: 7,
-    difficulty: 'hard',
-    question: 'A mechanic opens a sealed container of POE oil to add it to a new compressor. The oil is accidentally left open and exposed to the shop air for about 20 minutes. What should the mechanic do?',
-    options: [
-      'Use the oil — 20 minutes of exposure is acceptable per manufacturer guidelines.',
-      'Discard the exposed oil and use oil from a freshly opened, sealed container.',
-      'Add a desiccant packet to the oil container before use to absorb the moisture.',
-      'Boil the oil at 100°C for 10 minutes to drive off the absorbed moisture.'
-    ],
-    correctIndex: 1,
-    explanation: 'POE oil is extremely hygroscopic — it absorbs moisture from the air at a rate many times greater than mineral oil. Even brief exposure (minutes) to ambient air can introduce enough moisture to cause acid formation within the refrigerant system when the oil contacts HFC refrigerant at operating temperatures. The only safe action is to discard the exposed oil and use oil from a freshly punctured, sealed container. Opened containers must be resealed with dry nitrogen or used immediately.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'B',
-    topicLabel: 'Routine Trade Activities (MWA B)',
-    chapter: 7,
-    difficulty: 'medium',
-    question: 'When routing low-voltage control wiring (24V) near a variable frequency drive (VFD) output, which wiring practice is MOST important?',
-    options: [
-      'Using the largest available wire gauge to minimize resistance.',
-      'Using shielded twisted-pair (STP) cable and routing it in a separate conduit away from VFD output wiring.',
-      'Using standard NMD-90 wire is acceptable since the voltage is only 24V.',
-      'Running all wiring in the same conduit to keep the installation neat.'
-    ],
-    correctIndex: 1,
-    explanation: 'VFD output conductors carry high-frequency switching noise (PWM waveforms) that generates strong electromagnetic interference (EMI). This EMI is easily induced into adjacent low-voltage control wiring, causing sensor errors, control instability, and false fault codes. Shielded twisted-pair cable and physical separation in a dedicated conduit are both required to prevent EMI coupling. The shield must be grounded at one end only (typically the controller end) to prevent ground loops.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'B',
-    topicLabel: 'Routine Trade Activities (MWA B)',
-    chapter: 8,
-    difficulty: 'medium',
-    question: 'On a P&ID (Piping and Instrumentation Diagram) for a chilled water system, a circle with a "T" inside and the designation "TT-101" refers to what type of instrument?',
-    options: [
-      'A temperature transmitter that sends a 4–20 mA signal to the controller.',
-      'A thermostat that directly opens or closes a circuit at a set temperature.',
-      'A thermal expansion valve with a 101-inch capillary tube.',
-      'A test and balancing port for temperature measurement.'
-    ],
-    correctIndex: 0,
-    explanation: 'In standard ISA (Instrumentation, Systems, and Automation) P&ID notation, the first letter "T" indicates the measured variable is Temperature, the second letter "T" indicates the instrument type is a Transmitter (as opposed to "C" for controller, "I" for indicator, or "S" for switch). "TT-101" is a temperature transmitter that typically outputs a 4–20 mA analog signal proportional to temperature range.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'B',
-    topicLabel: 'Routine Trade Activities (MWA B)',
-    chapter: 8,
-    difficulty: 'easy',
-    question: 'A pressure-temperature (P/T) chart for R-410A shows a saturation pressure of 1,220 kPa at 30°C. A mechanic measures a suction pressure of 1,220 kPa and a suction line temperature of 38°C. What is the evaporator superheat?',
-    options: [
-      '0°C — the refrigerant is saturated.',
-      '8°C',
-      '30°C',
-      '38°C'
-    ],
-    correctIndex: 1,
-    explanation: 'Superheat = Actual suction line temperature − Saturation temperature at measured suction pressure. Saturation temperature at 1,220 kPa = 30°C (from the P/T chart). Suction line temperature = 38°C. Superheat = 38°C − 30°C = 8°C. This is a normal superheat reading for a TXV-controlled comfort cooling system (target: 8–12°C).'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'B',
-    topicLabel: 'Routine Trade Activities (MWA B)',
-    chapter: 8,
-    difficulty: 'medium',
-    question: 'A mechanic is preparing to cut through a concrete pad on a commercial property to run refrigerant piping. What MUST be done before any ground penetration?',
-    options: [
-      'Notify the building owner at least 5 business days in advance.',
-      'Contact the underground utility locating service (Ontario One Call — 1-800-400-2255) and wait for locates to be marked.',
-      'Visually inspect the area and proceed if no utilities are visible.',
-      'Review the original building drawings and proceed if no utilities are shown.'
-    ],
-    correctIndex: 1,
-    explanation: 'Ontario Regulation 22/04 (under the OHSA) and the Ontario Underground Infrastructure Notification System Act require contacting Ontario One Call (1-800-400-2255) at least 5 business days before any ground disturbance. Visual inspection and old drawings are both inadequate — utilities are frequently installed after original construction and may not be on record. Striking a buried gas line or high-voltage cable can be fatal and carries serious legal liability.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'B',
-    topicLabel: 'Routine Trade Activities (MWA B)',
-    chapter: 7,
-    difficulty: 'hard',
-    question: 'A triple evacuation is being performed on a newly piped refrigeration system. After the first evacuation reaches 1,500 microns, the system is broken with dry nitrogen. What is the PRIMARY purpose of the nitrogen break?',
-    options: [
-      'To pressure-test the system for leaks between evacuation passes.',
-      'To dilute and carry away residual moisture vapour that boiled off during the first evacuation.',
-      'To cool the system before the second evacuation begins.',
-      'To verify the vacuum pump is working correctly.'
-    ],
-    correctIndex: 1,
-    explanation: 'During the first evacuation, moisture in the system absorbs heat and changes phase, lowering the temperature of the tubing walls. Some moisture may not fully vaporize at this temperature/pressure combination. When nitrogen is introduced, it mixes with the residual moisture vapour and carries it to a higher concentration in the vapor phase. When the system is evacuated again, this moisture is much easier to remove. The process is repeated (typically three times) until the final evacuation reaches and holds below 500 microns.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'B',
-    topicLabel: 'Routine Trade Activities (MWA B)',
-    chapter: 6,
-    difficulty: 'medium',
-    question: 'What is the minimum recommended vacuum level a properly functioning two-stage vacuum pump should achieve before it is considered adequate for deep system evacuation?',
-    options: [
-      '25 inches of mercury (Hg)',
-      '29 inches of mercury (Hg)',
-      '500 microns (0.5 mmHg)',
-      '5,000 microns (5 mmHg)'
-    ],
-    correctIndex: 2,
-    explanation: 'The industry standard target for system evacuation is 500 microns (0.5 mmHg absolute), measured with a calibrated electronic micron gauge. Manifold gauges that read in inches of mercury are not suitable for measuring deep vacuum — 29.9 in. Hg represents only ~2,540 microns, which is far above the 500-micron target. A properly maintained two-stage vacuum pump should be capable of reaching below 100 microns in the pump itself when blank-flanged.'
-  },
-
-  // ============================================================
-  // MWA C — Plans Installation (~13 questions)
-  // ============================================================
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'C',
-    topicLabel: 'Plans Installation (MWA C)',
-    chapter: 10,
-    difficulty: 'easy',
-    question: 'CSA Standard B52 governs the installation of refrigeration systems in Canada. Which of the following is a primary requirement of B52 for equipment placed in a machinery room?',
-    options: [
-      'All equipment must be painted safety yellow.',
-      'The room must have mechanical ventilation capable of removing leaked refrigerant to maintain concentrations below the occupational exposure limit.',
-      'A minimum room temperature of 18°C must be maintained.',
-      'The AHJ must be present during all commissioning activities.'
-    ],
-    correctIndex: 1,
-    explanation: 'CSA B52 requires that machinery rooms housing refrigerant-containing equipment have mechanical ventilation systems that activate automatically on refrigerant detection. The ventilation must be sufficient to prevent refrigerant concentrations from exceeding the occupational exposure limits and to prevent hazardous accumulations. The specific requirements vary by refrigerant safety class (A1 vs. B2L vs. A2L).'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'C',
-    topicLabel: 'Plans Installation (MWA C)',
-    chapter: 10,
-    difficulty: 'hard',
-    question: 'When calculating the cooling load for a commercial space, which of the following represents a LATENT heat gain?',
-    options: [
-      'Solar radiation through a south-facing glass wall.',
-      'Heat generated by 20 computers running at full load.',
-      'Moisture added to the space by 50 occupants.',
-      'Conduction through the roof from a hot day.'
-    ],
-    correctIndex: 2,
-    explanation: 'Latent heat gain involves a change in moisture content (humidity) of the air, not a change in temperature. Occupant respiration and perspiration add water vapour to the space — this is latent heat that the air conditioning system must remove through condensation on the evaporator coil. Solar radiation, computer heat, and roof conduction all raise the air temperature without adding moisture — these are sensible heat gains.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'C',
-    topicLabel: 'Plans Installation (MWA C)',
-    chapter: 10,
-    difficulty: 'hard',
-    question: 'A refrigeration system\'s condenser is sized with a heat rejection capacity of 50 kW. The system\'s compressor is rated at 35 kW cooling capacity. Approximately what is the compressor\'s heat of compression (power input)?',
-    options: [
-      '5 kW',
-      '15 kW',
-      '35 kW',
-      '50 kW'
-    ],
-    correctIndex: 1,
-    explanation: 'The heat balance equation for a refrigeration system is: Heat Rejection (condenser) = Cooling Capacity (evaporator) + Heat of Compression (compressor power input). Therefore: Heat of Compression = 50 kW − 35 kW = 15 kW. This also correlates to a coefficient of performance (COP) of 35/15 ≈ 2.3, which is reasonable for a commercial refrigeration system. The condenser must always reject both the heat absorbed at the evaporator AND the heat added by the compressor.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'C',
-    topicLabel: 'Plans Installation (MWA C)',
-    chapter: 10,
-    difficulty: 'medium',
-    question: 'When sizing refrigerant piping, a suction line that is too LARGE in diameter will cause which of the following problems?',
-    options: [
-      'Excessive pressure drop, leading to high compression ratios.',
-      'Gas velocity too low to return oil to the compressor, leading to oil starvation.',
-      'Liquid refrigerant floodback to the compressor.',
-      'High suction superheat due to heat gain from the pipe walls.'
-    ],
-    correctIndex: 1,
-    explanation: 'Oil circulates throughout the refrigerant system mixed with refrigerant. In suction lines (especially vertical risers), the refrigerant gas must flow fast enough to carry oil droplets back to the compressor. A minimum velocity of approximately 150–450 m/min (500–1,500 fpm) is required for oil return in horizontal and vertical lines respectively. If the pipe is oversized, gas velocity falls below this threshold, oil accumulates in the suction line, and the compressor is eventually starved of lubrication, causing failure.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'C',
-    topicLabel: 'Plans Installation (MWA C)',
-    chapter: 11,
-    difficulty: 'medium',
-    question: 'On a construction project, a rooftop unit (RTU) is scheduled to be craned into place on Week 8. Which preceding task is on the CRITICAL PATH for this activity?',
-    options: [
-      'Installing the interior diffusers and grilles.',
-      'Setting, flashing, and inspecting the roof curb.',
-      'Completing the refrigerant piping rough-in inside the building.',
-      'Programming the building automation system.'
-    ],
-    correctIndex: 1,
-    explanation: "The roof curb must be set on the roof deck, properly flashed by the roofing contractor, and inspected before the RTU can be craned and placed. If the curb is not in place, the RTU cannot be set — there is no alternative sequence. This makes the curb installation a critical path activity for RTU placement. Interior diffusers, rough-in piping, and BAS programming can all proceed in parallel and don't directly block the crane activity."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'C',
-    topicLabel: 'Plans Installation (MWA C)',
-    chapter: 11,
-    difficulty: 'easy',
-    question: 'Before a large chiller is delivered to a job site, what electrical information must the mechanic confirm with the electrical contractor?',
-    options: [
-      'The colour of the equipment disconnect switch.',
-      'The supply voltage, phase, frequency, MCA (Minimum Circuit Ampacity), and MOP (Maximum Overcurrent Protection) matching the equipment nameplate.',
-      'Whether the electrical contractor has a journeyperson on site that day.',
-      'The cost per kilowatt-hour charged by the local utility.'
-    ],
-    correctIndex: 1,
-    explanation: 'Voltage, phase, and frequency must exactly match the equipment nameplate. The supply conductor must meet or exceed the MCA (Minimum Circuit Ampacity) specified on the nameplate, and the fuse or breaker size must not exceed the MOP (Maximum Overcurrent Protection). Confirming these parameters before equipment delivery prevents the costly scenario of receiving a 208V/3-phase chiller when only 600V/3-phase service is available at the disconnect.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'C',
-    topicLabel: 'Plans Installation (MWA C)',
-    chapter: 11,
-    difficulty: 'medium',
-    question: 'During a material take-off for a new refrigeration installation, which category is most commonly overlooked and causes project delays?',
-    options: [
-      'Major components (compressors, condensers, evaporators)',
-      'Consumables such as nitrogen, silver solder, flux, and vacuum pump oil',
-      'Refrigerant cylinders',
-      'Electrical disconnects'
-    ],
-    correctIndex: 1,
-    explanation: 'Major components are prominent in drawings and specifications and are rarely forgotten. Consumables — nitrogen gas, brazing alloys, flux, PTFE tape, acid-neutralizing flush, and vacuum pump oil — are small individual items that are easily overlooked in the MTO process but are needed for nearly every step of the installation. Running out of nitrogen mid-installation, for example, can halt brazing operations for a day while waiting for resupply.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'C',
-    topicLabel: 'Plans Installation (MWA C)',
-    chapter: 12,
-    difficulty: 'hard',
-    question: 'A commercial refrigeration rack system originally designed for R-22 is being retrofitted to R-448A (a low-GWP HFO/HFC blend). After recovering the R-22 and changing the oil to POE, what additional component change is MOST likely required?',
-    options: [
-      'Replacing all copper refrigerant piping with stainless steel.',
-      'Replacing the TXV orifice or the entire TXV to match R-448A\'s pressure/flow characteristics.',
-      'Installing a liquid receiver with a 50% larger capacity.',
-      'Replacing all electrical wiring with high-temperature rated cable.'
-    ],
-    correctIndex: 1,
-    explanation: "R-448A has different thermophysical properties from R-22, including different pressure-temperature relationships and liquid density. The TXV that was correctly sized for R-22's flow rate and pressure drop may be severely undersized or oversized for R-448A, resulting in poor control and either floodback or excessive superheat. At minimum, the orifice must be re-evaluated against the new refrigerant's capacity tables; in many cases, the entire valve body requires replacement."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'C',
-    topicLabel: 'Plans Installation (MWA C)',
-    chapter: 12,
-    difficulty: 'medium',
-    question: 'A supply fan motor running at full speed consumes 15 kW. A VFD is installed and the fan speed is reduced to 80% of its original speed. According to the Affinity Laws, what is the approximate new power consumption?',
-    options: [
-      '12 kW (80% of original)',
-      '9.6 kW (64% of original)',
-      '7.68 kW (51.2% of original)',
-      '6 kW (40% of original)'
-    ],
-    correctIndex: 2,
-    explanation: "The Affinity Laws state that fan power varies as the CUBE of the speed ratio. New Power = Original Power × (New Speed / Original Speed)³. New Power = 15 kW × (0.80)³ = 15 × 0.512 = 7.68 kW. This represents a 49% reduction in power consumption for only a 20% reduction in speed — which is why VFDs provide such significant energy savings on fan and pump applications. This is a high-frequency exam calculation."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'C',
-    topicLabel: 'Plans Installation (MWA C)',
-    chapter: 10,
-    difficulty: 'medium',
-    question: 'What is the minimum clearance requirement around refrigeration equipment that a mechanic must verify during layout planning?',
-    options: [
-      'A standard 600 mm (24 inches) on all sides for all equipment.',
-      'The clearances specified by the equipment manufacturer in the installation manual, which override generic rules.',
-      '1,000 mm (39 inches) on all sides to comply with CSA B52.',
-      'No clearance is required if the equipment is accessible from the front only.'
-    ],
-    correctIndex: 1,
-    explanation: "There is no single universal clearance requirement. Manufacturer installation manuals specify the exact minimum clearances required for proper airflow, safe operation, and service access — and these clearances vary widely between equipment types and brands. Manufacturer specifications are typically enforced as a condition of the equipment warranty and are referenced by the AHJ during inspection. CSA B52 defers to manufacturer requirements for equipment clearances."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'C',
-    topicLabel: 'Plans Installation (MWA C)',
-    chapter: 12,
-    difficulty: 'medium',
-    question: 'After completing a VFD upgrade on a chilled water pump system, what measurement should be taken to document energy savings for a government incentive program?',
-    options: [
-      'The noise level reduction in the mechanical room.',
-      'A comparison of measured kWh consumption before and after the upgrade under similar operating conditions.',
-      'The number of hours the pump runs per year.',
-      'The inlet water temperature to the chiller.'
-    ],
-    correctIndex: 1,
-    explanation: "Energy incentive programs (like Save on Energy in Ontario) require verification of energy savings per the IPMVP (International Performance Measurement and Verification Protocol). The standard method is to measure baseline kWh consumption before the retrofit, install the upgrade, and measure post-retrofit consumption under similar load conditions (same season, similar occupancy). The difference represents verified savings and is used to calculate the incentive payment."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'C',
-    topicLabel: 'Plans Installation (MWA C)',
-    chapter: 11,
-    difficulty: 'easy',
-    question: 'Which of the following permits is required before beginning refrigerant piping work on a new commercial building in Ontario?',
-    options: [
-      'A federal Transport Canada refrigerant handling certificate.',
-      'A municipal mechanical permit (Building Permit for mechanical work).',
-      'A Ministry of Labour construction notice.',
-      'No permit is required if the system charge is under 10 kg.'
-    ],
-    correctIndex: 1,
-    explanation: 'In Ontario, mechanical work on new buildings (including refrigerant piping) requires a municipal Building Permit that covers the mechanical system. The permit must be obtained before work begins, and the installation must pass a rough-in inspection and a final inspection by the local building department. The charge size does not exempt the contractor from permit requirements.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'C',
-    topicLabel: 'Plans Installation (MWA C)',
-    chapter: 10,
-    difficulty: 'hard',
-    question: 'A walk-in freezer operates in a grocery store. When calculating the refrigeration load, which factor contributes the MOST to the infiltration load?',
-    options: [
-      'The R-value of the wall insulation panels.',
-      'The frequency and duration of door openings during store hours.',
-      'The wattage of the LED lighting inside the cooler.',
-      'The temperature of the compressor discharge gas.'
-    ],
-    correctIndex: 1,
-    explanation: "Infiltration through open doorways is typically the single largest refrigeration load component in walk-in coolers and freezers in commercial applications. Every time a door opens, warm, humid store air rushes in. The energy required to cool this air and condense its moisture content is substantial. This is why walk-in freezers in high-traffic areas use air curtains, strip curtains, and automatic door closers — to minimize the infiltration load during the door-opening events that occur hundreds of times per day."
-  },
-
-  // ============================================================
-  // MWA D — Performs Installation (~21 questions)
-  // ============================================================
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 14,
-    difficulty: 'easy',
-    question: 'A split-system condensing unit is installed on a concrete pad. The mechanic discovers the pad is sloped 3° to one side. Why is this a concern?',
-    options: [
-      'It violates aesthetic installation standards.',
-      'A sloped condensing unit may cause the compressor crankcase oil to pool away from the oil pickup screen, leading to inadequate lubrication.',
-      'The airflow pattern through the condenser coil will be uneven, reducing efficiency by 50%.',
-      'The refrigerant piping connections will be under mechanical stress.'
-    ],
-    correctIndex: 1,
-    explanation: 'Compressors rely on an oil pickup screen submerged in the crankcase oil sump. If the unit is significantly out of level, the oil surface tilts and the pickup screen may be exposed, especially during startup. Even a brief period of dry running can cause irreversible bearing damage. Manufacturers typically specify a maximum allowable tilt of 1–3° from level. Shims or a new pad must be used to achieve level installation.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 14,
-    difficulty: 'hard',
-    question: 'On a refrigeration system with a compressor 10 metres below the evaporator, a suction line oil trap (P-trap) is installed at the base of the vertical riser. What is the function of a SECOND trap installed 6 metres up the riser?',
-    options: [
-      'To act as a moisture separator before the refrigerant reaches the compressor.',
-      'To collect oil that has drained down from above during off-cycles and re-entrain it into the gas stream during the next on-cycle.',
-      'To reduce the pressure drop across the suction riser.',
-      'To prevent liquid refrigerant from reaching the compressor during startup.'
-    ],
-    correctIndex: 1,
-    explanation: 'During off-cycles, oil that was previously carried up the riser drains back down by gravity to the trap at the bottom. Without intermediate traps on tall risers (>6–8 m), the bottom trap becomes overfilled with oil. At startup, this oil dump into the compressor can cause liquid slugging. Intermediate traps at regular intervals collect oil that drains down during off-cycles and re-entrain small amounts of oil into the gas stream during on-cycles, preventing oil buildup at the bottom trap.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 14,
-    difficulty: 'medium',
-    question: 'In what order should components be installed in the liquid line of a refrigeration system, reading from the condenser outlet toward the metering device?',
-    options: [
-      'Filter-Drier → Sight Glass → Solenoid Valve → TXV',
-      'Receiver → Sight Glass → Filter-Drier → Solenoid Valve → TXV',
-      'Sight Glass → Filter-Drier → Receiver → TXV',
-      'Solenoid Valve → Filter-Drier → Sight Glass → TXV'
-    ],
-    correctIndex: 1,
-    explanation: 'The correct liquid line sequence is: Condenser → Receiver → King/Outlet Valve → Filter-Drier → Sight Glass/Moisture Indicator → Solenoid Valve → TXV. The filter-drier must be upstream of the sight glass (so the sight glass shows you if the drier is restricting) and upstream of the TXV (to protect the orifice). The sight glass is positioned after the drier so it shows the condition of the refrigerant actually entering the metering device.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 14,
-    difficulty: 'medium',
-    question: 'A refrigerant suction line passes through an unconditioned space (attic) before entering the building. What installation step is MOST critical in this location?',
-    options: [
-      'The pipe must be painted silver to reflect sunlight.',
-      'The pipe must be insulated with closed-cell insulation to prevent heat gain and suction superheat increase.',
-      'The pipe diameter must be increased by one size in unconditioned spaces.',
-      'A pressure relief valve must be installed at the highest point.'
-    ],
-    correctIndex: 1,
-    explanation: 'Suction lines in unconditioned spaces (hot attics, exterior walls) are exposed to ambient temperatures much higher than the refrigerant saturation temperature. Without insulation, the refrigerant absorbs substantial heat, increasing suction superheat significantly. This raises the compressor suction temperature, increases discharge temperatures, reduces efficiency, and can cause compressor overheating. Closed-cell (non-vapour-permeable) insulation of adequate thickness is required to prevent both heat gain and surface condensation on the cold pipe.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 15,
-    difficulty: 'medium',
-    question: 'Where is the CORRECT location to install a duct-mounted supply air temperature sensor for a VAV air handling unit?',
-    options: [
-      'In the return air duct, 300 mm downstream from the return air grille.',
-      'In the mixed air plenum, before the cooling coil.',
-      'In the supply air duct, downstream of the cooling coil and heating coil, in a location with well-mixed, representative airflow.',
-      'At the face of the nearest supply diffuser.'
-    ],
-    correctIndex: 2,
-    explanation: "The supply air temperature sensor controls the cooling and heating coil valves to maintain the supply air setpoint. It must be located downstream of both coils in a duct section with fully mixed, representative airflow — not in thermal stratification zones near bends or duct transitions. Placement before the coils (mixed air) would measure outdoor/return air blend, not supply conditions. Placement at a diffuser is too far away and influenced by local conditions."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 15,
-    difficulty: 'hard',
-    question: 'A high-pressure safety cut-out switch is installed on a compressor discharge line. In terms of control wiring, how should this switch be wired relative to the compressor contactor?',
-    options: [
-      'In parallel with the compressor contactor coil — it energizes an alarm when pressure is high.',
-      'In series in the control circuit, wired as a hardwired safety interlock that de-energizes the contactor coil when the pressure switch opens.',
-      'Connected to the BAS analog input as a 4–20 mA signal for monitoring only.',
-      'In series with the compressor power supply conductors at line voltage.'
-    ],
-    correctIndex: 1,
-    explanation: 'Safety controls (high-pressure cut-out, low-pressure cut-out, oil pressure switch, freeze-stat) must be wired as hardwired series interlocks in the control circuit. When the safety trips (contact opens), it de-energizes the compressor contactor coil, which in turn opens the main power contacts to the compressor. Software-only limits in the BAS can be defeated by programming errors or controller failures. Hardwired interlocks function independently of the control software.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 15,
-    difficulty: 'medium',
-    question: 'When installing a BACnet MS/TP (RS-485) communication network, a 120-ohm end-of-line (EOL) termination resistor must be installed at:',
-    options: [
-      'Every device on the network.',
-      'The BAS workstation only.',
-      'Only at the two physical end devices of the daisy-chain network segment.',
-      'Every third device in the network to prevent signal reflection.'
-    ],
-    correctIndex: 2,
-    explanation: 'RS-485 networks (including BACnet MS/TP) require termination resistors equal to the cable\'s characteristic impedance (typically 120 ohms) at each end of the physical cable segment only — not at every device. Terminating at the two end points prevents signal reflections from bouncing back down the cable and causing data corruption. Installing resistors at additional points creates a parallel resistance that lowers the effective termination impedance and causes communication errors.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 16,
-    difficulty: 'easy',
-    question: 'A sheet metal duct installation requires sealing all joints and seams. Which sealing method is code-compliant for a sealed duct system per SMACNA standards?',
-    options: [
-      'Standard grey cloth duct tape.',
-      'Mastic sealant or UL-181-rated foil tape.',
-      'Fiberglass insulation wrapped tightly over the joint.',
-      'Silicone caulk rated for interior use.'
-    ],
-    correctIndex: 1,
-    explanation: "Standard grey cloth duct tape fails within 1–2 years from heat cycling and drying out, becoming completely ineffective. SMACNA standards and most building codes (including NECB) require duct sealing with water-based mastic sealant (brushed on and reinforced with mesh tape at transverse joints) or with UL-181 listed pressure-sensitive aluminum foil tape. These methods maintain their seal for the life of the ductwork."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 16,
-    difficulty: 'medium',
-    question: 'When installing flexible duct between a VAV box and a ceiling diffuser, what installation requirement is MOST important for maintaining design airflow?',
-    options: [
-      'The flexible duct must be as long as possible to absorb vibration.',
-      'The flexible duct must be kept as short as practical, fully extended without compression, with no sharp bends.',
-      'The flexible duct must be insulated with a minimum R-12 value.',
-      'The flexible duct inner liner must be painted with duct sealant.'
-    ],
-    correctIndex: 1,
-    explanation: "Flexible duct has corrugated inner walls that create significantly more friction resistance than smooth metal duct. When kinked, compressed, or installed with sharp bends, the resistance increases dramatically — studies show a single 90° kink can increase static pressure by 5–10 times the straight-run loss. The correct installation keeps flex duct as short as possible (< 1.5 m is best practice), fully extended and stretched, with gentle radius bends ≥ 1.5× the duct diameter."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 16,
-    difficulty: 'hard',
-    question: 'A fire damper is being installed in a 2-hour fire-rated wall assembly. What is a critical installation requirement per NFPA 80 and the Ontario Building Code?',
-    options: [
-      'The damper must be installed with the fusible link horizontal.',
-      'The damper sleeve must be secured to the wall with the correct sleeve thickness and length, with a breakaway duct connection on each side and access for inspection and resetting.',
-      'The damper must be installed with the blades parallel to airflow at all times.',
-      'Fire dampers are not required if the supply air duct is insulated with fire-rated insulation.'
-    ],
-    correctIndex: 1,
-    explanation: 'Fire damper installation is tightly prescribed: the damper sleeve must have the correct gauge and projection beyond the wall as specified by the manufacturer\'s UL listing. Breakaway duct connections (that release without transmitting force to the damper sleeve during wall expansion) are required on each side. An access door or panel must be provided for inspection of the fusible link and for manual resetting after actuation. The installation must exactly match the conditions of the UL listing for the fire-rated assembly.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 14,
-    difficulty: 'medium',
-    question: 'What is the purpose of installing seismic restraints on HVAC equipment in specified seismic zones?',
-    options: [
-      'To reduce vibration transmitted to the building structure during normal operation.',
-      'To prevent the equipment from moving, tipping, or becoming a projectile hazard during a seismic event.',
-      'To satisfy fire insurance requirements for all mechanical equipment.',
-      'To meet the wind load requirements of the National Building Code.'
-    ],
-    correctIndex: 1,
-    explanation: 'Seismic restraints are specifically designed to prevent equipment displacement, tipping, and detachment from their mounts during an earthquake. An unrestrained chiller or rooftop unit can shift off its pad, break refrigerant connections, and become a projectile hazard to occupants and emergency responders. In Canada, the NBC and OBC require seismic restraints on mechanical equipment in buildings located in seismic design categories above a defined threshold (based on ground motion values for the site).'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 16,
-    difficulty: 'medium',
-    question: 'A VAV box is installed in a ductwork system. What is the minimum straight duct requirement upstream of the VAV box flow sensor?',
-    options: [
-      'No straight duct is required.',
-      'At least 3–5 duct diameters of straight, unobstructed duct upstream of the flow sensor inlet.',
-      'At least 10 duct diameters of straight duct upstream.',
-      'A flow straightener must always be installed, regardless of duct geometry.'
-    ],
-    correctIndex: 1,
-    explanation: 'VAV box flow sensors (typically a multi-point averaging pitot tube or a flow cross) require a settled, undisturbed velocity profile to measure airflow accurately. Elbows, transitions, and branch takeoffs immediately upstream create turbulence that produces inaccurate flow readings, causing the VAV controls to deliver incorrect CFM to the zone. A minimum of 3–5 duct diameters of straight unobstructed duct upstream is required per most manufacturer installation manuals.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 14,
-    difficulty: 'easy',
-    question: 'A liquid line filter-drier is being replaced during a service call. In which orientation should the drier be installed for a horizontal liquid line?',
-    options: [
-      'Vertically, with the outlet at the top.',
-      'Horizontally, with the refrigerant flow direction arrow pointing toward the TXV.',
-      'At a 45° angle, with the outlet downward.',
-      'Any orientation is acceptable for liquid line driers.'
-    ],
-    correctIndex: 1,
-    explanation: "Liquid line driers are directional — they have an internal filter screen on the outlet side to catch any desiccant particles that might break loose. The flow direction arrow (always marked on the drier body) must point in the direction of refrigerant flow (toward the metering device). Installing a drier backward will cause the refrigerant to bypass the desiccant bed on the first pass and may push contaminants further into the system."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 15,
-    difficulty: 'hard',
-    question: 'During installation of a heat pump system, the reversing valve solenoid coil is found to be energized during the cooling mode. This means the solenoid is configured as:',
-    options: [
-      'A normally open (NO) valve that closes when energized.',
-      'Energized in cooling, de-energized in heating — the valve shifts the refrigerant flow path when the solenoid is powered.',
-      'Always energized to prevent the valve from sticking in one position.',
-      'A normally closed (NC) valve that opens only during defrost.'
-    ],
-    correctIndex: 1,
-    explanation: "Reversing valve solenoids can be configured either way depending on the manufacturer — some energize in heating mode, some in cooling mode. The key principle is that de-energized = the valve goes to its spring-return (default) position. Most manufacturers default to de-energized in heating mode, meaning if there's a control failure, the system defaults to heat (safer in cold climates). When a mechanic notes \"energized in cooling,\" they must understand that a wiring failure will cause the system to default to heating mode."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 14,
-    difficulty: 'medium',
-    question: 'A split-system air conditioner is installed on a rooftop. The refrigerant line set is 30 metres long — 15 metres longer than the factory-charged length. What action must be taken?',
-    options: [
-      'Nothing — the factory charge is sufficient for all installations.',
-      'Recover the factory charge and recharge with the exact correct amount for the actual installation.',
-      'Add refrigerant per the manufacturer\'s charge chart (typically listed in grams per metre of additional lineset).',
-      'Increase the pipe diameter to compensate for the extra length.'
-    ],
-    correctIndex: 2,
-    explanation: "Most mini-split and split-system manufacturers pre-charge their equipment for a standard line set length (typically 7.5–10 m). For each additional metre of line set beyond the standard length, additional refrigerant must be added per the manufacturer's published chart. For 15 extra metres, the additional charge might be (for example) 15 g/m × 15 m = 225 g added. The amount varies by refrigerant type and pipe diameter and must be taken from the specific product's documentation."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 16,
-    difficulty: 'medium',
-    question: 'When installing filters in a commercial AHU filter rack, what is the purpose of the MERV rating?',
-    options: [
-      'It indicates the maximum air velocity permitted through the filter.',
-      'It indicates the filter\'s ability to capture particles of various sizes — higher MERV = finer filtration.',
-      'It specifies the filter\'s fire resistance rating in minutes.',
-      'It indicates the filter\'s maximum differential pressure before replacement.'
-    ],
-    correctIndex: 1,
-    explanation: 'MERV (Minimum Efficiency Reporting Value) is an ASHRAE-defined scale from 1 to 16 (with HEPA filters extending beyond). Higher MERV values capture smaller particles: MERV 8 captures particles ≥ 3 μm, MERV 13 captures particles ≥ 0.3 μm (including most bacteria and virus-carrying aerosols). The trade-off is that higher MERV filters have greater resistance (higher initial static pressure) and require more frequent replacement and a fan capable of overcoming the added resistance.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 14,
-    difficulty: 'hard',
-    question: 'Why is a double suction riser used on refrigeration systems with wide capacity modulation (e.g., a system that can operate from 25% to 100% capacity)?',
-    options: [
-      'To increase total pipe cross-sectional area and reduce pressure drop at full capacity.',
-      'To maintain adequate gas velocity for oil return at both minimum and maximum loads.',
-      'To provide a redundant flow path in case one riser becomes blocked.',
-      'To reduce the amount of refrigerant charge required in the suction piping.'
-    ],
-    correctIndex: 1,
-    explanation: "A double suction riser solves the conflicting requirements of oil return at different load conditions. At minimum load (25%), refrigerant flow is low. If a single large riser were used, gas velocity would be too low to carry oil up. If a single small riser were used, pressure drop at full load would be excessive. The solution: a small riser (sized for 25–50% load) and a large riser (sized for full load) in parallel, with the large riser's inlet P-trap keeping it liquid-sealed at low loads. At low load, all flow is through the small pipe at adequate velocity. At high load, the P-trap purges and both pipes are active."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 15,
-    difficulty: 'easy',
-    question: 'When terminating control wiring in a terminal strip, which tool and technique ensures a reliable, vibration-resistant connection?',
-    options: [
-      'Stripping the wire and inserting it directly into the terminal without any preparation.',
-      'Using wire nuts to join the control cable to the terminal strip wiring.',
-      'Crimping a correctly sized ferrule onto the stripped conductor end before inserting it into the terminal.',
-      'Soldering the conductor to the terminal lug.'
-    ],
-    correctIndex: 2,
-    explanation: 'Ferrules (hollow metal crimps applied to the end of a stranded wire) prevent the individual strands from fraying and spreading over time. They provide a solid, reliable mechanical connection in terminal blocks, preventing loose strands from causing short circuits to adjacent terminals. Most industrial control panels and HVAC/R controller manufacturers specify or recommend ferrules on all stranded conductors. Soldering is inappropriate for terminal blocks (it creates a rigid joint prone to fatigue fracture under vibration).'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 14,
-    difficulty: 'medium',
-    question: 'When mounting a residential split-system indoor fan coil unit (air handler) in a ceiling mechanical space, which installation detail is MOST often overlooked and causes water damage?',
-    options: [
-      'The refrigerant line set insulation.',
-      'The primary condensate drain piping and installation of a secondary drain pan with a separate drain to a visible location.',
-      'The filter access panel orientation.',
-      'The return air grille size.'
-    ],
-    correctIndex: 1,
-    explanation: "Condensate drain overflow is one of the most common causes of water damage from HVAC equipment installed in ceilings. The primary drain pan and trap must be sized and pitched correctly for gravity drainage. A secondary drain pan (that catches overflow from the primary) must be installed under ceiling-mounted units, with its overflow drain piped to a conspicuous location (e.g., over a window) that would alert occupants to a blockage before a flood occurs. Many jurisdictions require this by code."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 16,
-    difficulty: 'hard',
-    question: 'Per SMACNA standards, what is the required insulation R-value for supply air ductwork located in an unconditioned attic space in a climate zone with significant heating and cooling loads (e.g., Southern Ontario)?',
-    options: [
-      'R-4 (RSI 0.7)',
-      'R-6 (RSI 1.06)',
-      'R-8 (RSI 1.41)',
-      'R-12 (RSI 2.11)'
-    ],
-    correctIndex: 2,
-    explanation: "ASHRAE 90.1 and the National Energy Code for Buildings (NECB) require a minimum insulation R-value of R-8 (RSI 1.4) for supply and return ductwork in unconditioned spaces (including attics) in climate zones similar to Southern Ontario. R-6 is the historical minimum and is still referenced in some older standards, but R-8 is the current code-minimum in most commercial applications. Some high-performance programs require R-12 or higher."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'D',
-    topicLabel: 'Performs Installation (MWA D)',
-    chapter: 14,
-    difficulty: 'medium',
-    question: 'An expansion tank is installed on a closed chilled water loop. What is its PRIMARY function?',
-    options: [
-      'To store extra chilled water when the system load is low.',
-      'To absorb the volumetric expansion of water as it warms up, preventing pressure spikes from rupturing components.',
-      'To provide a suction reservoir for the chilled water pump.',
-      'To separate air bubbles from the chilled water stream.'
-    ],
-    correctIndex: 1,
-    explanation: "Water expands approximately 0.023% per °C of temperature rise. In a closed loop, even modest temperature increases create significant pressure rise if there is no mechanism to absorb this volume change. The expansion tank (diaphragm or bladder type) contains a pre-charged nitrogen cushion that compresses as system water expands, keeping system pressure within the design range. Without an expansion tank, water temperature increases during off-cycles will cause the pressure relief valve to open repeatedly, wasting water and eventually damaging the valve."
-  },
-
-  // ============================================================
-  // MWA E — Performs Commissioning (~17 questions)
-  // ============================================================
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'E',
-    topicLabel: 'Performs Commissioning (MWA E)',
-    chapter: 18,
-    difficulty: 'easy',
-    question: 'Why must a crankcase heater be energized for a minimum of 24 hours before the FIRST startup of a compressor in a cold environment?',
-    options: [
-      'To bring the compressor oil to operating viscosity before the first start.',
-      'To drive refrigerant that has migrated into the crankcase oil during the off-period back into the system.',
-      'To pre-heat the suction gas before it enters the compressor.',
-      'To verify the electrical supply before running the compressor.'
-    ],
-    correctIndex: 1,
-    explanation: 'During extended off-periods (especially in cold weather), refrigerant migrates from the condenser and high-side piping toward the coldest point — often the compressor crankcase oil sump. This refrigerant dissolves in the oil, thinning it significantly. When the compressor starts, the sudden pressure drop causes the refrigerant to violently boil out of the oil, creating a foam that cannot lubricate bearings. The crankcase heater drives this refrigerant out of the oil before startup, preventing liquid slugging and oil foaming.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'E',
-    topicLabel: 'Performs Commissioning (MWA E)',
-    chapter: 18,
-    difficulty: 'medium',
-    question: 'Before starting a newly installed 3-phase scroll compressor, why is phase rotation critical?',
-    options: [
-      'Scroll compressors require specific phase rotation to maintain proper oil pressure.',
-      'Scroll compressors are direction-sensitive; reverse rotation causes them to not pump refrigerant and can destroy the scroll set within minutes.',
-      'Phase rotation only matters for centrifugal compressors — scroll compressors are not sensitive to rotation direction.',
-      'Reverse rotation on a scroll compressor causes high discharge pressure and a tripped high-pressure cut-out.'
-    ],
-    correctIndex: 1,
-    explanation: 'Scroll compressors have interlocking spiral scroll sets that are designed to pump in one rotational direction only. If the motor rotates in the wrong direction (due to incorrect phase sequencing), the scrolls orbit backward. This does not pump refrigerant (resulting in nearly equal suction and discharge pressures) and the scrolls wear against each other in the wrong direction, destroying the scroll set rapidly. Phase rotation is verified with a phase rotation meter before the first start, and corrected by swapping any two of the three power leads.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'E',
-    topicLabel: 'Performs Commissioning (MWA E)',
-    chapter: 18,
-    difficulty: 'hard',
-    question: 'A split-system air conditioner with a TXV is being commissioned. The system has the correct refrigerant charge by weight. The evaporator superheat is measured at 18°C (target is 8–12°C). What is the MOST likely cause?',
-    options: [
-      'The system is overcharged.',
-      'The TXV sensing bulb has lost its charge or is poorly clamped to the suction line.',
-      'The condenser coil is dirty.',
-      'There is moisture in the system.'
-    ],
-    correctIndex: 1,
-    explanation: "The TXV sensing bulb measures the suction line temperature and controls the valve opening to maintain target superheat. If the bulb has lost its refrigerant charge (a dead bulb), it loses sensing ability and the valve defaults to nearly closed — starving the evaporator and causing very high superheat. A poorly clamped bulb reads ambient temperature instead of suction line temperature, causing similar symptoms. A dirty condenser would cause high discharge pressure and low superheat (flooding). An overcharge causes low superheat."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'E',
-    topicLabel: 'Performs Commissioning (MWA E)',
-    chapter: 18,
-    difficulty: 'medium',
-    question: 'A zeotropic refrigerant blend (e.g., R-407C or R-454B) must always be charged as a LIQUID. What happens if it is charged as a VAPOR?',
-    options: [
-      'Nothing — vapor or liquid charging is acceptable for all refrigerants.',
-      'The system will overheat due to superheated vapor entering the low side.',
-      'Fractionation occurs — the lighter-boiling component leaves the cylinder first, leaving a different composition in the cylinder and delivering an off-spec blend to the system.',
-      'The compressor will flood back with liquid on the first start.'
-    ],
-    correctIndex: 2,
-    explanation: "Zeotropic blends are composed of refrigerants with different boiling points. When the cylinder is inverted and charged as liquid, the entire blend exits in the correct composition. If charged as vapor (upright cylinder), the component with the lowest boiling point (highest vapor pressure) boils off first and enters the system first, leaving a different blend ratio in the cylinder. The system ends up with an incorrect refrigerant composition that will not match the P/T chart, affecting all performance parameters."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'E',
-    topicLabel: 'Performs Commissioning (MWA E)',
-    chapter: 18,
-    difficulty: 'medium',
-    question: 'During control system startup, I/O verification is performed. A supply air temperature sensor reads 28°C on the BAS screen when the actual measured temperature with a reference thermometer is 21°C. What is the FIRST diagnostic step?',
-    options: [
-      'Replace the sensor immediately.',
-      'Verify the sensor type (thermistor NTC/PTC, RTD PT100/PT1000) matches what the controller input is programmed for, and check the sensor wiring for loose connections.',
-      'Recalibrate the BAS software offset to read 7°C lower.',
-      'Replace the controller input card.'
-    ],
-    correctIndex: 1,
-    explanation: "A 7°C offset is a classic symptom of a sensor type mismatch. For example, a PT1000 RTD will give incorrect readings on a controller configured for a PT100, or a 10k thermistor will give incorrect readings on a controller expecting a 20k thermistor. Before replacing hardware, verify the sensor type matches the controller input configuration. Also check wiring resistance (a loose connection adds resistance that reads as higher temperature on an RTD). Software offset corrections should only be applied for calibration trim after root cause is confirmed."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'E',
-    topicLabel: 'Performs Commissioning (MWA E)',
-    chapter: 19,
-    difficulty: 'hard',
-    question: 'An air-cooled condensing unit is running in 35°C ambient. The refrigerant is R-410A. Discharge pressure reads 3,100 kPa. From the R-410A P/T chart, the saturation temperature at 3,100 kPa is 45°C. The liquid line temperature is 38°C. What is the subcooling?',
-    options: [
-      '3°C',
-      '7°C',
-      '10°C',
-      '45°C'
-    ],
-    correctIndex: 1,
-    explanation: 'Subcooling = Saturation Temperature at discharge pressure − Measured liquid line temperature. Subcooling = 45°C − 38°C = 7°C. A subcooling of 7°C is within the typical acceptable range of 5–15°C for a TXV system. Low subcooling (< 5°C) indicates possible undercharge or a restriction upstream; high subcooling (> 20°C) may indicate overcharge or a malfunctioning head pressure control valve.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'E',
-    topicLabel: 'Performs Commissioning (MWA E)',
-    chapter: 19,
-    difficulty: 'medium',
-    question: 'During commissioning of a 3-phase scroll compressor, the unit runs but suction and discharge pressures equalize within 2 minutes of startup. The compressor motor is cool to the touch. What should the mechanic do FIRST?',
-    options: [
-      'Add more refrigerant — the system is severely undercharged.',
-      'Shut down immediately and check phase rotation with a phase rotation meter before restarting.',
-      'Adjust the TXV superheat setting.',
-      'Replace the compressor — internal valves have failed.'
-    ],
-    correctIndex: 1,
-    explanation: 'Equalizing suction and discharge pressures on a scroll compressor that is running (motor sounds fine, no trip) is the classic symptom of reverse rotation. The motor is cool because it is not doing compression work. The scrolls orbit in the wrong direction, producing no pressure differential. This is confirmed and corrected by checking phase rotation with a meter and swapping two supply phase leads. Running a scroll in reverse for more than a few minutes causes internal damage, so immediate shutdown is warranted.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'E',
-    topicLabel: 'Performs Commissioning (MWA E)',
-    chapter: 19,
-    difficulty: 'medium',
-    question: 'An air handling unit\'s cooling coil is designed to produce a 12°C temperature drop across the coil (entering air 26°C, leaving air 14°C). During commissioning, the measured leaving air temperature is 19°C. What is the MOST likely air-side cause?',
-    options: [
-      'The refrigerant charge is too low.',
-      'The coil is frosted over.',
-      'Total airflow through the unit is higher than the design CFM — the air is moving too fast across the coil for adequate heat transfer.',
-      'The supply air fan is running backward.'
-    ],
-    correctIndex: 2,
-    explanation: "If the fan is delivering more airflow than designed (e.g., due to incorrect sheave sizing or fan running on wrong speed tap), the air contact time with the coil surface is reduced. The air doesn't have enough time to cool to the design leaving air temperature, resulting in a higher LAT and a smaller temperature split. This is diagnosed by measuring the actual supply CFM with a flow hood or total pressure/velocity measurement and comparing to the design airflow."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'E',
-    topicLabel: 'Performs Commissioning (MWA E)',
-    chapter: 19,
-    difficulty: 'medium',
-    question: 'After completing commissioning of a new chiller and air handling system, what must be provided to the building owner before the project is considered complete?',
-    options: [
-      'The contractor\'s invoice only.',
-      'Completed start-up reports, as-built drawings, equipment manuals, warranty letters, and operator training.',
-      'A refrigerant recovery certificate.',
-      'A copy of the engineer\'s stamped drawings.'
-    ],
-    correctIndex: 1,
-    explanation: 'A complete project handover package includes: manufacturer start-up reports (signed by the factory or authorized technician); as-built drawings (redlined to show field deviations); operation and maintenance manuals for all equipment; warranty documents and registration confirmations; test, adjust, and balance (TAB) reports; and documented operator/facility manager training. Missing any of these items can void equipment warranties and expose the contractor to liability if the equipment fails.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'E',
-    topicLabel: 'Performs Commissioning (MWA E)',
-    chapter: 19,
-    difficulty: 'hard',
-    question: 'A VAV system is being commissioned and supply fan total static pressure is measured at 800 Pa, but the design calls for 650 Pa. All VAV boxes are fully open. What is the MOST likely cause?',
-    options: [
-      'The fan is undersized and needs to be replaced.',
-      'Duct leakage is causing additional airflow that increases the system resistance.',
-      'One or more duct sections are undersized, or a component (coil, filter, fire damper) has higher than designed pressure drop.',
-      'The VFD frequency is set too high.'
-    ],
-    correctIndex: 2,
-    explanation: "If all VAV boxes are fully open (minimum resistance), the total static pressure reading reflects only the resistance of the duct system, coils, filters, and terminal components. A higher-than-design static pressure reading with all zones open indicates an undersized duct section, a dirty or clogged coil/filter with higher resistance than expected, or a fire/smoke damper that is not fully open. The mechanic should measure static pressure at multiple points along the main duct to find where the excess pressure drop is occurring."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'E',
-    topicLabel: 'Performs Commissioning (MWA E)',
-    chapter: 18,
-    difficulty: 'medium',
-    question: 'During commissioning of a heat pump system in heating mode, the discharge pressure is 2,800 kPa and the saturation temperature at 2,800 kPa (R-410A) is 43°C. The liquid line temperature is 35°C. The suction pressure is 690 kPa (saturation temperature: 5°C). The suction line temperature is 14°C. What is the superheat and subcooling?',
-    options: [
-      'Superheat = 9°C, Subcooling = 8°C',
-      'Superheat = 5°C, Subcooling = 35°C',
-      'Superheat = 14°C, Subcooling = 43°C',
-      'Superheat = 43°C, Subcooling = 5°C'
-    ],
-    correctIndex: 0,
-    explanation: 'In heating mode, the indoor coil acts as the condenser. Subcooling = Saturation temp at condensing pressure − Liquid line temperature = 43°C − 35°C = 8°C. Superheat = Suction line temperature − Saturation temp at suction pressure = 14°C − 5°C = 9°C. Both readings are within normal ranges, indicating a properly charged and functioning system in heating mode. This question tests whether the student can apply the calculations regardless of operating mode.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'E',
-    topicLabel: 'Performs Commissioning (MWA E)',
-    chapter: 19,
-    difficulty: 'hard',
-    question: 'During air balancing of a multi-zone VAV system, one zone consistently delivers less airflow than the design CFM even when the VAV box damper is fully open. What is the MOST likely cause?',
-    options: [
-      'The thermostat in that zone is faulty.',
-      'Static pressure available at the VAV box inlet is insufficient due to undersized branch ductwork or excessive frictional resistance upstream.',
-      'The supply fan is running backward.',
-      'The VAV box actuator is wired incorrectly.'
-    ],
-    correctIndex: 1,
-    explanation: "A VAV box can only deliver its rated CFM if the inlet static pressure is at or above the minimum required (typically 25–75 Pa depending on the box model). If the ductwork feeding that branch is undersized, or if there are too many fittings (elbows, transitions) creating excessive friction loss, the available static pressure at the box inlet will be too low to achieve design CFM even with the damper fully open. The solution is to measure duct static pressure at the box inlet and compare to the box's minimum inlet pressure requirement."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'E',
-    topicLabel: 'Performs Commissioning (MWA E)',
-    chapter: 18,
-    difficulty: 'easy',
-    question: 'Before the first startup of a new installation, a mechanic verifies that all refrigerant service valves are in the correct position. In which position should suction and discharge service valves be set during normal operation?',
-    options: [
-      'Front-seated (fully clockwise) to isolate the gauge ports.',
-      'Mid-position to allow both gauge readings and system operation.',
-      'Back-seated (fully counterclockwise) to open the system to full flow.',
-      'A quarter-turn from front-seated to maximize metering.'
-    ],
-    correctIndex: 2,
-    explanation: "Service valves on compressors and components have three positions. Back-seated (fully counterclockwise) is the normal operating position — it opens the main port to full refrigerant flow and isolates the gauge port (prevents refrigerant from venting through the gauge port to atmosphere). Front-seated (fully clockwise) isolates the component for service. Mid-position opens the gauge port for reading pressures. Running a system with a service valve front-seated will result in immediate high-pressure trip or compressor damage."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'E',
-    topicLabel: 'Performs Commissioning (MWA E)',
-    chapter: 19,
-    difficulty: 'medium',
-    question: 'A refrigeration system\'s compression ratio is calculated at 14:1. Why is this a concern?',
-    options: [
-      'A compression ratio above 10:1 indicates the compressor is operating in an efficient range.',
-      'High compression ratios increase compressor discharge temperature, increase power consumption, and accelerate wear on internal components.',
-      'A compression ratio of 14:1 is normal for low-temperature refrigeration.',
-      'Compression ratio is only relevant for ammonia systems.'
-    ],
-    correctIndex: 1,
-    explanation: "Compression ratio = Absolute Discharge Pressure ÷ Absolute Suction Pressure. As compression ratio increases, the compressor must do more work to compress each kg of refrigerant, discharge temperatures rise (accelerating oil breakdown and damaging valve plates), volumetric efficiency drops (less refrigerant pumped per stroke), and mechanical wear increases. Ratios above 10:1 are generally considered the threshold for concern; above 12:1, many compressors overheat. For low-temperature applications, two-stage compression or a compressor rated for low-temperature operation is required."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'E',
-    topicLabel: 'Performs Commissioning (MWA E)',
-    chapter: 19,
-    difficulty: 'medium',
-    question: 'After commissioning a new DDC control system, the supply air temperature oscillates ±4°C around the setpoint continuously. What type of control issue does this describe, and what is the primary correction?',
-    options: [
-      'A setpoint error — adjust the temperature setpoint by 4°C.',
-      'PID loop instability (hunting) — typically corrected by reducing the proportional gain (or increasing the integral time) to make the control response less aggressive.',
-      'A failed cooling coil valve that is stuck oscillating.',
-      'Low refrigerant charge causing intermittent cooling output.'
-    ],
-    correctIndex: 1,
-    explanation: 'Continuous oscillation around setpoint is classic PID control instability, commonly called "hunting." It is usually caused by a proportional gain that is too high, making the control loop over-react to small errors. The correction is to reduce the proportional gain (Kp) or increase the integral time (Ti), making the loop respond more slowly and smoothly. This is a commissioning and optimization activity — "tuning" the PID loop is part of the mechanic\'s responsibilities during the E-14.03 task.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'E',
-    topicLabel: 'Performs Commissioning (MWA E)',
-    chapter: 19,
-    difficulty: 'hard',
-    question: 'During commissioning of a glycol secondary loop for a refrigeration system, the mechanic measures the glycol concentration with a refractometer and gets a reading corresponding to a freeze point of −15°C. The design calls for a −25°C freeze point. What action is required?',
-    options: [
-      'No action — a −15°C freeze point provides adequate protection for all applications.',
-      'Add water to dilute the glycol and lower the freeze point.',
-      'Drain some glycol solution and replace with pure propylene or ethylene glycol to increase concentration and lower the freeze point.',
-      'Add a chemical freeze-point depressant additive to achieve −25°C.'
-    ],
-    correctIndex: 2,
-    explanation: "The freeze point of a glycol/water mixture decreases (gets colder) as glycol concentration increases. At −15°C freeze point, the glycol concentration is too low — if the ambient or system temperature drops below −15°C, the fluid will freeze and rupture the piping. To lower the freeze point to −25°C, glycol concentration must be increased. This is done by removing some of the existing diluted solution and replacing it with undiluted glycol, then rechecking with the refractometer until the target freeze point is achieved."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'E',
-    topicLabel: 'Performs Commissioning (MWA E)',
-    chapter: 18,
-    difficulty: 'medium',
-    question: 'During control system commissioning, an I/O point labeled "CHW-V-01 (Chilled Water Valve)" is commanded to 100% open from the BAS. The chilled water flow through the coil does not increase. Which of the following is NOT a likely cause?',
-    options: [
-      'The valve actuator is not wired to the correct controller output.',
-      'The valve actuator is a fail-closed type and requires a 2–10V signal; the controller is outputting 0–10V.',
-      'The BAS point is mapped to the wrong controller address.',
-      'The chilled water pump on/off command is wired in parallel with the valve command.'
-    ],
-    correctIndex: 3,
-    explanation: "Options A, B, and C are all legitimate causes of a valve that does not respond to BAS commands. A wiring error, signal range mismatch (the actuator may require a 2–10V signal and won't open when the controller outputs 0V when at minimum), or an address mapping error are all common commissioning faults. Option D is incorrect because CHW pump control is a separate point — how the pump is wired has no effect on whether the valve actuator responds to its control signal."
-  },
-
-  // ============================================================
-  // MWA F — Maintenance and Service (~25 questions)
-  // ============================================================
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 21,
-    difficulty: 'easy',
-    question: 'During a routine PM inspection, a mechanic notices that the condenser coil on a rooftop unit is heavily fouled with cottonwood seeds and grease. What is the MOST direct impact of this fouling on system performance?',
-    options: [
-      'Increased suction pressure and low superheat.',
-      'Increased condensing pressure (head pressure) and increased power consumption.',
-      'Decreased suction pressure and high superheat.',
-      'Increased suction pressure and decreased discharge pressure.'
-    ],
-    correctIndex: 1,
-    explanation: "A fouled condenser coil restricts airflow and reduces the coil's ability to reject heat. The refrigerant cannot condense efficiently, so condensing pressure (head pressure) rises. Higher head pressure means the compressor must work harder to achieve the same compression ratio, increasing power consumption and reducing capacity. Left unaddressed, this eventually trips the high-pressure cut-out. This is the single most common cause of high-pressure faults on air-cooled equipment."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 21,
-    difficulty: 'medium',
-    question: 'When testing a run capacitor on a single-phase condenser fan motor during a maintenance inspection, a capacitor rated at 10 μF reads 8.2 μF on a capacitor tester. What should the mechanic do?',
-    options: [
-      'The capacitor is within tolerance — continue operation.',
-      'Replace the capacitor, as it is reading more than 6% below its rated value.',
-      'Recharge the capacitor with a capacitor charger.',
-      'Add a second capacitor in parallel to bring the total up to 10 μF.'
-    ],
-    correctIndex: 1,
-    explanation: 'Industry standard practice and most manufacturers specify that a run capacitor reading more than ±6% of its rated capacitance should be replaced. 10 μF × 6% = 0.6 μF; acceptable range = 9.4–10.6 μF. A reading of 8.2 μF is an 18% deviation — well outside tolerance. An underrated run capacitor causes the motor to draw higher current (stresses windings), run hotter, and have reduced starting torque, eventually leading to motor failure.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 21,
-    difficulty: 'medium',
-    question: 'A high-pressure safety cut-out on a commercial condenser is being tested during annual PM. The mechanic slowly blocks condenser airflow to raise discharge pressure. The cut-out trips at 3,800 kPa. The nameplate setting is 3,100 kPa. What does this indicate?',
-    options: [
-      'The safety is working correctly — it tripped before damaging pressure was reached.',
-      'The safety cut-out has a drifted set point and is no longer providing adequate protection; it must be recalibrated or replaced.',
-      'The system is operating normally; the nameplate is just a guideline.',
-      'The cut-out is hypersensitive and should have its setpoint increased.'
-    ],
-    correctIndex: 1,
-    explanation: "Safety controls must trip at or below their nameplate set point to protect the equipment. A safety that trips 700 kPa above its rated set point has drifted and is no longer providing the protection it was designed for. In the interim between the rated and actual trip points, the compressor, condenser, and piping are exposed to pressures that may exceed their design ratings. The safety must be replaced or recalibrated and the system tested again to confirm the correct trip point."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 21,
-    difficulty: 'easy',
-    question: 'Under Canada\'s Halocarbon Regulations, what is the annual refrigerant leak rate threshold that triggers enhanced leak inspection requirements for a system with a charge greater than 5 kg?',
-    options: [
-      '5% annual leak rate',
-      '10% annual leak rate',
-      '20% annual leak rate',
-      '30% annual leak rate'
-    ],
-    correctIndex: 1,
-    explanation: "Canada's Regulations Amending the Ozone-depleting Substances and Halocarbon Alternatives Regulations define a system with a charge > 5 kg that loses more than 10% of its total charge in a 12-month period as having an 'enhanced leak' that requires a comprehensive leak inspection, identification and repair of all leak sources, and additional documentation. This applies to commercial refrigeration, air conditioning, and heat pump equipment."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 22,
-    difficulty: 'hard',
-    question: 'An air-cooled condensing unit exhibits: HIGH suction pressure, HIGH discharge pressure, LOW superheat, and a FLOODED evaporator. What is the MOST likely diagnosis?',
-    options: [
-      'Restricted liquid line filter-drier.',
-      'Overcharged refrigerant system.',
-      'Bad compressor valves.',
-      'Non-condensable gas in the system.'
-    ],
-    correctIndex: 1,
-    explanation: "An overcharge increases the amount of liquid refrigerant in the system. The excess refrigerant floods the evaporator (reducing superheat), overfills the condenser (reducing surface area for heat rejection, raising discharge pressure), and backs up into the suction line (raising suction pressure). The combination of HIGH suction pressure + HIGH discharge pressure + LOW/zero superheat is the diagnostic signature of overcharge. Bad compressor valves would cause high suction + low discharge. Non-condensables cause high discharge only."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 22,
-    difficulty: 'medium',
-    question: 'A refrigeration system shows normal suction pressure, HIGH discharge pressure, and NORMAL superheat. The discharge temperature is very high. What is the MOST likely cause?',
-    options: [
-      'Undercharged refrigerant.',
-      'Non-condensable gases (air, nitrogen) in the refrigerant circuit.',
-      'Restricted TXV.',
-      'Compressor running backward.'
-    ],
-    correctIndex: 1,
-    explanation: "Non-condensable gases (air, nitrogen from an improper charging procedure) occupy space in the condenser that should be occupied by condensing refrigerant. They do not condense at system temperatures, so they accumulate in the top of the condenser and reduce effective condensing surface area. This causes discharge pressure to rise disproportionately — higher than what the P/T chart would predict for the ambient temperature. Normal suction pressure and superheat distinguish this from an overcharge (which would also raise suction pressure) or a dirty condenser."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 22,
-    difficulty: 'hard',
-    question: 'A system shows LOW suction pressure, LOW discharge pressure, HIGH superheat, and the suction line is frosted all the way back to the compressor. What does this indicate?',
-    options: [
-      'Overcharge of refrigerant.',
-      'Completely restricted liquid line or filter-drier.',
-      'Defective high-pressure cut-out.',
-      'Non-condensables in the system.'
-    ],
-    correctIndex: 1,
-    explanation: "A complete or severe restriction in the liquid line (typically a blocked filter-drier, kinked liquid line, or closed solenoid valve) starves the evaporator of liquid refrigerant. The small amount of refrigerant that gets past the restriction flashes to vapor rapidly and cannot absorb adequate heat. Suction pressure drops far below normal, the evaporator and suction line frost due to extreme drop in saturation temperature, discharge pressure drops (compressor is pumping vapor down to very low pressure), and superheat is very high. This symptom cluster distinguishes a liquid line restriction from a refrigerant undercharge (undercharge shows rising suction temp as the system hunts for refrigerant but won't typically cause suction-line frosting)."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 22,
-    difficulty: 'medium',
-    question: 'A single-phase compressor motor fails to start. The run capacitor tests good. What is the NEXT component to test?',
-    options: [
-      'The high-pressure cut-out switch.',
-      'The start capacitor and potential relay (or start relay).',
-      'The thermostat setpoint.',
-      'The liquid line solenoid valve.'
-    ],
-    correctIndex: 1,
-    explanation: 'Single-phase compressor motors typically use a start capacitor (for starting torque) switched by a potential relay (PTC relay or current relay) that disconnects the start capacitor once the motor reaches approximately 75% of its running speed. If the start capacitor has failed (common after the start winding is overloaded) or the potential relay has failed (stuck open or closed), the motor cannot generate enough starting torque to overcome the system pressure difference and will hum without starting. After confirming the run capacitor is good, start capacitor and relay testing is the logical next step.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 22,
-    difficulty: 'hard',
-    question: 'A megohmmeter (Megger) test at 500V DC on a compressor motor shows an insulation resistance of 0.8 MΩ between winding and ground. What does this indicate?',
-    options: [
-      'Excellent insulation — the motor is in perfect health.',
-      'Insulation resistance is below the 1 MΩ minimum threshold, indicating compromised winding insulation and impending motor failure.',
-      'The reading is normal for a motor that has been running for more than 10 years.',
-      'The Megger battery is low — the test must be repeated before drawing any conclusions.'
-    ],
-    correctIndex: 1,
-    explanation: 'Industry standard (IEEE 43) specifies a minimum insulation resistance of 1 MΩ for motors rated under 1 kV. A reading of 0.8 MΩ falls below this threshold, indicating that the winding insulation has been degraded by heat, moisture, or contamination. The motor is at risk of insulation breakdown, which would result in a ground fault. The recommended action is to plan for compressor replacement before a catastrophic failure occurs, rather than waiting for a complete breakdown burnout that contaminates the refrigerant system.'
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 22,
-    difficulty: 'medium',
-    question: 'A mechanic is troubleshooting a 3-phase condenser fan motor that trips on thermal overload after running for 15 minutes. The motor itself is cool. What is the MOST likely cause?',
-    options: [
-      'The motor windings are shorted to ground.',
-      'The phase current imbalance exceeds 10% — one leg is significantly higher than the others due to a voltage imbalance or a winding issue.',
-      'The overload relay is set too low for the motor\'s rated FLA.',
-      'The fan blades are bent and causing vibration.'
-    ],
-    correctIndex: 1,
-    explanation: "When a motor is cool but its thermal overload trips repeatedly, the overload is measuring excessive current on one or more legs rather than overall motor heat. A current imbalance of more than 2% (NEMA MG-1 standard) — caused by supply voltage imbalance or a developing winding problem — causes disproportionate current increase on the affected phase, which the single-element overload relay interprets as overcurrent. Measuring all three phase currents with a clamp meter will reveal the imbalance. Tripping on a cool motor is a classic clue that the issue is current imbalance, not heat."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 23,
-    difficulty: 'medium',
-    question: 'After recovering refrigerant from a system for compressor replacement, the recovered refrigerant weighs 30% less than the original charge. Before recharging with new refrigerant, what should the mechanic do?',
-    options: [
-      'Charge the system with fresh refrigerant — the missing 30% must have leaked out.',
-      'Investigate the cause of the missing charge before recharging — a 30% loss indicates a significant leak that must be found and repaired first.',
-      'Add refrigerant equivalent to 30% of the original charge without further investigation.',
-      'The difference is normal due to refrigerant losses during recovery.'
-    ],
-    correctIndex: 1,
-    explanation: "A 30% shortage is far more than normal recovery losses (which are typically less than 1–2% of the charge). This large discrepancy strongly indicates there is an active leak in the system — likely the same leak that caused the compressor to fail in the first place (liquid slugging from a flooded system, or low oil return from operating with a low charge). If the system is recharged without finding and repairing the leak, the new compressor will fail for the same reason. The leak must be found with a pressure test and electronic detector before recharging."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 23,
-    difficulty: 'hard',
-    question: 'After a motor burnout in a hermetic compressor, how many oil changes are typically required before the system oil is considered clean enough to protect the new compressor?',
-    options: [
-      'One oil change immediately after startup is sufficient.',
-      'Two to four oil changes over 24–48 hour operational intervals, testing oil with an acid test kit after each change until the TAN reads below 0.05 mg KOH/g.',
-      'Oil changes are not required — the new suction-line drier will absorb all contamination.',
-      'Seven oil changes over one week of continuous operation.'
-    ],
-    correctIndex: 1,
-    explanation: "After a burnout, acid and carbon are distributed throughout the entire refrigerant circuit (piping walls, heat exchangers, and oil). A single oil change cannot remove all contamination because acid-laden oil coats the pipe walls and is gradually washed back into the new oil by circulating refrigerant. The standard protocol is: install a suction-line acid drier, start the system, run for 24–48 hours, pull an oil sample, perform an acid test (TAN), change the oil and drier, and repeat. This cycle typically takes 2–4 iterations before the TAN drops below the acceptable threshold of 0.05 mg KOH/g."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 23,
-    difficulty: 'medium',
-    question: 'A TXV sensing bulb must be re-clamped to a 7/8" suction line after a component replacement. At which position on the pipe circumference should it be clamped?',
-    options: [
-      'At the top of the pipe (12 o\'clock), insulated from above.',
-      'At the bottom of the pipe (6 o\'clock) to sit in any oil that flows past.',
-      'At the 4 o\'clock or 8 o\'clock position, with the bulb fully insulated from ambient air.',
-      'At the side of the pipe (3 or 9 o\'clock), without insulation.'
-    ],
-    correctIndex: 2,
-    explanation: "On suction lines larger than 7/8\" OD, the TXV sensing bulb is clamped at the 4 o'clock or 8 o'clock position (lower side quadrant). This prevents oil that pools at the bottom from insulating the bulb from the refrigerant (bottom position) and prevents inaccurate reading from condensation or frost that forms on the top. On lines ≤ 7/8\", the bulb can be clamped on top. In all cases, the bulb must be thoroughly insulated from ambient air to prevent the ambient temperature from influencing the sensing signal."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 22,
-    difficulty: 'medium',
-    question: 'A heat pump in heating mode shows: normal suction pressure, high discharge pressure, low subcooling (3°C), and a bubbling sight glass. What is the MOST likely diagnosis?',
-    options: [
-      'The system is overcharged.',
-      'The system is undercharged with refrigerant.',
-      'The outdoor coil (evaporator in heating mode) is heavily frosted.',
-      'The reversing valve is stuck in the cooling position.'
-    ],
-    correctIndex: 1,
-    explanation: "In heating mode, the indoor coil is the condenser. Low subcooling (3°C) and flash in the sight glass indicate that the liquid line refrigerant is not sufficiently subcooled — the refrigerant is flashing to vapor before reaching the metering device. This is caused by insufficient refrigerant charge: there is not enough liquid in the condenser (indoor coil) to fill it and provide adequate subcooling. The normal suction pressure rules out an evaporator (outdoor coil) issue, and the high discharge pressure is a secondary effect of the reduced condensing area from the insufficient charge."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 22,
-    difficulty: 'hard',
-    question: 'A freezer system uses a hot gas defrost cycle. After a defrost cycle, the freezer temperature rises above the setpoint and takes an unusually long time to pull back down. What is the MOST likely cause related to the defrost system?',
-    options: [
-      'The defrost heater is drawing too much power.',
-      'The defrost termination thermostat or timer is ending defrost correctly, but the drain pan heater has failed, causing ice to block the condensate drain and allowing meltwater to refreeze on the evaporator coil.',
-      'The evaporator fan is running during defrost, blowing warm air into the freezer.',
-      'The refrigerant charge is too low for the post-defrost pull-down.'
-    ],
-    correctIndex: 2,
-    explanation: "In most commercial freezer defrost systems, the evaporator fans are interlocked to SHUT OFF during the defrost cycle. If the fan interlock fails and the fans run during defrost, they circulate the warm air generated by the defrost heaters throughout the freezer box, raising the product temperature significantly above what a normal defrost (where heat is localized to the coil area) would cause. The unusually slow pull-down is a consequence of the elevated box temperature caused by the fans distributing the defrost heat. Verifying fan motor contactor de-energization during defrost is the diagnostic check."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 21,
-    difficulty: 'medium',
-    question: 'During a routine PM on a belt-driven supply air fan, the mechanic checks belt tension using the deflection method. The specification calls for 13 mm of deflection at midspan under a 4 N (1 lb) force. The measured deflection is 25 mm. What should be done?',
-    options: [
-      'The belt tension is correct — 25 mm is within the typical range.',
-      'The belt is too tight — loosen the motor mount to reduce tension.',
-      'The belt is too loose — adjust the motor mount to increase tension and recheck.',
-      'Replace the belt and sheaves immediately.'
-    ],
-    correctIndex: 2,
-    explanation: "A belt that deflects 25 mm under a 4 N force when the spec calls for 13 mm is significantly under-tensioned (too loose). A loose belt slips on the sheaves under load, causing belt glazing (hardening of the belt surface), premature belt wear, reduced fan speed (lower than design CFM), increased heat generation, and possible belt squeal. The motor mount must be adjusted to move the motor away from the fan, increasing center-to-center distance and belt tension. After adjustment, recheck deflection and verify fan RPM with a tachometer."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 23,
-    difficulty: 'easy',
-    question: 'A service call reveals a failed hermetic compressor. After removing the compressor, the mechanic notices the oil in the crankcase is black, has a burnt smell, and an acid test shows a very high TAN. What type of compressor failure has occurred?',
-    options: [
-      'Mechanical failure due to liquid slugging.',
-      'Motor burnout — the winding insulation broke down, causing an electrical arc and chemical contamination of the refrigerant circuit.',
-      'Bearing seizure due to lack of lubrication.',
-      'Valve failure due to liquid refrigerant entering the compression chamber.'
-    ],
-    correctIndex: 1,
-    explanation: "Black, burned-smelling oil with high acid content (high TAN) is the definitive indicator of a motor burnout. When a compressor motor's winding insulation fails (from overheating, voltage spike, moisture contamination, or age), an electrical arc carbonizes the oil and insulation material, producing soot and hydrofluoric/hydrochloric acid in the refrigerant circuit. This combination destroys every component it contacts. Liquid slugging damages mechanical components (connecting rods, valve plates) but does not typically produce acid or black oil."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 22,
-    difficulty: 'medium',
-    question: 'A 3-phase compressor draws the following current on each leg: L1 = 18A, L2 = 18A, L3 = 24A. The nameplate FLA is 19A. What is the MOST likely cause of the imbalance?',
-    options: [
-      'The compressor is operating at above its rated capacity.',
-      'There is a supply voltage imbalance on L3, or the L3 winding in the compressor motor is developing a partial short.',
-      'The refrigerant charge is too high on the L3 cylinder.',
-      'The crankcase heater is energized on the L3 circuit.'
-    ],
-    correctIndex: 1,
-    explanation: "A significant current imbalance on one phase (L3 drawing 24A vs. 18A on the others — approximately 25% higher) indicates either a supply voltage problem on L3 (low voltage on one phase causes higher current draw on that phase) or a developing winding issue on the L3 motor winding (a partial turn-to-turn short reduces impedance on that winding, increasing current). L3 is also above the nameplate FLA of 19A, which will eventually trip the overload. Supply voltage should be measured first to rule out a utility issue before condemning the compressor."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 23,
-    difficulty: 'medium',
-    question: 'After a major repair involving opening the refrigerant circuit, which is the CORRECT sequence of steps before returning the system to service?',
-    options: [
-      'Charge with refrigerant → pressure test → evacuate → start the system.',
-      'Pressure test with nitrogen → evacuate to 500 microns → charge with correct refrigerant → start and verify performance.',
-      'Start the system → check pressures → add refrigerant if needed.',
-      'Evacuate → pressure test → charge → start the system.'
-    ],
-    correctIndex: 1,
-    explanation: "The correct post-repair sequence is always: (1) Pressure test with nitrogen (at least the maximum allowable working pressure for the lowest-rated component) to verify all new joints are leak-free before introducing moisture or refrigerant. (2) Evacuate to 500 microns or below, hold to confirm no leak and no moisture. (3) Charge with the correct refrigerant type and quantity. (4) Start the system and verify operating parameters (superheat, subcooling, pressures, currents). Charging before pressure testing introduces refrigerant into potentially leaking joints; starting without evacuation introduces air and moisture."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 21,
-    difficulty: 'hard',
-    question: 'During a PM inspection, a vibration analysis reading on a compressor shows high vibration amplitude at a frequency equal to twice the running speed (2X). What type of mechanical issue does this typically indicate?',
-    options: [
-      'Mass imbalance of a rotating component.',
-      'Misalignment of the shaft coupling or bearing wear.',
-      'Loose mounting bolts causing the entire unit to vibrate.',
-      'Electrical supply frequency variation.'
-    ],
-    correctIndex: 1,
-    explanation: "In vibration analysis, the frequency of the vibration signal points to the root cause. A dominant vibration at 1X (running speed) typically indicates mass imbalance. A dominant vibration at 2X (twice running speed) is a classic indicator of shaft misalignment or angular misalignment, which produces a force impulse twice per revolution in misaligned direct-drive or coupling systems. It can also indicate bearing defects in specific configurations. Loose bolts typically produce sub-synchronous or broadband vibration. This type of predictive maintenance analysis can identify problems weeks before failure."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 22,
-    difficulty: 'medium',
-    question: 'A DDC controller shows a "communication fault" for a specific field device on a BACnet MS/TP network. The other devices on the same network segment are communicating normally. What is the FIRST diagnostic step?',
-    options: [
-      'Replace the controller.',
-      'Cycle power to the entire network segment.',
-      'Verify the device address is unique (no duplicate), check wiring to that specific device, and verify the device is powered and showing normal status LEDs.',
-      'Reinstall the BAS software.'
-    ],
-    correctIndex: 2,
-    explanation: "When only one device on a segment is in communication fault (others are normal), the problem is isolated to that device or its wiring. The diagnostic approach is: verify the device is powered (LED indicator); verify the device address (duplicate addresses on RS-485 cause one or both devices to drop off); check the physical wiring between the controller and the device for loose terminations, broken conductors, or damaged cable. Network-wide issues (all devices in fault) would suggest a hub, head-end, or cable fault. Replacing the controller for an isolated device fault is premature and expensive."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 23,
-    difficulty: 'hard',
-    question: 'A liquid line filter-drier on a running system shows a temperature differential of 8°C between the inlet and outlet of the drier (inlet is warmer). What does this indicate?',
-    options: [
-      'The drier is working correctly — temperature drop indicates it is actively removing moisture.',
-      'The drier is saturated or partially blocked, causing a pressure drop and flash cooling across the restriction — the drier must be replaced.',
-      'This is a normal seasonal condition when ambient temperature is low.',
-      'The sight glass downstream is indicating moisture — add a second drier in parallel.'
-    ],
-    correctIndex: 1,
-    explanation: "A noticeable temperature drop across a liquid line filter-drier (inlet warmer than outlet) indicates a significant pressure drop across the drier. In a properly functioning drier, pressure drop should be minimal (< 35 kPa / 5 PSI). When the drier becomes saturated with moisture/acid or its filter screen becomes clogged with particulate, flow is restricted, causing a pressure drop. Liquid refrigerant flashing across this restriction absorbs latent heat, causing the observed temperature drop. A temperature differential of 8°C indicates the drier is due for replacement. This is often seen simultaneously with flash in the sight glass."
-  },
-
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 21,
-    difficulty: 'medium',
-    question: 'A walk-in cooler evaporator is running a defrost cycle. After defrost ends, the coil temperature sensor reads −8°C (defrost terminated early). One corner of the coil still has ice. What is the MOST likely cause?',
-    options: [
-      'The defrost timer is set for too long a defrost period.',
-      'The defrost termination thermostat is located at the wrong position on the coil — it reached its setpoint before the entire coil was fully defrosted.',
-      'The coil refrigerant charge is too low.',
-      'The freezer door was opened during the defrost cycle.'
-    ],
-    correctIndex: 1,
-    explanation: "Defrost termination thermostats end the defrost cycle when they sense the coil has reached a set temperature (typically 5–15°C), indicating the frost has melted. If the thermostat is positioned in a location that defrosts first (close to a heater) while the remote end of the coil (farthest from heater) still has ice, the thermostat will end defrost prematurely. The solution is to relocate the termination thermostat to the last area of the coil to defrost — typically the coldest corner, farthest from the defrost heater inlet."
-  },
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 22,
-    difficulty: 'medium',
-    question: 'A mechanic arrives at a commercial building to find the air-cooled chiller locked out on a high-pressure fault. The ambient temperature is 32°C. After resetting the fault and allowing the system to run for 5 minutes, the fault returns. Discharge pressure is reading 3,600 kPa (saturation: 55°C for R-410A). What should the mechanic check FIRST?',
-    options: [
-      'Refrigerant charge level — add refrigerant until the discharge pressure normalizes.',
-      'Condenser coil cleanliness and condenser fan operation — both fans may not be running.',
-      'Compressor valve condition using a compression ratio test.',
-      'Liquid line filter-drier pressure drop.'
-    ],
-    correctIndex: 1,
-    explanation: "High discharge pressure in warm weather is almost always a heat rejection problem. The saturation temperature at discharge (55°C) is 23°C above the 32°C ambient — the normal rule of thumb for air-cooled condensers is a condensing temperature 10–15°C above ambient. A 23°C split indicates the condenser is not rejecting heat efficiently. Before anything else, the mechanic should verify all condenser fans are running (a failed condenser fan motor is the most common single cause of high-pressure trips), check the coil for fouling or blockage, and verify there is no recirculation of hot discharge air back into the condenser inlet."
-  },
-  {
-    tradeSlug: 'refrigeration-air-conditioning-mechanic',
-    topicId: 'F',
-    topicLabel: 'Performs Maintenance and Service (MWA F)',
-    chapter: 23,
-    difficulty: 'medium',
-    question: 'A service report is being written after a complex repair involving compressor replacement and system cleanup on a commercial refrigeration rack. Which information is MOST critical to include for warranty and liability purposes?',
-    options: [
-      'The weather conditions at the time of the service call.',
-      'The root cause of failure, all parts replaced (with model and serial numbers), final operating parameters, refrigerant quantities added or recovered, and recommendations for preventing recurrence.',
-      'The customer\'s credit card payment confirmation.',
-      'The time the mechanic arrived and departed the site.'
-    ],
-    correctIndex: 1,
-    explanation: "A technically complete service report serves as the legal record of the repair. The root cause analysis protects the contractor from liability if the same issue recurs (did the previous mechanic miss something?). Part serial numbers are required for warranty claim submission. Final operating parameters (superheat, subcooling, pressures, currents) prove the system was left in correct working condition. Refrigerant quantities are required by law. Recommendations provide evidence of due diligence. Arrival/departure times are important for billing but are not the most critical for technical and legal purposes."
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "easy",
+    "question": "A mechanic is about to drill through a metal roof deck. Fall protection is already in place. Which additional PPE best matches the hazards of the drilling itself?",
+    "options": [
+      "Half-face respirator with organic vapour cartridges and disposable gloves",
+      "Chemical splash goggles, rubber apron and butyl gloves for handling liquids",
+      "Arc flash face shield, rated voltage gloves and leather protectors",
+      "Eye and face protection, hearing protection and cut-resistant gloves"
+    ],
+    "correctIndex": 3,
+    "explanation": "Drilling metal throws chips, is loud and leaves sharp edges. Splash PPE and vapour cartridges address chemical hazards, and arc flash PPE addresses energized electrical work."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "medium",
+    "question": "Which part of a WHMIS supplier label tells a worker what to do to prevent exposure and respond to it?",
+    "options": [
+      "Pictograms",
+      "Signal word such as Danger or Warning",
+      "Product identifier",
+      "Precautionary statements"
+    ],
+    "correctIndex": 3,
+    "explanation": "Precautionary statements give prevention, response, storage and disposal actions. Pictograms and the signal word show the type and severity of the hazard, and the identifier names the product."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "hard",
+    "question": "A cleaner has a flash point of 38 °C. It is to be used on a roof where surfaces reach 55 °C. What does this mean for the job?",
+    "options": [
+      "It can give off ignitable vapour on those surfaces, so control ignition or substitute",
+      "Flash point only applies to liquids stored indoors, so no extra control is needed",
+      "It is safe to use, because the flash point is still higher than the outdoor air temperature that day",
+      "It will ignite by itself on contact with any surface above its flash point"
+    ],
+    "correctIndex": 0,
+    "explanation": "Above its flash point a liquid gives off enough vapour to ignite if there is an ignition source. Surface temperature matters, not only air temperature. Self-ignition is governed by the much higher auto-ignition temperature."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "medium",
+    "question": "On an Ontario construction project, a task at an unguarded roof edge 4 m above grade will take only 10 minutes. What applies?",
+    "options": [
+      "Fall protection is only required where the drop is more than 6 m",
+      "Fall protection is required before the work starts, however short the task",
+      "A second worker watching the edge can replace fall protection for short tasks",
+      "Fall protection is only required if the task will take more than one hour"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ontario construction rules generally require fall protection where a worker could fall more than 3 m, with no exemption for short tasks. A watcher or a short duration does not remove the hazard."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "medium",
+    "question": "Under Ontario's occupational health and safety law, who carries the primary duty to provide a safe workplace and competent supervision?",
+    "options": [
+      "The building occupant",
+      "The employer",
+      "The equipment manufacturer",
+      "The apprentice doing the task"
+    ],
+    "correctIndex": 1,
+    "explanation": "The employer holds the primary duty, carried out on site through competent supervisors. Workers also have duties, but they do not replace the employer's."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "hard",
+    "question": "A large ammonia release is reported in a machinery room. What respiratory protection is needed for responders who must enter?",
+    "options": [
+      "A self-contained breathing apparatus used by trained personnel",
+      "A half-face respirator with organic vapour cartridges and goggles",
+      "A disposable N95 particulate respirator worn with safety glasses",
+      "None, provided the room exhaust fans are running continuously"
+    ],
+    "correctIndex": 0,
+    "explanation": "An unknown or high ammonia concentration can be immediately dangerous to life, so supplied air is needed. Particulate and organic vapour cartridges do not protect against ammonia, and ventilation alone does not make entry safe."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-communication",
+    "topicLabel": "MWA A — Learning, Communication and Mentoring",
+    "chapter": 4,
+    "difficulty": "easy",
+    "question": "A mechanic has not serviced A2L equipment before. What is the best way to prepare?",
+    "options": [
+      "Follow the same procedure used for A1 refrigerants and watch for differences",
+      "Take current training and read the manufacturer's service instructions",
+      "Search for a short video and copy the steps shown on a different model",
+      "Rely on a coworker's memory of a similar job done a few years ago"
+    ],
+    "correctIndex": 1,
+    "explanation": "Current training and the manufacturer's instructions cover ignition control, equipment ratings and charge limits. A1 habits, memory and unverified videos can miss requirements that matter for flammable refrigerants."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-communication",
+    "topicLabel": "MWA A — Learning, Communication and Mentoring",
+    "chapter": 4,
+    "difficulty": "easy",
+    "question": "A building owner calls, upset that the system is not holding temperature after a recent service call. What should the mechanic do first?",
+    "options": [
+      "Explain that the system was operating correctly when the mechanic left",
+      "Recommend replacing the equipment so the problem does not return",
+      "Ask the owner to contact the manufacturer about warranty coverage",
+      "Listen, ask what is happening and when, then arrange to follow up"
+    ],
+    "correctIndex": 3,
+    "explanation": "Good communication starts by listening and collecting facts. Defending the earlier visit, proposing replacement or passing the owner on happens before anyone knows what is wrong."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-tools",
+    "topicLabel": "MWA B — Tools and Equipment",
+    "chapter": 3,
+    "difficulty": "medium",
+    "question": "Which devices protect an oxy-acetylene outfit against reverse gas flow and a flame travelling back toward the cylinders?",
+    "options": [
+      "Regulator gauges and cylinder caps",
+      "Check valves and flashback arrestors",
+      "Pressure relief valves and striker",
+      "Needle valves and flow meters"
+    ],
+    "correctIndex": 1,
+    "explanation": "Check valves stop reverse gas flow and flashback arrestors stop a flame. The other items meter, indicate or protect cylinders but do not do either job."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-tools",
+    "topicLabel": "MWA B — Tools and Equipment",
+    "chapter": 3,
+    "difficulty": "easy",
+    "question": "Vacuum pump oil is cloudy and dark. What should be done before evacuating a system?",
+    "options": [
+      "Warm the pump with a torch until the cloudiness disappears",
+      "Top up the reservoir with fresh oil so that the contamination is diluted to an acceptable level",
+      "Run the pump on the system longer to make up for the lost performance",
+      "Change the oil and check the pump's ultimate vacuum with a micron gauge"
+    ],
+    "correctIndex": 3,
+    "explanation": "Contaminated oil limits the vacuum the pump can reach. Topping up or running longer does not remove the contamination, and heating a pump with a torch is unsafe."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-tools",
+    "topicLabel": "MWA B — Tools and Equipment",
+    "chapter": 3,
+    "difficulty": "medium",
+    "question": "Which setup gives the fastest, deepest evacuation?",
+    "options": [
+      "The longest hoses available so the pump can stay far from the unit",
+      "A single 1/4 in hose on the high side with the manifold closed",
+      "Short, large-diameter vacuum hoses with the valve cores removed",
+      "Long 1/4 in charging hoses through the manifold with cores left in"
+    ],
+    "correctIndex": 2,
+    "explanation": "Flow in deep vacuum is limited by restrictions, so short wide hoses and removed cores help most. Long, narrow hoses, manifolds and Schrader cores all slow evacuation."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-tools",
+    "topicLabel": "MWA B — Tools and Equipment",
+    "chapter": 3,
+    "difficulty": "medium",
+    "question": "How does using a sling in a choker hitch affect its working load limit compared with a vertical hitch?",
+    "options": [
+      "It is reduced, so use the choker rating shown on the sling tag",
+      "It is unchanged, because the same sling material carries the load",
+      "It increases slightly, because the hitch tightens and grips the load",
+      "It doubles, because the sling passes all the way around the load"
+    ],
+    "correctIndex": 0,
+    "explanation": "The sharp bend at the choke point lowers capacity. Doubling applies to an ideal basket hitch, not a choker."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 4,
+    "difficulty": "easy",
+    "question": "In CSI MasterFormat, which division covers HVAC?",
+    "options": [
+      "Division 23",
+      "Division 26",
+      "Division 05",
+      "Division 22"
+    ],
+    "correctIndex": 0,
+    "explanation": "Division 23 is heating, ventilating and air conditioning. Division 22 is plumbing, 26 is electrical and 05 is metals."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 4,
+    "difficulty": "medium",
+    "question": "Where should a mechanic look to confirm what a dashed line means on a particular mechanical drawing?",
+    "options": [
+      "The warranty certificate",
+      "The drawing legend",
+      "The building permit",
+      "The equipment nameplate"
+    ],
+    "correctIndex": 1,
+    "explanation": "Line styles vary between design offices, so the legend and notes define them for that drawing set. The other documents do not define drawing symbols."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 4,
+    "difficulty": "medium",
+    "question": "In Ontario, a mechanic adds refrigerant to a commercial unit while repairing it. Which record entry is appropriate?",
+    "options": [
+      "Only the invoice total, since refrigerant is listed on the supplier's receipt",
+      "Only the final operating pressures, since the charge can be estimated later",
+      "Date, refrigerant type and amount, equipment identity and who did the work",
+      "No entry, unless the amount added is more than the original factory charge"
+    ],
+    "correctIndex": 2,
+    "explanation": "Service records must let an owner or inspector trace what refrigerant went where, when and by whom. O. Reg. 463/10 requires records to be kept for two years. A receipt or pressure reading does not do this."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 7,
+    "difficulty": "medium",
+    "question": "Before excavating to bury a line set on an Ontario property, what must be done?",
+    "options": [
+      "Rely on the original site drawings to avoid buried services",
+      "Request utility locates and wait until they are completed",
+      "Dig by hand along the route and stop if anything is found",
+      "Ask the property owner to confirm that nothing is buried"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ontario requires locates through Ontario One Call before excavation. Drawings, memory and hand digging cannot confirm what is buried or where."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 7,
+    "difficulty": "medium",
+    "question": "Which information should be confirmed with the electrician before a new chiller arrives?",
+    "options": [
+      "Supply voltage, phase, minimum circuit ampacity and maximum overcurrent size",
+      "Utility rate per kilowatt-hour, the monthly demand charge and the building's billing period",
+      "Panel manufacturer, breaker colour and the circuit directory lettering",
+      "Length of the conductors left over from the previous equipment"
+    ],
+    "correctIndex": 0,
+    "explanation": "The supply and protection must match the nameplate. The other details do not show whether the chiller can be connected safely."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 7,
+    "difficulty": "medium",
+    "question": "A retrofit will be done in an occupied retail store. What should be planned while preparing the work site?",
+    "options": [
+      "Disconnect the existing system a week early to leave time for unexpected issues",
+      "Barriers, protection of finishes and stock, and temporary arrangements with the client",
+      "Store recovered refrigerant cylinders in the public corridor beside the work",
+      "Schedule the work for peak shopping hours so that staff are on hand to watch for any problems"
+    ],
+    "correctIndex": 1,
+    "explanation": "Site preparation covers protecting people and property and agreeing on disruption. The other options increase risk to the public or leave the client without service needlessly."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-piping",
+    "topicLabel": "MWA B — Piping and Core Trade Activities",
+    "chapter": 7,
+    "difficulty": "medium",
+    "question": "Which filler metal can normally braze copper to copper without added flux?",
+    "options": [
+      "Phosphorus-bearing copper alloy (BCuP)",
+      "Brass brazing rod",
+      "95/5 tin-antimony solder",
+      "Cadmium-free silver alloy without phosphorus (BAg)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Phosphorus in BCuP alloys acts as a fluxing agent on copper. BAg alloys, brass rod and soft solder need flux."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-piping",
+    "topicLabel": "MWA B — Piping and Core Trade Activities",
+    "chapter": 7,
+    "difficulty": "easy",
+    "question": "Why is a low flow of dry nitrogen passed through tubing during brazing?",
+    "options": [
+      "To carry flux fumes away from the mechanic",
+      "To cool the joint so the filler sets sooner",
+      "To prevent oxide scale forming inside the pipe",
+      "To pressure test the joint while it is being made"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nitrogen displaces oxygen so copper oxide cannot form inside the tube. It is not a leak test, a cooling method or a substitute for ventilation."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-refrigerants",
+    "topicLabel": "MWA B — Refrigerants and Oils",
+    "chapter": 8,
+    "difficulty": "hard",
+    "question": "With the pump isolated, the micron reading rises and then levels off well above the 500 micron target. What is the most likely cause?",
+    "options": [
+      "A closed core tool blocking the micron gauge",
+      "A large leak open to atmosphere",
+      "Moisture still boiling off inside the system",
+      "A completed, dry and leak-free evacuation"
+    ],
+    "correctIndex": 2,
+    "explanation": "A rise that levels off points to moisture. A leak keeps climbing toward atmospheric pressure, a finished evacuation stays low, and an isolated gauge would not show this pattern of the system."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-refrigerants",
+    "topicLabel": "MWA B — Refrigerants and Oils",
+    "chapter": 8,
+    "difficulty": "easy",
+    "question": "What is the usual maximum fill for a refrigerant recovery cylinder?",
+    "options": [
+      "80% of capacity, checked by weight",
+      "100% of capacity, checked by pressure",
+      "90% of capacity, checked by sight glass",
+      "60% of capacity, checked by cylinder temperature"
+    ],
+    "correctIndex": 0,
+    "explanation": "Liquid expands as it warms, so space must be left and fill is controlled by weight. Pressure does not show how full a cylinder of liquid refrigerant is."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-refrigerants",
+    "topicLabel": "MWA B — Refrigerants and Oils",
+    "chapter": 8,
+    "difficulty": "medium",
+    "question": "What is the temperature glide of a zeotropic blend?",
+    "options": [
+      "The difference between ambient and condensing temperature",
+      "The drop in liquid temperature between the condenser and the metering device",
+      "The change in suction temperature along the line back to the compressor",
+      "The difference between bubble and dew temperatures at one pressure"
+    ],
+    "correctIndex": 3,
+    "explanation": "A zeotropic blend boils and condenses over a temperature range at constant pressure. The other descriptions are subcooling-related loss, suction line heat gain and condenser temperature difference."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-piping",
+    "topicLabel": "MWA B — Piping and Core Trade Activities",
+    "chapter": 5,
+    "difficulty": "medium",
+    "question": "An R-410A system has a suction pressure of 984 kPag, which the P/T chart shows as 10 °C. The suction line at the evaporator outlet is 18 °C. What is the superheat?",
+    "options": [
+      "28 °C",
+      "10 °C",
+      "18 °C",
+      "8 °C"
+    ],
+    "correctIndex": 3,
+    "explanation": "Superheat is line temperature minus saturation temperature: 18 - 10 = 8 °C. Using the saturation or line temperature alone, or adding them, is incorrect."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-load",
+    "topicLabel": "MWA C — Load Calculations and Component Sizing",
+    "chapter": 9,
+    "difficulty": "medium",
+    "question": "What does a sensible heat ratio of 0.70 mean for a cooling load or coil?",
+    "options": [
+      "The system delivers 70% of its rated nameplate capacity",
+      "70% of total capacity is sensible and 30% is latent",
+      "The supply air is at 70% relative humidity",
+      "70% of total capacity is latent and 30% is sensible"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sensible heat ratio is sensible capacity divided by total capacity. It is not an efficiency, a derating or a humidity reading."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-planning",
+    "topicLabel": "MWA C — Planning Systems and Components",
+    "chapter": 9,
+    "difficulty": "medium",
+    "question": "A rooftop unit is sold as nominal 10 tons. What should the mechanic use to check that it meets the design load?",
+    "options": [
+      "The compressor's locked rotor amperage from the nameplate",
+      "The nominal figure, since it applies at any indoor or outdoor condition",
+      "Manufacturer's capacity data at the job's design conditions",
+      "The capacity of the unit being replaced, whatever its age"
+    ],
+    "correctIndex": 2,
+    "explanation": "Actual capacity varies with outdoor temperature, entering air and airflow. A nominal size is only a label, and amperage or the old unit's size does not show capacity at design conditions."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-load",
+    "topicLabel": "MWA C — Load Calculations and Component Sizing",
+    "chapter": 9,
+    "difficulty": "easy",
+    "question": "Which of these is a latent heat gain in an occupied room?",
+    "options": [
+      "Moisture given off by the occupants",
+      "Heat from computers",
+      "Conduction through the roof",
+      "Solar heat coming in through a west window"
+    ],
+    "correctIndex": 0,
+    "explanation": "Latent gain adds moisture to the air. The other three raise air temperature and are sensible gains."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-load",
+    "topicLabel": "MWA C — Load Calculations and Component Sizing",
+    "chapter": 9,
+    "difficulty": "medium",
+    "question": "A walk-in cooler door is opened very often during store hours. Which load component is most affected?",
+    "options": [
+      "Wall transmission load",
+      "Evaporator fan motor load",
+      "Product load",
+      "Infiltration load"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each opening lets warm, moist air in. Wall transmission depends on panels and temperature difference, product load on what is stored, and fan load on the motors."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-planning",
+    "topicLabel": "MWA C — Planning Systems and Components",
+    "chapter": 9,
+    "difficulty": "easy",
+    "question": "Where should the required service and airflow clearances for a specific condensing unit be taken from?",
+    "options": [
+      "A standard 300 mm allowance on every side, which is suitable for all types of air-cooled equipment",
+      "The clearance used for the previous unit, whatever its size or airflow",
+      "The general contractor's preference, provided the unit fits the pad",
+      "The manufacturer's installation instructions, checked against applicable codes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Clearances differ between models and affect airflow, service and warranty, and codes may require more. Rules of thumb and past practice are not reliable."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-controls",
+    "topicLabel": "MWA C — Planning Control Systems",
+    "chapter": 10,
+    "difficulty": "easy",
+    "question": "In a basic control loop, what does the controller do?",
+    "options": [
+      "Compares the measured value with the set point and adjusts the output",
+      "Supplies the line voltage that runs the compressor motor",
+      "Measures the condition and converts it into a signal for the system",
+      "Moves the valve or damper that changes the flow of air or water"
+    ],
+    "correctIndex": 0,
+    "explanation": "The sensor measures, the controller decides and the controlled device acts. The controller does not supply motor power."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-controls",
+    "topicLabel": "MWA C — Planning Control Systems",
+    "chapter": 10,
+    "difficulty": "medium",
+    "question": "A control valve is specified as fail-open. What happens when its actuator loses power?",
+    "options": [
+      "The valve stays at its last position",
+      "The valve moves to the closed position",
+      "The valve cycles between open and closed",
+      "The valve moves to the open position"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fail position is what the device does on loss of power, chosen to suit the risk, for example keeping water flowing through a coil exposed to freezing air. Closing would be fail-closed and holding would be fail-in-place."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-controls",
+    "topicLabel": "MWA C — Planning Control Systems",
+    "chapter": 10,
+    "difficulty": "medium",
+    "question": "A replacement controller has a 0-10 V output. The existing actuator accepts only 4-20 mA. What should be done at the planning stage?",
+    "options": [
+      "Select an actuator or signal converter that matches the signal",
+      "Connect them directly, since both are analog signals",
+      "Change the set point until the actuator begins to respond",
+      "Add a larger transformer so the voltage can drive the actuator"
+    ],
+    "correctIndex": 0,
+    "explanation": "Input and output signal types must match. A voltage signal does not become a current signal through a larger transformer or a set point change."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-retrofit",
+    "topicLabel": "MWA C — Retrofits and Environmental Upgrades",
+    "chapter": 11,
+    "difficulty": "medium",
+    "question": "What is the most important design difference when replacing an R-404A rack with a transcritical CO2 system?",
+    "options": [
+      "Permission to reuse all existing components",
+      "Much higher operating and standstill pressures",
+      "Freedom from any leak detection in machine rooms",
+      "A requirement for mineral oil throughout"
+    ],
+    "correctIndex": 1,
+    "explanation": "CO2 works at far higher pressures, so piping, components and relief protection must be rated for it. Existing parts usually cannot be reused, and CO2 still needs leak detection."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-retrofit",
+    "topicLabel": "MWA C — Retrofits and Environmental Upgrades",
+    "chapter": 11,
+    "difficulty": "easy",
+    "question": "After a system is converted from R-22 to another refrigerant, what should the equipment label show?",
+    "options": [
+      "The new refrigerant's cylinder colour and supplier price",
+      "Original refrigerant only, so the history is preserved",
+      "New refrigerant, charge, oil type and conversion details",
+      "No change, since the manufacturer's nameplate still applies"
+    ],
+    "correctIndex": 2,
+    "explanation": "The label prevents the next technician from mixing refrigerants or oils. Leaving old information in place invites that error."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-retrofit",
+    "topicLabel": "MWA C — Retrofits and Environmental Upgrades",
+    "chapter": 11,
+    "difficulty": "hard",
+    "question": "A fan draws 15 kW at full speed. Using the fan laws, about what power does it draw at 80% speed?",
+    "options": [
+      "7.7 kW",
+      "9.6 kW",
+      "12 kW",
+      "18.8 kW"
+    ],
+    "correctIndex": 0,
+    "explanation": "Power varies with the cube of speed: 15 × 0.8³ = 7.7 kW. 12 kW treats it as linear, 9.6 kW as a square, and 18.8 kW goes the wrong way."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-retrofit",
+    "topicLabel": "MWA C — Retrofits and Environmental Upgrades",
+    "chapter": 11,
+    "difficulty": "medium",
+    "question": "How can energy savings from a pump VFD retrofit best be demonstrated?",
+    "options": [
+      "Compare measured kWh before and after under similar conditions",
+      "Measure the sound level beside the pump at full speed",
+      "Count the number of starts recorded during the first week",
+      "Compare the motor nameplate horsepower before and after the work"
+    ],
+    "correctIndex": 0,
+    "explanation": "Savings are shown by measured energy use with a fair baseline. Nameplate, starts and noise do not measure energy consumption."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-retrofit",
+    "topicLabel": "MWA C — Retrofits and Environmental Upgrades",
+    "chapter": 11,
+    "difficulty": "hard",
+    "question": "A larger cooling unit is proposed for existing ductwork. What should be checked before approving it?",
+    "options": [
+      "Whether the ducts can carry the required airflow at acceptable static pressure",
+      "Whether the new unit's cabinet matches the colour of the old one",
+      "Whether the existing duct metal is the same age and gauge as the cooling unit that is being removed",
+      "Whether the thermostat can display temperature in both units"
+    ],
+    "correctIndex": 0,
+    "explanation": "Distribution must handle the new airflow or the unit will not deliver its capacity and static pressure and noise will rise. The other points do not affect performance."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "medium",
+    "question": "What problem does a crankcase heater mainly guard against?",
+    "options": [
+      "Ice forming on the outdoor coil during heating operation",
+      "Condensation on the suction line inside the building",
+      "Overheating of the motor windings at high ambient temperature",
+      "Refrigerant migrating into the compressor oil during off periods"
+    ],
+    "correctIndex": 3,
+    "explanation": "Keeping the oil warm limits refrigerant absorption and foaming at start-up. It does not defrost coils, cool windings or insulate lines."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "medium",
+    "question": "What is the job of a suction line accumulator in a heat pump?",
+    "options": [
+      "Remove moisture and acid from the circulating refrigerant",
+      "Separate oil from the discharge gas and return it",
+      "Store high-pressure liquid ahead of the metering device",
+      "Hold returning liquid so it does not flood the compressor"
+    ],
+    "correctIndex": 3,
+    "explanation": "It protects the compressor from liquid during changeover, defrost and low load. The other functions belong to a receiver, filter-drier and oil separator."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-ductwork",
+    "topicLabel": "MWA D — Installing Air Delivery Systems",
+    "chapter": 14,
+    "difficulty": "hard",
+    "question": "A drain trap serves a coil on the negative pressure side of a fan. What happens if the trap is too shallow?",
+    "options": [
+      "The refrigerant pressure drops and the coil begins to frost",
+      "Air is drawn in through the drain and water can back up in the pan",
+      "The fan motor current falls steadily until the unit shuts itself down",
+      "Water drains faster than it forms and leaves the coil dry"
+    ],
+    "correctIndex": 1,
+    "explanation": "Negative pressure can pull air through a shallow trap, holding condensate in the pan until it overflows. The trap has no effect on refrigerant pressure."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-ductwork",
+    "topicLabel": "MWA D — Installing Air Delivery Systems",
+    "chapter": 14,
+    "difficulty": "easy",
+    "question": "Which elbow normally causes the lowest pressure loss for the same size and airflow?",
+    "options": [
+      "A crushed flexible duct bend",
+      "A long radius elbow",
+      "A square elbow without vanes",
+      "A sharp mitred elbow"
+    ],
+    "correctIndex": 1,
+    "explanation": "A gradual turn causes the least turbulence. Sharp, unvaned or crushed turns lose much more pressure."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "hard",
+    "question": "In a closed glycol loop, where is an air separator normally most effective?",
+    "options": [
+      "On the relief valve discharge pipe",
+      "Immediately after the pump discharge",
+      "At the lowest drain point of the loop",
+      "On the suction side of the circulating pump"
+    ],
+    "correctIndex": 3,
+    "explanation": "Air comes out of solution most readily where fluid is warm and pressure is low, which is near the pump suction. Pressure is highest after the pump, and drains and relief pipes are not in the main flow."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "medium",
+    "question": "What is the main concern when sizing a vertical suction riser?",
+    "options": [
+      "Enough gas velocity to carry oil upward at minimum load",
+      "The smallest possible diameter regardless of pressure drop",
+      "Enough volume in the riser to hold the whole system charge",
+      "The largest possible diameter so pressure drop is near zero"
+    ],
+    "correctIndex": 0,
+    "explanation": "Oil must travel up with the gas, while pressure drop must stay reasonable. An oversized riser loses oil return and an undersized one costs capacity."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "easy",
+    "question": "A condensing unit is found noticeably out of level. Why does it matter?",
+    "options": [
+      "It changes the refrigerant's pressure-temperature relationship",
+      "It raises the supply voltage at the contactor",
+      "It reverses the rotation of the condenser fan motor",
+      "It can affect oil lubrication, vibration and drainage"
+    ],
+    "correctIndex": 3,
+    "explanation": "Equipment must be installed level within the manufacturer's tolerance. Level has no effect on refrigerant properties, rotation direction or voltage."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "easy",
+    "question": "A suction line runs through a hot attic. What is most important?",
+    "options": [
+      "Insulate it with closed-cell insulation sealed at the joints",
+      "Increase its diameter by two sizes to slow the gas",
+      "Leave it bare so attic heat can boil off any returning liquid",
+      "Paint it a light colour to reflect heat from the roof"
+    ],
+    "correctIndex": 0,
+    "explanation": "Insulation limits superheat gain and sweating. Leaving it bare wastes capacity, paint is not enough and oversizing harms oil return."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-ductwork",
+    "topicLabel": "MWA D — Installing Air Delivery Systems",
+    "chapter": 14,
+    "difficulty": "easy",
+    "question": "How should flexible duct to a diffuser be installed to protect airflow?",
+    "options": [
+      "Compressed so the inner liner is thicker and stronger",
+      "Hung tight over a sharp edge to keep it from moving",
+      "Short, fully extended and supported without sharp bends",
+      "Long and coiled so the diffuser can be moved later"
+    ],
+    "correctIndex": 2,
+    "explanation": "Extra length, compression and kinks add large pressure losses. The other methods all restrict airflow or damage the duct."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "easy",
+    "question": "What is the purpose of seismic restraints on mechanical equipment?",
+    "options": [
+      "Keep the unit level as the roof membrane ages",
+      "Protect the refrigerant circuit from freezing",
+      "Limit movement and overturning during an earthquake",
+      "Reduce normal operating noise from the compressor"
+    ],
+    "correctIndex": 2,
+    "explanation": "Seismic restraints resist earthquake forces. Vibration isolation and levelling are separate, although some mounts combine functions."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "medium",
+    "question": "A split system's line set is 30 m long. The factory charge covers 15 m and the manufacturer specifies 20 g of refrigerant per extra metre. How much is added?",
+    "options": [
+      "600 g",
+      "300 g",
+      "20 g",
+      "150 g"
+    ],
+    "correctIndex": 1,
+    "explanation": "Only the extra 15 m counts: 15 × 20 = 300 g. 600 g charges the whole length, and the other values miscalculate the added length."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-ductwork",
+    "topicLabel": "MWA D — Installing Air Delivery Systems",
+    "chapter": 14,
+    "difficulty": "medium",
+    "question": "An air handler with a cooling coil is installed above a finished ceiling. Which detail best protects against water damage if the primary drain blocks?",
+    "options": [
+      "A shorter refrigerant line set",
+      "A larger return air grille below the unit",
+      "A second filter rack ahead of the coil",
+      "A secondary drain pan or overflow protection"
+    ],
+    "correctIndex": 3,
+    "explanation": "A secondary pan with its own drain, or an overflow switch, catches or stops the problem. The other items do not deal with overflow."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "medium",
+    "question": "What mainly determines the spacing of supports for refrigerant tubing?",
+    "options": [
+      "Tube size and type, using the code and manufacturer tables",
+      "The colour of the insulation applied to the line",
+      "The location of the thermostat or zone sensor served by that circuit",
+      "The length of the longest tube delivered to site"
+    ],
+    "correctIndex": 0,
+    "explanation": "Larger and more rigid tube can span farther, and requirements come from tables. The other factors have no effect on sag or vibration."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "hard",
+    "question": "A designer wants a drive to tell the difference between a broken signal wire and a zero-speed command. Which signal helps do this?",
+    "options": [
+      "4-20 mA, since a reading near 0 mA indicates a fault",
+      "24 V AC, since its frequency changes with fan speed",
+      "A dry contact, since it reports speed as well as status",
+      "0-10 V, since zero volts always means a healthy stop"
+    ],
+    "correctIndex": 0,
+    "explanation": "A live zero signal such as 4-20 mA or 2-10 V separates a command of zero from a lost signal. With 0-10 V both look alike."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "Where should a supply air temperature sensor be installed on an air handler?",
+    "options": [
+      "In the mixed air chamber ahead of the coils",
+      "Against the face of the heating coil",
+      "In the return duct near the occupied space",
+      "Downstream of the coils where the air is well mixed"
+    ],
+    "correctIndex": 3,
+    "explanation": "It must read the air actually being delivered. Upstream, return or coil-face positions read something else or a stratified spot."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "Where are termination resistors normally installed on an RS-485 daisy-chain network?",
+    "options": [
+      "At the middle device of the trunk",
+      "At the controller only, wherever it sits",
+      "At the two physical ends of the trunk",
+      "At every device on the trunk"
+    ],
+    "correctIndex": 2,
+    "explanation": "Termination at both ends prevents signal reflections. Extra resistors load the network, and one at a single or middle point does not terminate the line."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "easy",
+    "question": "What helps make a reliable connection when stranded control wire goes into a screw terminal?",
+    "options": [
+      "Twisting on a wire connector ahead of the terminal",
+      "A correctly sized crimped ferrule, tightened properly",
+      "Leaving a few strands out so the screw is not crowded",
+      "Filling the strands with solder before tightening"
+    ],
+    "correctIndex": 1,
+    "explanation": "A ferrule holds the strands together. Loose strands can short, and solder can creep under screw pressure and loosen."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "easy",
+    "question": "What does it mean that a relay contact is normally open?",
+    "options": [
+      "The contact is open whenever the system is running",
+      "The contact is open when the coil is not energized",
+      "The contact is open only when a fault has occurred",
+      "The contact stays open after the coil is energized"
+    ],
+    "correctIndex": 1,
+    "explanation": "Normal state refers to the de-energized or at-rest condition. Energizing the coil closes a normally open contact."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "Why are conductors labelled at both ends during control installation?",
+    "options": [
+      "So conductors of different voltages can share any terminal",
+      "So the labels can replace the as-built wiring diagram",
+      "So terminations can be verified and faults traced later",
+      "So a continuity check is no longer needed before start-up"
+    ],
+    "correctIndex": 2,
+    "explanation": "Labels matched to the drawings speed checking and service. They do not replace diagrams or testing and do not permit mixing circuits."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "hard",
+    "question": "Two devices on the same BACnet MS/TP trunk are set to the same MAC address. What is the likely result?",
+    "options": [
+      "The higher device is renumbered automatically",
+      "Unreliable or failed communication on the trunk",
+      "The devices share the work and respond together",
+      "No effect, since each device has its own wiring"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each MS/TP device needs a unique address; duplicates cause collisions. They share the same pair of wires and are not renumbered automatically."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "What should be done before replacing an existing control system during a retrofit?",
+    "options": [
+      "Program the new controller with factory defaults and leave them",
+      "Disable the equipment safeties so testing is not interrupted",
+      "Record the existing points, wiring and sequence, and back up settings",
+      "Remove all of the old wiring first so that nothing can be confused with the new system later on"
+    ],
+    "correctIndex": 2,
+    "explanation": "Recording what exists lets the new system reproduce or improve it. Stripping wiring blind, accepting defaults or defeating safeties invites errors."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "At start-up, a supply fan motor draws 28 A on each phase. Its full load rating is 24 A. What should the mechanic do first?",
+    "options": [
+      "Keep it running for a day to see whether the current settles down",
+      "Add a run capacitor to the circuit to bring the current down",
+      "Raise the overload setting to 30 A so the motor can continue to run",
+      "Stop the fan and find the cause, such as speed or airflow above design"
+    ],
+    "correctIndex": 3,
+    "explanation": "Current above rating overheats the motor. Check fan speed, static pressure, voltage and damper positions; raising protection or adding parts hides the problem."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "An electronic expansion valve keeps opening and closing widely and superheat will not settle. What is a likely cause?",
+    "options": [
+      "A filter-drier installed in the direction of flow",
+      "A crankcase heater that was energized before start-up",
+      "Control settings or sensor feedback that need correction",
+      "A condenser fan running at its normal speed"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hunting points to tuning, a poorly mounted sensor or unstable conditions. The other items are normal."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "hard",
+    "question": "What does a crankcase pressure regulator do?",
+    "options": [
+      "Holds a minimum pressure in the evaporator to prevent freezing",
+      "Controls superheat at the evaporator outlet",
+      "Limits the pressure entering the compressor during pull-down",
+      "Maintains minimum condensing pressure in cold weather"
+    ],
+    "correctIndex": 2,
+    "explanation": "It throttles suction gas to protect the motor from overload. The other functions belong to an evaporator pressure regulator, a head pressure control and a metering device."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "hard",
+    "question": "A new three-phase scroll compressor runs noisily at start-up and builds almost no pressure difference. What is the most likely cause?",
+    "options": [
+      "A slightly high refrigerant charge",
+      "A closed condensate drain",
+      "A dirty supply air filter",
+      "Incorrect phase rotation"
+    ],
+    "correctIndex": 3,
+    "explanation": "A scroll run backward does not pump properly. The other faults would not eliminate the pressure difference."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "Why is phase rotation checked before starting a new three-phase scroll compressor?",
+    "options": [
+      "Rotation only matters for single-phase compressors",
+      "Reverse rotation changes the refrigerant's saturation temperature",
+      "Reverse rotation prevents proper compression and can damage it",
+      "Rotation determines the voltage available at the terminals"
+    ],
+    "correctIndex": 2,
+    "explanation": "Scrolls are designed for one direction. Rotation does not change refrigerant properties or voltage."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "A new controller shows 28 °C for a sensor when an accurate thermometer beside it reads 21 °C. What should be checked first?",
+    "options": [
+      "Input type settings, sensor type and wiring",
+      "Network termination and device address",
+      "Refrigerant charge and compressor amperage",
+      "Damper linkage and fan belt tension"
+    ],
+    "correctIndex": 0,
+    "explanation": "A large error at commissioning often comes from a mismatched input setup or wiring fault. The other items do not affect how one input is read."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "hard",
+    "question": "The automation system commands a chilled water valve 100% open, but coil water flow does not change. Which is least likely to be the cause?",
+    "options": [
+      "The actuator is not receiving its power supply",
+      "The actuator linkage is loose on the valve stem",
+      "The actuator output is wired to the wrong controller terminal",
+      "The room temperature set point display uses whole degrees"
+    ],
+    "correctIndex": 3,
+    "explanation": "A display rounding setting does not stop a commanded output from moving a valve. Wiring, power and linkage faults all would."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "A glycol loop tests to a freeze point of -15 °C. The design requires -25 °C. What should be done?",
+    "options": [
+      "Lower the chiller's low temperature safety setting",
+      "Add treated water in small amounts until the refractometer reading moves to the required value",
+      "Raise the glycol concentration using a compatible product and retest",
+      "Increase pump speed so that the fluid cannot freeze"
+    ],
+    "correctIndex": 2,
+    "explanation": "More glycol lowers the freeze point in the working range. Water raises it, and flow or safety settings do not provide freeze protection."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "Before a water-cooled chiller compressor is allowed to start, what must be proven?",
+    "options": [
+      "Refrigerant pressure equal to atmospheric pressure",
+      "A completed one-year trend log from the automation system",
+      "Adequate water flow through the evaporator and condenser",
+      "Full load kW per ton under design conditions"
+    ],
+    "correctIndex": 2,
+    "explanation": "Flow interlocks protect the heat exchangers from freezing and high pressure. Performance data come after operation."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "During start-up of a gas-fired or electric heating section in an air handler, what should be confirmed first?",
+    "options": [
+      "The supply temperature sensor has been bypassed",
+      "Airflow is proven and safety controls are in place",
+      "The cooling compressor is running at full capacity",
+      "The outdoor air damper is fully open in all weather"
+    ],
+    "correctIndex": 1,
+    "explanation": "Heat sources need proven airflow and working limits to prevent overheating. Sensors and safeties must never be bypassed."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "A high-pressure cut-out set for 4,150 kPa trips at 3,800 kPa during testing. What is the appropriate action?",
+    "options": [
+      "Leave it as it is, because a safety control that trips early can never cause a problem",
+      "Install a jumper so that nuisance trips cannot occur",
+      "Adjust or replace it so that it operates at the required setting",
+      "Raise the refrigerant charge until it stops tripping"
+    ],
+    "correctIndex": 2,
+    "explanation": "A control must operate at its intended setting; early trips cause unnecessary shutdowns. Bypassing or changing charge is unsafe."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "hard",
+    "question": "Which measurements are needed to determine the sensible effectiveness of a heat recovery ventilator with balanced airflows?",
+    "options": [
+      "Supply fan amperage and filter pressure drop",
+      "Return air humidity and room carbon dioxide",
+      "Core pressure drop and duct leakage rate",
+      "Outdoor, supply and exhaust inlet air temperatures"
+    ],
+    "correctIndex": 3,
+    "explanation": "With balanced flows, effectiveness is (supply - outdoor) / (return or exhaust inlet - outdoor). The other readings do not measure heat transferred."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "A chiller designed for 0.58 kW/ton measures 0.75 kW/ton at comparable conditions. What does this indicate?",
+    "options": [
+      "It is within design, since kW/ton is unaffected by performance",
+      "It uses more power per ton than designed and needs investigation",
+      "It performs better than designed because the number is higher",
+      "It produces more cooling than designed at the same power"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lower kW/ton is better. A higher value means more power for each ton, for example from fouling or charge problems."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "easy",
+    "question": "What is an as-built drawing?",
+    "options": [
+      "A sketch used to price the job before award",
+      "The manufacturer's dimension sheet for the unit",
+      "The drawing updated to show what was actually installed",
+      "The original design drawing, filed with no changes after the job"
+    ],
+    "correctIndex": 2,
+    "explanation": "As-builts record field changes for future service. Design drawings, dimension sheets and estimating sketches do not."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "easy",
+    "question": "Which package should be handed to the owner when commissioning a new system is complete?",
+    "options": [
+      "Manuals, start-up reports, settings, as-builts and training",
+      "The mechanic's personal notes and tool calibration receipts",
+      "Only the refrigerant cylinder return receipts",
+      "Only the final invoice and the supplier's packing slips"
+    ],
+    "correctIndex": 0,
+    "explanation": "The owner needs the information to operate and maintain the system. Invoices and receipts do not provide it."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "During balancing, one VAV terminal cannot reach design airflow with its damper fully open. Other terminals can. What should be suspected?",
+    "options": [
+      "A condenser coil that has become dirty and needs to be cleaned",
+      "A restriction or low static pressure in that branch",
+      "A supply fan running backward",
+      "A wrong time schedule on the whole system"
+    ],
+    "correctIndex": 1,
+    "explanation": "A single short terminal points to its own branch or inlet. A backward fan or schedule would affect all zones, and the condenser does not set airflow."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "Supply air temperature keeps swinging above and below set point under a steady load. What is the usual primary correction?",
+    "options": [
+      "Disconnect the sensor so the output stays constant",
+      "Increase the controller gain so that the valve reacts faster and travels further each time",
+      "Raise the set point until the swings are no longer noticed",
+      "Retune the loop, typically reducing gain or slowing integral action"
+    ],
+    "correctIndex": 3,
+    "explanation": "Steady oscillation indicates over-aggressive control, after confirming sensor and valve are sound. More gain worsens it, and removing feedback defeats control."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "hard",
+    "question": "A VAV system needs 150 Pa more fan static pressure than designed to deliver design airflow with terminals open. What is the most likely cause?",
+    "options": [
+      "A refrigerant charge that is below the amount listed on the equipment nameplate",
+      "Higher than expected resistance in ducts or components",
+      "A thermostat set below the design temperature",
+      "Clean filters fitted during commissioning"
+    ],
+    "correctIndex": 1,
+    "explanation": "More pressure for the same flow means more resistance, such as a closed damper, poor fitting or restrictive coil or filter. Charge and thermostat do not affect duct resistance."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "easy",
+    "question": "A fan belt is glazed and there is black dust around the drive. What should be done?",
+    "options": [
+      "Overtighten the belt so that it cannot slip again",
+      "Replace the belt and correct the tension or alignment fault",
+      "Grease the sheave grooves to reduce friction",
+      "Apply belt dressing and leave the tension as it is"
+    ],
+    "correctIndex": 1,
+    "explanation": "Glazing shows slipping. Fix the cause and fit a sound belt; dressing and grease mask it, and overtightening damages bearings."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "A cooling tower is being returned to service after a shutdown. What must be addressed for health reasons before it runs normally?",
+    "options": [
+      "Painting the tower casing to match the other equipment installed on the rooftop",
+      "Draining the basin and running the fan without any water",
+      "Cleaning, disinfection and water treatment to control Legionella",
+      "Raising the fan speed above design to dry the fill"
+    ],
+    "correctIndex": 2,
+    "explanation": "Stagnant warm water can grow Legionella, which spreads in drift. Follow the water management plan. The other actions do not control it."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "easy",
+    "question": "What is the most direct effect of a badly fouled air-cooled condenser coil?",
+    "options": [
+      "Lower head pressure and power draw",
+      "Lower discharge temperature",
+      "Higher evaporator airflow",
+      "Higher head pressure and power draw"
+    ],
+    "correctIndex": 3,
+    "explanation": "Restricted heat rejection raises condensing pressure and compressor work. It does not change evaporator airflow."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "A high-pressure cut-out with a required setting of 3,100 kPa does not trip until 3,800 kPa. What does this mean?",
+    "options": [
+      "The gauge must be ignored, since controls cannot drift",
+      "The control has extra safety margin and can stay in service",
+      "The system is overdue for a lower refrigerant charge only",
+      "The protection is not working correctly and must be corrected"
+    ],
+    "correctIndex": 3,
+    "explanation": "A safety that operates late leaves equipment exposed. Stop, then adjust if permitted or replace, and verify."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "Why does the recirculating water of an evaporative condenser need treatment?",
+    "options": [
+      "To control scale, corrosion and biological growth",
+      "To raise the water's boiling point in summer",
+      "To lower the refrigerant charge needed",
+      "To lubricate the fan motor bearings"
+    ],
+    "correctIndex": 0,
+    "explanation": "Evaporation concentrates minerals and warm water supports organisms. Treatment protects heat transfer, equipment and health."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "Vibration analysis shows a strong peak at twice running speed. Which fault is commonly associated with this?",
+    "options": [
+      "Misalignment",
+      "A faulty thermostat",
+      "A dirty air filter",
+      "Low refrigerant charge"
+    ],
+    "correctIndex": 0,
+    "explanation": "Misalignment often appears at 2× running speed, while imbalance usually appears at 1×. The others are not identified this way."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "In Ontario, before refrigerant is added back into equipment covered by leak test rules, what is generally required?",
+    "options": [
+      "A record showing only the refrigerant price",
+      "A verbal statement from the owner that it is fine",
+      "A no-leak test notice no more than 6 months old",
+      "A new compressor warranty card on the unit"
+    ],
+    "correctIndex": 2,
+    "explanation": "O. Reg. 463/10 generally allows refilling only when a leak test notice no more than six months old shows no leaks. The other items do not show the system is tight."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "medium",
+    "question": "In a VRF system, one indoor unit does not cool while the others work normally. What is a likely cause?",
+    "options": [
+      "A fault at that unit's expansion valve or its control",
+      "Failure of the only condenser fan serving the outdoor unit",
+      "Loss of the main three-phase supply",
+      "Non-condensable gas throughout the system"
+    ],
+    "correctIndex": 0,
+    "explanation": "A single-zone symptom points to that branch, its valve, sensors or addressing. The other faults would affect all units."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "hard",
+    "question": "A heat pump's outdoor coil still has ice after its defrost cycles. Which finding would explain incomplete defrost?",
+    "options": [
+      "The crankcase heater is warm during the off cycle",
+      "The indoor air filter was recently replaced with a new clean one",
+      "The termination sensor ends defrost before the coil is clear",
+      "The outdoor fan stops while defrost is in progress"
+    ],
+    "correctIndex": 2,
+    "explanation": "A misplaced or faulty termination sensor ends defrost early. A clean filter, warm crankcase and stopped fan are normal."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "medium",
+    "question": "A fixed-orifice system shows high suction pressure, high head pressure, low superheat and high subcooling. What is the most likely cause?",
+    "options": [
+      "Low indoor airflow",
+      "A plugged liquid line drier",
+      "Refrigerant undercharge",
+      "Refrigerant overcharge"
+    ],
+    "correctIndex": 3,
+    "explanation": "Excess refrigerant backs up in the condenser and overfeeds the evaporator. Undercharge and restriction raise superheat, and low airflow lowers suction pressure."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "medium",
+    "question": "A TXV system has low suction pressure, high superheat, low head pressure and very low subcooling. What is the most likely cause?",
+    "options": [
+      "Non-condensable gas",
+      "Refrigerant overcharge",
+      "Refrigerant undercharge",
+      "Dirty condenser coil"
+    ],
+    "correctIndex": 2,
+    "explanation": "Too little refrigerant starves the evaporator and leaves little liquid in the condenser. A restriction would usually hold normal or high subcooling, and the other faults raise head pressure."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "easy",
+    "question": "There is a clear temperature drop from the inlet to the outlet of a liquid line filter-drier. What does this indicate?",
+    "options": [
+      "The drier is restricted and causing a pressure drop",
+      "The condenser fan is rotating too quickly",
+      "The drier is working at its best moisture capacity",
+      "The system has too much non-condensable gas"
+    ],
+    "correctIndex": 0,
+    "explanation": "A pressure drop flashes some liquid and cools the outlet. A healthy drier shows almost no temperature change."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-repair",
+    "topicLabel": "MWA F — Repairing Systems",
+    "chapter": 19,
+    "difficulty": "medium",
+    "question": "After a burnout cleanup, a suction line acid drier is installed. What should follow?",
+    "options": [
+      "Leave it in the suction line permanently and do not spend time testing the system oil again",
+      "Replace it only after the next compressor failure",
+      "Monitor pressure drop and acid results, changing or removing it as directed",
+      "Move it to the discharge line after the first day"
+    ],
+    "correctIndex": 2,
+    "explanation": "Suction driers load up and add pressure drop, so they are monitored and changed or removed once tests are acceptable."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-repair",
+    "topicLabel": "MWA F — Repairing Systems",
+    "chapter": 19,
+    "difficulty": "medium",
+    "question": "After a severe motor burnout, when is the oil considered clean enough?",
+    "options": [
+      "When the sight glass stops showing bubbles",
+      "After exactly one oil change, whatever the result",
+      "When repeated acid tests meet the manufacturer's limit",
+      "As soon as the replacement compressor first starts"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cleanup is verified by testing, with further oil and drier changes as needed. Start-up, a fixed count or a sight glass cannot confirm acid levels."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-repair",
+    "topicLabel": "MWA F — Repairing Systems",
+    "chapter": 19,
+    "difficulty": "easy",
+    "question": "Which sequence is correct after brazing a repair into an opened refrigerant circuit?",
+    "options": [
+      "Charge, start, pressure test, then evacuate",
+      "Pressure test, evacuate, charge, then verify operation",
+      "Evacuate, charge, pressure test, then verify operation",
+      "Charge, evacuate, pressure test, then verify operation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Prove tightness with dry nitrogen, remove gas and moisture, then charge and check performance. The other orders risk releasing refrigerant or trapping contaminants."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-repair",
+    "topicLabel": "MWA F — Repairing Systems",
+    "chapter": 19,
+    "difficulty": "hard",
+    "question": "A head pressure control valve on an air-cooled unit is stuck so that the condenser is never flooded. What symptom appears in cold weather?",
+    "options": [
+      "Higher subcooling and overfilled condenser",
+      "Flooded evaporator and high suction pressure",
+      "Low head pressure and a starved evaporator",
+      "High head pressure and compressor cut-out"
+    ],
+    "correctIndex": 2,
+    "explanation": "Without flooding, condensing pressure falls in low ambient and the metering device cannot feed properly. The other symptoms require high pressure or excess liquid."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-repair",
+    "topicLabel": "MWA F — Repairing Systems",
+    "chapter": 19,
+    "difficulty": "medium",
+    "question": "A liquid line solenoid on a pump-down system fails to close fully. What is the likely result?",
+    "options": [
+      "The condenser fan will rotate backward during the off cycle",
+      "Liquid can reach the low side and the system may not pump down",
+      "The receiver will collect more liquid than the whole charge",
+      "The high-pressure control will reset itself repeatedly"
+    ],
+    "correctIndex": 1,
+    "explanation": "A leaking solenoid lets refrigerant pass to the evaporator, risking migration and short cycling. It cannot affect fan rotation or create extra charge."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "medium",
+    "question": "One BACnet device reports a communication fault while others on the trunk work. What should be checked first?",
+    "options": [
+      "The building's main electrical service size",
+      "That device's power, connections, address and settings",
+      "Refrigerant pressures on all of the equipment",
+      "A full replacement of the network cable and server"
+    ],
+    "correctIndex": 1,
+    "explanation": "A single fault points to that device and its connection. Widespread replacement or refrigeration checks are premature."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "medium",
+    "question": "A temperature sensor reads 7.5 °C while a calibrated reference at the same point reads 6.0 °C. What offset corrects the error?",
+    "options": [
+      "-6.0 °C",
+      "+1.5 °C",
+      "+7.5 °C",
+      "-1.5 °C"
+    ],
+    "correctIndex": 3,
+    "explanation": "The sensor reads 1.5 °C high, so subtract 1.5 °C, provided the error is steady and within the controller's permitted range."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "easy",
+    "question": "What should be done before changing the program in an existing DDC controller?",
+    "options": [
+      "Set all outputs permanently to manual",
+      "Back up the current program and settings",
+      "Disconnect every sensor from the controller",
+      "Clear the controller memory to start fresh"
+    ],
+    "correctIndex": 1,
+    "explanation": "A backup lets the previous operation be restored. Clearing memory or leaving points in manual destroys or defeats the control."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "medium",
+    "question": "A controller commands a damper actuator to move, and the signal at the actuator is correct, but the damper stays still. What should be checked next?",
+    "options": [
+      "The time schedule and the holiday calendar",
+      "The sensor calibration and the control program",
+      "The network address and termination resistors",
+      "Actuator power, the actuator itself and the linkage"
+    ],
+    "correctIndex": 3,
+    "explanation": "The command has arrived, so the fault is at the output device. The other items are upstream of a signal already proven."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "hard",
+    "question": "A compressor short cycles on a thermostat with a very small differential while the equipment tests normal. What is the most appropriate correction?",
+    "options": [
+      "Add refrigerant until the off cycles become longer",
+      "Adjust the differential within the manufacturer's range",
+      "Bypass the thermostat and run the compressor continuously",
+      "Remove the time delay relay from the control circuit"
+    ],
+    "correctIndex": 1,
+    "explanation": "A narrow differential makes the control switch too often. Check sensor location too; the other actions create new hazards."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "easy",
+    "question": "Which maintenance item is especially important for a pneumatic control system?",
+    "options": [
+      "A clean, dry compressed air supply",
+      "Battery level in wireless sensors",
+      "The network baud rate setting",
+      "Firmware version of the operator panel"
+    ],
+    "correctIndex": 0,
+    "explanation": "Water, oil and dirt disable pneumatic devices, so drains, filters and dryers matter. The other items apply to electronic systems."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "easy",
+    "question": "After replacing a faulty controller, what completes the repair?",
+    "options": [
+      "Test the full sequence and update the settings and documentation",
+      "Discard the old drawings without replacing them",
+      "Leave the outputs in manual control until the client reports a further complaint",
+      "Confirm only that the power indicator is lit"
+    ],
+    "correctIndex": 0,
+    "explanation": "The system must be proven to work as intended and the records must match. A lit indicator proves only power."
+  },
+
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "easy",
+    "question": "A mechanic is about to drill through a metal roof deck. Fall protection is already in place. Which additional PPE best matches the hazards of the drilling itself?",
+    "options": [
+      "Half-face respirator with organic vapour cartridges and disposable gloves",
+      "Chemical splash goggles, rubber apron and butyl gloves for handling liquids",
+      "Arc flash face shield, rated voltage gloves and leather protectors",
+      "Eye and face protection, hearing protection and cut-resistant gloves"
+    ],
+    "correctIndex": 3,
+    "explanation": "Drilling metal throws chips, is loud and leaves sharp edges. Splash PPE and vapour cartridges address chemical hazards, and arc flash PPE addresses energized electrical work."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "medium",
+    "question": "Which part of a WHMIS supplier label tells a worker what to do to prevent exposure and respond to it?",
+    "options": [
+      "Pictograms",
+      "Signal word such as Danger or Warning",
+      "Product identifier",
+      "Precautionary statements"
+    ],
+    "correctIndex": 3,
+    "explanation": "Precautionary statements give prevention, response, storage and disposal actions. Pictograms and the signal word show the type and severity of the hazard, and the identifier names the product."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "hard",
+    "question": "A cleaner has a flash point of 38 °C. It is to be used on a roof where surfaces reach 55 °C. What does this mean for the job?",
+    "options": [
+      "It can give off ignitable vapour on those surfaces, so control ignition or substitute",
+      "Flash point only applies to liquids stored indoors, so no extra control is needed",
+      "It is safe to use, because the flash point is still higher than the outdoor air temperature that day",
+      "It will ignite by itself on contact with any surface above its flash point"
+    ],
+    "correctIndex": 0,
+    "explanation": "Above its flash point a liquid gives off enough vapour to ignite if there is an ignition source. Surface temperature matters, not only air temperature. Self-ignition is governed by the much higher auto-ignition temperature."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "medium",
+    "question": "On an Ontario construction project, a task at an unguarded roof edge 4 m above grade will take only 10 minutes. What applies?",
+    "options": [
+      "Fall protection is only required where the drop is more than 6 m",
+      "Fall protection is required before the work starts, however short the task",
+      "A second worker watching the edge can replace fall protection for short tasks",
+      "Fall protection is only required if the task will take more than one hour"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ontario construction rules generally require fall protection where a worker could fall more than 3 m, with no exemption for short tasks. A watcher or a short duration does not remove the hazard."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "medium",
+    "question": "Under Ontario's occupational health and safety law, who carries the primary duty to provide a safe workplace and competent supervision?",
+    "options": [
+      "The building occupant",
+      "The employer",
+      "The equipment manufacturer",
+      "The apprentice doing the task"
+    ],
+    "correctIndex": 1,
+    "explanation": "The employer holds the primary duty, carried out on site through competent supervisors. Workers also have duties, but they do not replace the employer's."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "hard",
+    "question": "A large ammonia release is reported in a machinery room. What respiratory protection is needed for responders who must enter?",
+    "options": [
+      "A self-contained breathing apparatus used by trained personnel",
+      "A half-face respirator with organic vapour cartridges and goggles",
+      "A disposable N95 particulate respirator worn with safety glasses",
+      "None, provided the room exhaust fans are running continuously"
+    ],
+    "correctIndex": 0,
+    "explanation": "An unknown or high ammonia concentration can be immediately dangerous to life, so supplied air is needed. Particulate and organic vapour cartridges do not protect against ammonia, and ventilation alone does not make entry safe."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-communication",
+    "topicLabel": "MWA A — Learning, Communication and Mentoring",
+    "chapter": 4,
+    "difficulty": "easy",
+    "question": "A mechanic has not serviced A2L equipment before. What is the best way to prepare?",
+    "options": [
+      "Follow the same procedure used for A1 refrigerants and watch for differences",
+      "Take current training and read the manufacturer's service instructions",
+      "Search for a short video and copy the steps shown on a different model",
+      "Rely on a coworker's memory of a similar job done a few years ago"
+    ],
+    "correctIndex": 1,
+    "explanation": "Current training and the manufacturer's instructions cover ignition control, equipment ratings and charge limits. A1 habits, memory and unverified videos can miss requirements that matter for flammable refrigerants."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-communication",
+    "topicLabel": "MWA A — Learning, Communication and Mentoring",
+    "chapter": 4,
+    "difficulty": "easy",
+    "question": "A building owner calls, upset that the system is not holding temperature after a recent service call. What should the mechanic do first?",
+    "options": [
+      "Explain that the system was operating correctly when the mechanic left",
+      "Recommend replacing the equipment so the problem does not return",
+      "Ask the owner to contact the manufacturer about warranty coverage",
+      "Listen, ask what is happening and when, then arrange to follow up"
+    ],
+    "correctIndex": 3,
+    "explanation": "Good communication starts by listening and collecting facts. Defending the earlier visit, proposing replacement or passing the owner on happens before anyone knows what is wrong."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-tools",
+    "topicLabel": "MWA B — Tools and Equipment",
+    "chapter": 3,
+    "difficulty": "medium",
+    "question": "Which devices protect an oxy-acetylene outfit against reverse gas flow and a flame travelling back toward the cylinders?",
+    "options": [
+      "Regulator gauges and cylinder caps",
+      "Check valves and flashback arrestors",
+      "Pressure relief valves and striker",
+      "Needle valves and flow meters"
+    ],
+    "correctIndex": 1,
+    "explanation": "Check valves stop reverse gas flow and flashback arrestors stop a flame. The other items meter, indicate or protect cylinders but do not do either job."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-tools",
+    "topicLabel": "MWA B — Tools and Equipment",
+    "chapter": 3,
+    "difficulty": "easy",
+    "question": "Vacuum pump oil is cloudy and dark. What should be done before evacuating a system?",
+    "options": [
+      "Warm the pump with a torch until the cloudiness disappears",
+      "Top up the reservoir with fresh oil so that the contamination is diluted to an acceptable level",
+      "Run the pump on the system longer to make up for the lost performance",
+      "Change the oil and check the pump's ultimate vacuum with a micron gauge"
+    ],
+    "correctIndex": 3,
+    "explanation": "Contaminated oil limits the vacuum the pump can reach. Topping up or running longer does not remove the contamination, and heating a pump with a torch is unsafe."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-tools",
+    "topicLabel": "MWA B — Tools and Equipment",
+    "chapter": 3,
+    "difficulty": "medium",
+    "question": "Which setup gives the fastest, deepest evacuation?",
+    "options": [
+      "The longest hoses available so the pump can stay far from the unit",
+      "A single 1/4 in hose on the high side with the manifold closed",
+      "Short, large-diameter vacuum hoses with the valve cores removed",
+      "Long 1/4 in charging hoses through the manifold with cores left in"
+    ],
+    "correctIndex": 2,
+    "explanation": "Flow in deep vacuum is limited by restrictions, so short wide hoses and removed cores help most. Long, narrow hoses, manifolds and Schrader cores all slow evacuation."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-tools",
+    "topicLabel": "MWA B — Tools and Equipment",
+    "chapter": 3,
+    "difficulty": "medium",
+    "question": "How does using a sling in a choker hitch affect its working load limit compared with a vertical hitch?",
+    "options": [
+      "It is reduced, so use the choker rating shown on the sling tag",
+      "It is unchanged, because the same sling material carries the load",
+      "It increases slightly, because the hitch tightens and grips the load",
+      "It doubles, because the sling passes all the way around the load"
+    ],
+    "correctIndex": 0,
+    "explanation": "The sharp bend at the choke point lowers capacity. Doubling applies to an ideal basket hitch, not a choker."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 4,
+    "difficulty": "easy",
+    "question": "In CSI MasterFormat, which division covers HVAC?",
+    "options": [
+      "Division 23",
+      "Division 26",
+      "Division 05",
+      "Division 22"
+    ],
+    "correctIndex": 0,
+    "explanation": "Division 23 is heating, ventilating and air conditioning. Division 22 is plumbing, 26 is electrical and 05 is metals."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 4,
+    "difficulty": "medium",
+    "question": "Where should a mechanic look to confirm what a dashed line means on a particular mechanical drawing?",
+    "options": [
+      "The warranty certificate",
+      "The drawing legend",
+      "The building permit",
+      "The equipment nameplate"
+    ],
+    "correctIndex": 1,
+    "explanation": "Line styles vary between design offices, so the legend and notes define them for that drawing set. The other documents do not define drawing symbols."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 4,
+    "difficulty": "medium",
+    "question": "In Ontario, a mechanic adds refrigerant to a commercial unit while repairing it. Which record entry is appropriate?",
+    "options": [
+      "Only the invoice total, since refrigerant is listed on the supplier's receipt",
+      "Only the final operating pressures, since the charge can be estimated later",
+      "Date, refrigerant type and amount, equipment identity and who did the work",
+      "No entry, unless the amount added is more than the original factory charge"
+    ],
+    "correctIndex": 2,
+    "explanation": "Service records must let an owner or inspector trace what refrigerant went where, when and by whom. O. Reg. 463/10 requires records to be kept for two years. A receipt or pressure reading does not do this."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 7,
+    "difficulty": "medium",
+    "question": "Before excavating to bury a line set on an Ontario property, what must be done?",
+    "options": [
+      "Rely on the original site drawings to avoid buried services",
+      "Request utility locates and wait until they are completed",
+      "Dig by hand along the route and stop if anything is found",
+      "Ask the property owner to confirm that nothing is buried"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ontario requires locates through Ontario One Call before excavation. Drawings, memory and hand digging cannot confirm what is buried or where."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 7,
+    "difficulty": "medium",
+    "question": "Which information should be confirmed with the electrician before a new chiller arrives?",
+    "options": [
+      "Supply voltage, phase, minimum circuit ampacity and maximum overcurrent size",
+      "Utility rate per kilowatt-hour, the monthly demand charge and the building's billing period",
+      "Panel manufacturer, breaker colour and the circuit directory lettering",
+      "Length of the conductors left over from the previous equipment"
+    ],
+    "correctIndex": 0,
+    "explanation": "The supply and protection must match the nameplate. The other details do not show whether the chiller can be connected safely."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 7,
+    "difficulty": "medium",
+    "question": "A retrofit will be done in an occupied retail store. What should be planned while preparing the work site?",
+    "options": [
+      "Disconnect the existing system a week early to leave time for unexpected issues",
+      "Barriers, protection of finishes and stock, and temporary arrangements with the client",
+      "Store recovered refrigerant cylinders in the public corridor beside the work",
+      "Schedule the work for peak shopping hours so that staff are on hand to watch for any problems"
+    ],
+    "correctIndex": 1,
+    "explanation": "Site preparation covers protecting people and property and agreeing on disruption. The other options increase risk to the public or leave the client without service needlessly."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-piping",
+    "topicLabel": "MWA B — Piping and Core Trade Activities",
+    "chapter": 7,
+    "difficulty": "medium",
+    "question": "Which filler metal can normally braze copper to copper without added flux?",
+    "options": [
+      "Phosphorus-bearing copper alloy (BCuP)",
+      "Brass brazing rod",
+      "95/5 tin-antimony solder",
+      "Cadmium-free silver alloy without phosphorus (BAg)"
+    ],
+    "correctIndex": 0,
+    "explanation": "Phosphorus in BCuP alloys acts as a fluxing agent on copper. BAg alloys, brass rod and soft solder need flux."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-piping",
+    "topicLabel": "MWA B — Piping and Core Trade Activities",
+    "chapter": 7,
+    "difficulty": "easy",
+    "question": "Why is a low flow of dry nitrogen passed through tubing during brazing?",
+    "options": [
+      "To carry flux fumes away from the mechanic",
+      "To cool the joint so the filler sets sooner",
+      "To prevent oxide scale forming inside the pipe",
+      "To pressure test the joint while it is being made"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nitrogen displaces oxygen so copper oxide cannot form inside the tube. It is not a leak test, a cooling method or a substitute for ventilation."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-refrigerants",
+    "topicLabel": "MWA B — Refrigerants and Oils",
+    "chapter": 8,
+    "difficulty": "hard",
+    "question": "With the pump isolated, the micron reading rises and then levels off well above the 500 micron target. What is the most likely cause?",
+    "options": [
+      "A closed core tool blocking the micron gauge",
+      "A large leak open to atmosphere",
+      "Moisture still boiling off inside the system",
+      "A completed, dry and leak-free evacuation"
+    ],
+    "correctIndex": 2,
+    "explanation": "A rise that levels off points to moisture. A leak keeps climbing toward atmospheric pressure, a finished evacuation stays low, and an isolated gauge would not show this pattern of the system."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-refrigerants",
+    "topicLabel": "MWA B — Refrigerants and Oils",
+    "chapter": 8,
+    "difficulty": "easy",
+    "question": "What is the usual maximum fill for a refrigerant recovery cylinder?",
+    "options": [
+      "80% of capacity, checked by weight",
+      "100% of capacity, checked by pressure",
+      "90% of capacity, checked by sight glass",
+      "60% of capacity, checked by cylinder temperature"
+    ],
+    "correctIndex": 0,
+    "explanation": "Liquid expands as it warms, so space must be left and fill is controlled by weight. Pressure does not show how full a cylinder of liquid refrigerant is."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-refrigerants",
+    "topicLabel": "MWA B — Refrigerants and Oils",
+    "chapter": 8,
+    "difficulty": "medium",
+    "question": "What is the temperature glide of a zeotropic blend?",
+    "options": [
+      "The difference between ambient and condensing temperature",
+      "The drop in liquid temperature between the condenser and the metering device",
+      "The change in suction temperature along the line back to the compressor",
+      "The difference between bubble and dew temperatures at one pressure"
+    ],
+    "correctIndex": 3,
+    "explanation": "A zeotropic blend boils and condenses over a temperature range at constant pressure. The other descriptions are subcooling-related loss, suction line heat gain and condenser temperature difference."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-piping",
+    "topicLabel": "MWA B — Piping and Core Trade Activities",
+    "chapter": 5,
+    "difficulty": "medium",
+    "question": "An R-410A system has a suction pressure of 984 kPag, which the P/T chart shows as 10 °C. The suction line at the evaporator outlet is 18 °C. What is the superheat?",
+    "options": [
+      "28 °C",
+      "10 °C",
+      "18 °C",
+      "8 °C"
+    ],
+    "correctIndex": 3,
+    "explanation": "Superheat is line temperature minus saturation temperature: 18 - 10 = 8 °C. Using the saturation or line temperature alone, or adding them, is incorrect."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-load",
+    "topicLabel": "MWA C — Load Calculations and Component Sizing",
+    "chapter": 9,
+    "difficulty": "medium",
+    "question": "What does a sensible heat ratio of 0.70 mean for a cooling load or coil?",
+    "options": [
+      "The system delivers 70% of its rated nameplate capacity",
+      "70% of total capacity is sensible and 30% is latent",
+      "The supply air is at 70% relative humidity",
+      "70% of total capacity is latent and 30% is sensible"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sensible heat ratio is sensible capacity divided by total capacity. It is not an efficiency, a derating or a humidity reading."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-planning",
+    "topicLabel": "MWA C — Planning Systems and Components",
+    "chapter": 9,
+    "difficulty": "medium",
+    "question": "A rooftop unit is sold as nominal 10 tons. What should the mechanic use to check that it meets the design load?",
+    "options": [
+      "The compressor's locked rotor amperage from the nameplate",
+      "The nominal figure, since it applies at any indoor or outdoor condition",
+      "Manufacturer's capacity data at the job's design conditions",
+      "The capacity of the unit being replaced, whatever its age"
+    ],
+    "correctIndex": 2,
+    "explanation": "Actual capacity varies with outdoor temperature, entering air and airflow. A nominal size is only a label, and amperage or the old unit's size does not show capacity at design conditions."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-load",
+    "topicLabel": "MWA C — Load Calculations and Component Sizing",
+    "chapter": 9,
+    "difficulty": "easy",
+    "question": "Which of these is a latent heat gain in an occupied room?",
+    "options": [
+      "Moisture given off by the occupants",
+      "Heat from computers",
+      "Conduction through the roof",
+      "Solar heat coming in through a west window"
+    ],
+    "correctIndex": 0,
+    "explanation": "Latent gain adds moisture to the air. The other three raise air temperature and are sensible gains."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-load",
+    "topicLabel": "MWA C — Load Calculations and Component Sizing",
+    "chapter": 9,
+    "difficulty": "medium",
+    "question": "A walk-in cooler door is opened very often during store hours. Which load component is most affected?",
+    "options": [
+      "Wall transmission load",
+      "Evaporator fan motor load",
+      "Product load",
+      "Infiltration load"
+    ],
+    "correctIndex": 3,
+    "explanation": "Each opening lets warm, moist air in. Wall transmission depends on panels and temperature difference, product load on what is stored, and fan load on the motors."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-planning",
+    "topicLabel": "MWA C — Planning Systems and Components",
+    "chapter": 9,
+    "difficulty": "easy",
+    "question": "Where should the required service and airflow clearances for a specific condensing unit be taken from?",
+    "options": [
+      "A standard 300 mm allowance on every side, which is suitable for all types of air-cooled equipment",
+      "The clearance used for the previous unit, whatever its size or airflow",
+      "The general contractor's preference, provided the unit fits the pad",
+      "The manufacturer's installation instructions, checked against applicable codes"
+    ],
+    "correctIndex": 3,
+    "explanation": "Clearances differ between models and affect airflow, service and warranty, and codes may require more. Rules of thumb and past practice are not reliable."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-controls",
+    "topicLabel": "MWA C — Planning Control Systems",
+    "chapter": 10,
+    "difficulty": "easy",
+    "question": "In a basic control loop, what does the controller do?",
+    "options": [
+      "Compares the measured value with the set point and adjusts the output",
+      "Supplies the line voltage that runs the compressor motor",
+      "Measures the condition and converts it into a signal for the system",
+      "Moves the valve or damper that changes the flow of air or water"
+    ],
+    "correctIndex": 0,
+    "explanation": "The sensor measures, the controller decides and the controlled device acts. The controller does not supply motor power."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-controls",
+    "topicLabel": "MWA C — Planning Control Systems",
+    "chapter": 10,
+    "difficulty": "medium",
+    "question": "A control valve is specified as fail-open. What happens when its actuator loses power?",
+    "options": [
+      "The valve stays at its last position",
+      "The valve moves to the closed position",
+      "The valve cycles between open and closed",
+      "The valve moves to the open position"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fail position is what the device does on loss of power, chosen to suit the risk, for example keeping water flowing through a coil exposed to freezing air. Closing would be fail-closed and holding would be fail-in-place."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-controls",
+    "topicLabel": "MWA C — Planning Control Systems",
+    "chapter": 10,
+    "difficulty": "medium",
+    "question": "A replacement controller has a 0-10 V output. The existing actuator accepts only 4-20 mA. What should be done at the planning stage?",
+    "options": [
+      "Select an actuator or signal converter that matches the signal",
+      "Connect them directly, since both are analog signals",
+      "Change the set point until the actuator begins to respond",
+      "Add a larger transformer so the voltage can drive the actuator"
+    ],
+    "correctIndex": 0,
+    "explanation": "Input and output signal types must match. A voltage signal does not become a current signal through a larger transformer or a set point change."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-retrofit",
+    "topicLabel": "MWA C — Retrofits and Environmental Upgrades",
+    "chapter": 11,
+    "difficulty": "medium",
+    "question": "What is the most important design difference when replacing an R-404A rack with a transcritical CO2 system?",
+    "options": [
+      "Permission to reuse all existing components",
+      "Much higher operating and standstill pressures",
+      "Freedom from any leak detection in machine rooms",
+      "A requirement for mineral oil throughout"
+    ],
+    "correctIndex": 1,
+    "explanation": "CO2 works at far higher pressures, so piping, components and relief protection must be rated for it. Existing parts usually cannot be reused, and CO2 still needs leak detection."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-retrofit",
+    "topicLabel": "MWA C — Retrofits and Environmental Upgrades",
+    "chapter": 11,
+    "difficulty": "easy",
+    "question": "After a system is converted from R-22 to another refrigerant, what should the equipment label show?",
+    "options": [
+      "The new refrigerant's cylinder colour and supplier price",
+      "Original refrigerant only, so the history is preserved",
+      "New refrigerant, charge, oil type and conversion details",
+      "No change, since the manufacturer's nameplate still applies"
+    ],
+    "correctIndex": 2,
+    "explanation": "The label prevents the next technician from mixing refrigerants or oils. Leaving old information in place invites that error."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-retrofit",
+    "topicLabel": "MWA C — Retrofits and Environmental Upgrades",
+    "chapter": 11,
+    "difficulty": "hard",
+    "question": "A fan draws 15 kW at full speed. Using the fan laws, about what power does it draw at 80% speed?",
+    "options": [
+      "7.7 kW",
+      "9.6 kW",
+      "12 kW",
+      "18.8 kW"
+    ],
+    "correctIndex": 0,
+    "explanation": "Power varies with the cube of speed: 15 × 0.8³ = 7.7 kW. 12 kW treats it as linear, 9.6 kW as a square, and 18.8 kW goes the wrong way."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-retrofit",
+    "topicLabel": "MWA C — Retrofits and Environmental Upgrades",
+    "chapter": 11,
+    "difficulty": "medium",
+    "question": "How can energy savings from a pump VFD retrofit best be demonstrated?",
+    "options": [
+      "Compare measured kWh before and after under similar conditions",
+      "Measure the sound level beside the pump at full speed",
+      "Count the number of starts recorded during the first week",
+      "Compare the motor nameplate horsepower before and after the work"
+    ],
+    "correctIndex": 0,
+    "explanation": "Savings are shown by measured energy use with a fair baseline. Nameplate, starts and noise do not measure energy consumption."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-retrofit",
+    "topicLabel": "MWA C — Retrofits and Environmental Upgrades",
+    "chapter": 11,
+    "difficulty": "hard",
+    "question": "A larger cooling unit is proposed for existing ductwork. What should be checked before approving it?",
+    "options": [
+      "Whether the ducts can carry the required airflow at acceptable static pressure",
+      "Whether the new unit's cabinet matches the colour of the old one",
+      "Whether the existing duct metal is the same age and gauge as the cooling unit that is being removed",
+      "Whether the thermostat can display temperature in both units"
+    ],
+    "correctIndex": 0,
+    "explanation": "Distribution must handle the new airflow or the unit will not deliver its capacity and static pressure and noise will rise. The other points do not affect performance."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "medium",
+    "question": "What problem does a crankcase heater mainly guard against?",
+    "options": [
+      "Ice forming on the outdoor coil during heating operation",
+      "Condensation on the suction line inside the building",
+      "Overheating of the motor windings at high ambient temperature",
+      "Refrigerant migrating into the compressor oil during off periods"
+    ],
+    "correctIndex": 3,
+    "explanation": "Keeping the oil warm limits refrigerant absorption and foaming at start-up. It does not defrost coils, cool windings or insulate lines."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "medium",
+    "question": "What is the job of a suction line accumulator in a heat pump?",
+    "options": [
+      "Remove moisture and acid from the circulating refrigerant",
+      "Separate oil from the discharge gas and return it",
+      "Store high-pressure liquid ahead of the metering device",
+      "Hold returning liquid so it does not flood the compressor"
+    ],
+    "correctIndex": 3,
+    "explanation": "It protects the compressor from liquid during changeover, defrost and low load. The other functions belong to a receiver, filter-drier and oil separator."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-ductwork",
+    "topicLabel": "MWA D — Installing Air Delivery Systems",
+    "chapter": 14,
+    "difficulty": "hard",
+    "question": "A drain trap serves a coil on the negative pressure side of a fan. What happens if the trap is too shallow?",
+    "options": [
+      "The refrigerant pressure drops and the coil begins to frost",
+      "Air is drawn in through the drain and water can back up in the pan",
+      "The fan motor current falls steadily until the unit shuts itself down",
+      "Water drains faster than it forms and leaves the coil dry"
+    ],
+    "correctIndex": 1,
+    "explanation": "Negative pressure can pull air through a shallow trap, holding condensate in the pan until it overflows. The trap has no effect on refrigerant pressure."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-ductwork",
+    "topicLabel": "MWA D — Installing Air Delivery Systems",
+    "chapter": 14,
+    "difficulty": "easy",
+    "question": "Which elbow normally causes the lowest pressure loss for the same size and airflow?",
+    "options": [
+      "A crushed flexible duct bend",
+      "A long radius elbow",
+      "A square elbow without vanes",
+      "A sharp mitred elbow"
+    ],
+    "correctIndex": 1,
+    "explanation": "A gradual turn causes the least turbulence. Sharp, unvaned or crushed turns lose much more pressure."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "hard",
+    "question": "In a closed glycol loop, where is an air separator normally most effective?",
+    "options": [
+      "On the relief valve discharge pipe",
+      "Immediately after the pump discharge",
+      "At the lowest drain point of the loop",
+      "On the suction side of the circulating pump"
+    ],
+    "correctIndex": 3,
+    "explanation": "Air comes out of solution most readily where fluid is warm and pressure is low, which is near the pump suction. Pressure is highest after the pump, and drains and relief pipes are not in the main flow."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "medium",
+    "question": "What is the main concern when sizing a vertical suction riser?",
+    "options": [
+      "Enough gas velocity to carry oil upward at minimum load",
+      "The smallest possible diameter regardless of pressure drop",
+      "Enough volume in the riser to hold the whole system charge",
+      "The largest possible diameter so pressure drop is near zero"
+    ],
+    "correctIndex": 0,
+    "explanation": "Oil must travel up with the gas, while pressure drop must stay reasonable. An oversized riser loses oil return and an undersized one costs capacity."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "easy",
+    "question": "A condensing unit is found noticeably out of level. Why does it matter?",
+    "options": [
+      "It changes the refrigerant's pressure-temperature relationship",
+      "It raises the supply voltage at the contactor",
+      "It reverses the rotation of the condenser fan motor",
+      "It can affect oil lubrication, vibration and drainage"
+    ],
+    "correctIndex": 3,
+    "explanation": "Equipment must be installed level within the manufacturer's tolerance. Level has no effect on refrigerant properties, rotation direction or voltage."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "easy",
+    "question": "A suction line runs through a hot attic. What is most important?",
+    "options": [
+      "Insulate it with closed-cell insulation sealed at the joints",
+      "Increase its diameter by two sizes to slow the gas",
+      "Leave it bare so attic heat can boil off any returning liquid",
+      "Paint it a light colour to reflect heat from the roof"
+    ],
+    "correctIndex": 0,
+    "explanation": "Insulation limits superheat gain and sweating. Leaving it bare wastes capacity, paint is not enough and oversizing harms oil return."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-ductwork",
+    "topicLabel": "MWA D — Installing Air Delivery Systems",
+    "chapter": 14,
+    "difficulty": "easy",
+    "question": "How should flexible duct to a diffuser be installed to protect airflow?",
+    "options": [
+      "Compressed so the inner liner is thicker and stronger",
+      "Hung tight over a sharp edge to keep it from moving",
+      "Short, fully extended and supported without sharp bends",
+      "Long and coiled so the diffuser can be moved later"
+    ],
+    "correctIndex": 2,
+    "explanation": "Extra length, compression and kinks add large pressure losses. The other methods all restrict airflow or damage the duct."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "easy",
+    "question": "What is the purpose of seismic restraints on mechanical equipment?",
+    "options": [
+      "Keep the unit level as the roof membrane ages",
+      "Protect the refrigerant circuit from freezing",
+      "Limit movement and overturning during an earthquake",
+      "Reduce normal operating noise from the compressor"
+    ],
+    "correctIndex": 2,
+    "explanation": "Seismic restraints resist earthquake forces. Vibration isolation and levelling are separate, although some mounts combine functions."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "medium",
+    "question": "A split system's line set is 30 m long. The factory charge covers 15 m and the manufacturer specifies 20 g of refrigerant per extra metre. How much is added?",
+    "options": [
+      "600 g",
+      "300 g",
+      "20 g",
+      "150 g"
+    ],
+    "correctIndex": 1,
+    "explanation": "Only the extra 15 m counts: 15 × 20 = 300 g. 600 g charges the whole length, and the other values miscalculate the added length."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-ductwork",
+    "topicLabel": "MWA D — Installing Air Delivery Systems",
+    "chapter": 14,
+    "difficulty": "medium",
+    "question": "An air handler with a cooling coil is installed above a finished ceiling. Which detail best protects against water damage if the primary drain blocks?",
+    "options": [
+      "A shorter refrigerant line set",
+      "A larger return air grille below the unit",
+      "A second filter rack ahead of the coil",
+      "A secondary drain pan or overflow protection"
+    ],
+    "correctIndex": 3,
+    "explanation": "A secondary pan with its own drain, or an overflow switch, catches or stops the problem. The other items do not deal with overflow."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "medium",
+    "question": "What mainly determines the spacing of supports for refrigerant tubing?",
+    "options": [
+      "Tube size and type, using the code and manufacturer tables",
+      "The colour of the insulation applied to the line",
+      "The location of the thermostat or zone sensor served by that circuit",
+      "The length of the longest tube delivered to site"
+    ],
+    "correctIndex": 0,
+    "explanation": "Larger and more rigid tube can span farther, and requirements come from tables. The other factors have no effect on sag or vibration."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "hard",
+    "question": "A designer wants a drive to tell the difference between a broken signal wire and a zero-speed command. Which signal helps do this?",
+    "options": [
+      "4-20 mA, since a reading near 0 mA indicates a fault",
+      "24 V AC, since its frequency changes with fan speed",
+      "A dry contact, since it reports speed as well as status",
+      "0-10 V, since zero volts always means a healthy stop"
+    ],
+    "correctIndex": 0,
+    "explanation": "A live zero signal such as 4-20 mA or 2-10 V separates a command of zero from a lost signal. With 0-10 V both look alike."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "Where should a supply air temperature sensor be installed on an air handler?",
+    "options": [
+      "In the mixed air chamber ahead of the coils",
+      "Against the face of the heating coil",
+      "In the return duct near the occupied space",
+      "Downstream of the coils where the air is well mixed"
+    ],
+    "correctIndex": 3,
+    "explanation": "It must read the air actually being delivered. Upstream, return or coil-face positions read something else or a stratified spot."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "Where are termination resistors normally installed on an RS-485 daisy-chain network?",
+    "options": [
+      "At the middle device of the trunk",
+      "At the controller only, wherever it sits",
+      "At the two physical ends of the trunk",
+      "At every device on the trunk"
+    ],
+    "correctIndex": 2,
+    "explanation": "Termination at both ends prevents signal reflections. Extra resistors load the network, and one at a single or middle point does not terminate the line."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "easy",
+    "question": "What helps make a reliable connection when stranded control wire goes into a screw terminal?",
+    "options": [
+      "Twisting on a wire connector ahead of the terminal",
+      "A correctly sized crimped ferrule, tightened properly",
+      "Leaving a few strands out so the screw is not crowded",
+      "Filling the strands with solder before tightening"
+    ],
+    "correctIndex": 1,
+    "explanation": "A ferrule holds the strands together. Loose strands can short, and solder can creep under screw pressure and loosen."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "easy",
+    "question": "What does it mean that a relay contact is normally open?",
+    "options": [
+      "The contact is open whenever the system is running",
+      "The contact is open when the coil is not energized",
+      "The contact is open only when a fault has occurred",
+      "The contact stays open after the coil is energized"
+    ],
+    "correctIndex": 1,
+    "explanation": "Normal state refers to the de-energized or at-rest condition. Energizing the coil closes a normally open contact."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "Why are conductors labelled at both ends during control installation?",
+    "options": [
+      "So conductors of different voltages can share any terminal",
+      "So the labels can replace the as-built wiring diagram",
+      "So terminations can be verified and faults traced later",
+      "So a continuity check is no longer needed before start-up"
+    ],
+    "correctIndex": 2,
+    "explanation": "Labels matched to the drawings speed checking and service. They do not replace diagrams or testing and do not permit mixing circuits."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "hard",
+    "question": "Two devices on the same BACnet MS/TP trunk are set to the same MAC address. What is the likely result?",
+    "options": [
+      "The higher device is renumbered automatically",
+      "Unreliable or failed communication on the trunk",
+      "The devices share the work and respond together",
+      "No effect, since each device has its own wiring"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each MS/TP device needs a unique address; duplicates cause collisions. They share the same pair of wires and are not renumbered automatically."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "What should be done before replacing an existing control system during a retrofit?",
+    "options": [
+      "Program the new controller with factory defaults and leave them",
+      "Disable the equipment safeties so testing is not interrupted",
+      "Record the existing points, wiring and sequence, and back up settings",
+      "Remove all of the old wiring first so that nothing can be confused with the new system later on"
+    ],
+    "correctIndex": 2,
+    "explanation": "Recording what exists lets the new system reproduce or improve it. Stripping wiring blind, accepting defaults or defeating safeties invites errors."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "At start-up, a supply fan motor draws 28 A on each phase. Its full load rating is 24 A. What should the mechanic do first?",
+    "options": [
+      "Keep it running for a day to see whether the current settles down",
+      "Add a run capacitor to the circuit to bring the current down",
+      "Raise the overload setting to 30 A so the motor can continue to run",
+      "Stop the fan and find the cause, such as speed or airflow above design"
+    ],
+    "correctIndex": 3,
+    "explanation": "Current above rating overheats the motor. Check fan speed, static pressure, voltage and damper positions; raising protection or adding parts hides the problem."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "An electronic expansion valve keeps opening and closing widely and superheat will not settle. What is a likely cause?",
+    "options": [
+      "A filter-drier installed in the direction of flow",
+      "A crankcase heater that was energized before start-up",
+      "Control settings or sensor feedback that need correction",
+      "A condenser fan running at its normal speed"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hunting points to tuning, a poorly mounted sensor or unstable conditions. The other items are normal."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "hard",
+    "question": "What does a crankcase pressure regulator do?",
+    "options": [
+      "Holds a minimum pressure in the evaporator to prevent freezing",
+      "Controls superheat at the evaporator outlet",
+      "Limits the pressure entering the compressor during pull-down",
+      "Maintains minimum condensing pressure in cold weather"
+    ],
+    "correctIndex": 2,
+    "explanation": "It throttles suction gas to protect the motor from overload. The other functions belong to an evaporator pressure regulator, a head pressure control and a metering device."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "hard",
+    "question": "A new three-phase scroll compressor runs noisily at start-up and builds almost no pressure difference. What is the most likely cause?",
+    "options": [
+      "A slightly high refrigerant charge",
+      "A closed condensate drain",
+      "A dirty supply air filter",
+      "Incorrect phase rotation"
+    ],
+    "correctIndex": 3,
+    "explanation": "A scroll run backward does not pump properly. The other faults would not eliminate the pressure difference."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "Why is phase rotation checked before starting a new three-phase scroll compressor?",
+    "options": [
+      "Rotation only matters for single-phase compressors",
+      "Reverse rotation changes the refrigerant's saturation temperature",
+      "Reverse rotation prevents proper compression and can damage it",
+      "Rotation determines the voltage available at the terminals"
+    ],
+    "correctIndex": 2,
+    "explanation": "Scrolls are designed for one direction. Rotation does not change refrigerant properties or voltage."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "A new controller shows 28 °C for a sensor when an accurate thermometer beside it reads 21 °C. What should be checked first?",
+    "options": [
+      "Input type settings, sensor type and wiring",
+      "Network termination and device address",
+      "Refrigerant charge and compressor amperage",
+      "Damper linkage and fan belt tension"
+    ],
+    "correctIndex": 0,
+    "explanation": "A large error at commissioning often comes from a mismatched input setup or wiring fault. The other items do not affect how one input is read."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "hard",
+    "question": "The automation system commands a chilled water valve 100% open, but coil water flow does not change. Which is least likely to be the cause?",
+    "options": [
+      "The actuator is not receiving its power supply",
+      "The actuator linkage is loose on the valve stem",
+      "The actuator output is wired to the wrong controller terminal",
+      "The room temperature set point display uses whole degrees"
+    ],
+    "correctIndex": 3,
+    "explanation": "A display rounding setting does not stop a commanded output from moving a valve. Wiring, power and linkage faults all would."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "A glycol loop tests to a freeze point of -15 °C. The design requires -25 °C. What should be done?",
+    "options": [
+      "Lower the chiller's low temperature safety setting",
+      "Add treated water in small amounts until the refractometer reading moves to the required value",
+      "Raise the glycol concentration using a compatible product and retest",
+      "Increase pump speed so that the fluid cannot freeze"
+    ],
+    "correctIndex": 2,
+    "explanation": "More glycol lowers the freeze point in the working range. Water raises it, and flow or safety settings do not provide freeze protection."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "Before a water-cooled chiller compressor is allowed to start, what must be proven?",
+    "options": [
+      "Refrigerant pressure equal to atmospheric pressure",
+      "A completed one-year trend log from the automation system",
+      "Adequate water flow through the evaporator and condenser",
+      "Full load kW per ton under design conditions"
+    ],
+    "correctIndex": 2,
+    "explanation": "Flow interlocks protect the heat exchangers from freezing and high pressure. Performance data come after operation."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "During start-up of a gas-fired or electric heating section in an air handler, what should be confirmed first?",
+    "options": [
+      "The supply temperature sensor has been bypassed",
+      "Airflow is proven and safety controls are in place",
+      "The cooling compressor is running at full capacity",
+      "The outdoor air damper is fully open in all weather"
+    ],
+    "correctIndex": 1,
+    "explanation": "Heat sources need proven airflow and working limits to prevent overheating. Sensors and safeties must never be bypassed."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "A high-pressure cut-out set for 4,150 kPa trips at 3,800 kPa during testing. What is the appropriate action?",
+    "options": [
+      "Leave it as it is, because a safety control that trips early can never cause a problem",
+      "Install a jumper so that nuisance trips cannot occur",
+      "Adjust or replace it so that it operates at the required setting",
+      "Raise the refrigerant charge until it stops tripping"
+    ],
+    "correctIndex": 2,
+    "explanation": "A control must operate at its intended setting; early trips cause unnecessary shutdowns. Bypassing or changing charge is unsafe."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "hard",
+    "question": "Which measurements are needed to determine the sensible effectiveness of a heat recovery ventilator with balanced airflows?",
+    "options": [
+      "Supply fan amperage and filter pressure drop",
+      "Return air humidity and room carbon dioxide",
+      "Core pressure drop and duct leakage rate",
+      "Outdoor, supply and exhaust inlet air temperatures"
+    ],
+    "correctIndex": 3,
+    "explanation": "With balanced flows, effectiveness is (supply - outdoor) / (return or exhaust inlet - outdoor). The other readings do not measure heat transferred."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "A chiller designed for 0.58 kW/ton measures 0.75 kW/ton at comparable conditions. What does this indicate?",
+    "options": [
+      "It is within design, since kW/ton is unaffected by performance",
+      "It uses more power per ton than designed and needs investigation",
+      "It performs better than designed because the number is higher",
+      "It produces more cooling than designed at the same power"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lower kW/ton is better. A higher value means more power for each ton, for example from fouling or charge problems."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "easy",
+    "question": "What is an as-built drawing?",
+    "options": [
+      "A sketch used to price the job before award",
+      "The manufacturer's dimension sheet for the unit",
+      "The drawing updated to show what was actually installed",
+      "The original design drawing, filed with no changes after the job"
+    ],
+    "correctIndex": 2,
+    "explanation": "As-builts record field changes for future service. Design drawings, dimension sheets and estimating sketches do not."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "easy",
+    "question": "Which package should be handed to the owner when commissioning a new system is complete?",
+    "options": [
+      "Manuals, start-up reports, settings, as-builts and training",
+      "The mechanic's personal notes and tool calibration receipts",
+      "Only the refrigerant cylinder return receipts",
+      "Only the final invoice and the supplier's packing slips"
+    ],
+    "correctIndex": 0,
+    "explanation": "The owner needs the information to operate and maintain the system. Invoices and receipts do not provide it."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "During balancing, one VAV terminal cannot reach design airflow with its damper fully open. Other terminals can. What should be suspected?",
+    "options": [
+      "A condenser coil that has become dirty and needs to be cleaned",
+      "A restriction or low static pressure in that branch",
+      "A supply fan running backward",
+      "A wrong time schedule on the whole system"
+    ],
+    "correctIndex": 1,
+    "explanation": "A single short terminal points to its own branch or inlet. A backward fan or schedule would affect all zones, and the condenser does not set airflow."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "Supply air temperature keeps swinging above and below set point under a steady load. What is the usual primary correction?",
+    "options": [
+      "Disconnect the sensor so the output stays constant",
+      "Increase the controller gain so that the valve reacts faster and travels further each time",
+      "Raise the set point until the swings are no longer noticed",
+      "Retune the loop, typically reducing gain or slowing integral action"
+    ],
+    "correctIndex": 3,
+    "explanation": "Steady oscillation indicates over-aggressive control, after confirming sensor and valve are sound. More gain worsens it, and removing feedback defeats control."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "hard",
+    "question": "A VAV system needs 150 Pa more fan static pressure than designed to deliver design airflow with terminals open. What is the most likely cause?",
+    "options": [
+      "A refrigerant charge that is below the amount listed on the equipment nameplate",
+      "Higher than expected resistance in ducts or components",
+      "A thermostat set below the design temperature",
+      "Clean filters fitted during commissioning"
+    ],
+    "correctIndex": 1,
+    "explanation": "More pressure for the same flow means more resistance, such as a closed damper, poor fitting or restrictive coil or filter. Charge and thermostat do not affect duct resistance."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "easy",
+    "question": "A fan belt is glazed and there is black dust around the drive. What should be done?",
+    "options": [
+      "Overtighten the belt so that it cannot slip again",
+      "Replace the belt and correct the tension or alignment fault",
+      "Grease the sheave grooves to reduce friction",
+      "Apply belt dressing and leave the tension as it is"
+    ],
+    "correctIndex": 1,
+    "explanation": "Glazing shows slipping. Fix the cause and fit a sound belt; dressing and grease mask it, and overtightening damages bearings."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "A cooling tower is being returned to service after a shutdown. What must be addressed for health reasons before it runs normally?",
+    "options": [
+      "Painting the tower casing to match the other equipment installed on the rooftop",
+      "Draining the basin and running the fan without any water",
+      "Cleaning, disinfection and water treatment to control Legionella",
+      "Raising the fan speed above design to dry the fill"
+    ],
+    "correctIndex": 2,
+    "explanation": "Stagnant warm water can grow Legionella, which spreads in drift. Follow the water management plan. The other actions do not control it."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "easy",
+    "question": "What is the most direct effect of a badly fouled air-cooled condenser coil?",
+    "options": [
+      "Lower head pressure and power draw",
+      "Lower discharge temperature",
+      "Higher evaporator airflow",
+      "Higher head pressure and power draw"
+    ],
+    "correctIndex": 3,
+    "explanation": "Restricted heat rejection raises condensing pressure and compressor work. It does not change evaporator airflow."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "A high-pressure cut-out with a required setting of 3,100 kPa does not trip until 3,800 kPa. What does this mean?",
+    "options": [
+      "The gauge must be ignored, since controls cannot drift",
+      "The control has extra safety margin and can stay in service",
+      "The system is overdue for a lower refrigerant charge only",
+      "The protection is not working correctly and must be corrected"
+    ],
+    "correctIndex": 3,
+    "explanation": "A safety that operates late leaves equipment exposed. Stop, then adjust if permitted or replace, and verify."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "Why does the recirculating water of an evaporative condenser need treatment?",
+    "options": [
+      "To control scale, corrosion and biological growth",
+      "To raise the water's boiling point in summer",
+      "To lower the refrigerant charge needed",
+      "To lubricate the fan motor bearings"
+    ],
+    "correctIndex": 0,
+    "explanation": "Evaporation concentrates minerals and warm water supports organisms. Treatment protects heat transfer, equipment and health."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "Vibration analysis shows a strong peak at twice running speed. Which fault is commonly associated with this?",
+    "options": [
+      "Misalignment",
+      "A faulty thermostat",
+      "A dirty air filter",
+      "Low refrigerant charge"
+    ],
+    "correctIndex": 0,
+    "explanation": "Misalignment often appears at 2× running speed, while imbalance usually appears at 1×. The others are not identified this way."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "In Ontario, before refrigerant is added back into equipment covered by leak test rules, what is generally required?",
+    "options": [
+      "A record showing only the refrigerant price",
+      "A verbal statement from the owner that it is fine",
+      "A no-leak test notice no more than 6 months old",
+      "A new compressor warranty card on the unit"
+    ],
+    "correctIndex": 2,
+    "explanation": "O. Reg. 463/10 generally allows refilling only when a leak test notice no more than six months old shows no leaks. The other items do not show the system is tight."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "medium",
+    "question": "In a VRF system, one indoor unit does not cool while the others work normally. What is a likely cause?",
+    "options": [
+      "A fault at that unit's expansion valve or its control",
+      "Failure of the only condenser fan serving the outdoor unit",
+      "Loss of the main three-phase supply",
+      "Non-condensable gas throughout the system"
+    ],
+    "correctIndex": 0,
+    "explanation": "A single-zone symptom points to that branch, its valve, sensors or addressing. The other faults would affect all units."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "hard",
+    "question": "A heat pump's outdoor coil still has ice after its defrost cycles. Which finding would explain incomplete defrost?",
+    "options": [
+      "The crankcase heater is warm during the off cycle",
+      "The indoor air filter was recently replaced with a new clean one",
+      "The termination sensor ends defrost before the coil is clear",
+      "The outdoor fan stops while defrost is in progress"
+    ],
+    "correctIndex": 2,
+    "explanation": "A misplaced or faulty termination sensor ends defrost early. A clean filter, warm crankcase and stopped fan are normal."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "medium",
+    "question": "A fixed-orifice system shows high suction pressure, high head pressure, low superheat and high subcooling. What is the most likely cause?",
+    "options": [
+      "Low indoor airflow",
+      "A plugged liquid line drier",
+      "Refrigerant undercharge",
+      "Refrigerant overcharge"
+    ],
+    "correctIndex": 3,
+    "explanation": "Excess refrigerant backs up in the condenser and overfeeds the evaporator. Undercharge and restriction raise superheat, and low airflow lowers suction pressure."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "medium",
+    "question": "A TXV system has low suction pressure, high superheat, low head pressure and very low subcooling. What is the most likely cause?",
+    "options": [
+      "Non-condensable gas",
+      "Refrigerant overcharge",
+      "Refrigerant undercharge",
+      "Dirty condenser coil"
+    ],
+    "correctIndex": 2,
+    "explanation": "Too little refrigerant starves the evaporator and leaves little liquid in the condenser. A restriction would usually hold normal or high subcooling, and the other faults raise head pressure."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "easy",
+    "question": "There is a clear temperature drop from the inlet to the outlet of a liquid line filter-drier. What does this indicate?",
+    "options": [
+      "The drier is restricted and causing a pressure drop",
+      "The condenser fan is rotating too quickly",
+      "The drier is working at its best moisture capacity",
+      "The system has too much non-condensable gas"
+    ],
+    "correctIndex": 0,
+    "explanation": "A pressure drop flashes some liquid and cools the outlet. A healthy drier shows almost no temperature change."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-repair",
+    "topicLabel": "MWA F — Repairing Systems",
+    "chapter": 19,
+    "difficulty": "medium",
+    "question": "After a burnout cleanup, a suction line acid drier is installed. What should follow?",
+    "options": [
+      "Leave it in the suction line permanently and do not spend time testing the system oil again",
+      "Replace it only after the next compressor failure",
+      "Monitor pressure drop and acid results, changing or removing it as directed",
+      "Move it to the discharge line after the first day"
+    ],
+    "correctIndex": 2,
+    "explanation": "Suction driers load up and add pressure drop, so they are monitored and changed or removed once tests are acceptable."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-repair",
+    "topicLabel": "MWA F — Repairing Systems",
+    "chapter": 19,
+    "difficulty": "medium",
+    "question": "After a severe motor burnout, when is the oil considered clean enough?",
+    "options": [
+      "When the sight glass stops showing bubbles",
+      "After exactly one oil change, whatever the result",
+      "When repeated acid tests meet the manufacturer's limit",
+      "As soon as the replacement compressor first starts"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cleanup is verified by testing, with further oil and drier changes as needed. Start-up, a fixed count or a sight glass cannot confirm acid levels."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-repair",
+    "topicLabel": "MWA F — Repairing Systems",
+    "chapter": 19,
+    "difficulty": "easy",
+    "question": "Which sequence is correct after brazing a repair into an opened refrigerant circuit?",
+    "options": [
+      "Charge, start, pressure test, then evacuate",
+      "Pressure test, evacuate, charge, then verify operation",
+      "Evacuate, charge, pressure test, then verify operation",
+      "Charge, evacuate, pressure test, then verify operation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Prove tightness with dry nitrogen, remove gas and moisture, then charge and check performance. The other orders risk releasing refrigerant or trapping contaminants."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-repair",
+    "topicLabel": "MWA F — Repairing Systems",
+    "chapter": 19,
+    "difficulty": "hard",
+    "question": "A head pressure control valve on an air-cooled unit is stuck so that the condenser is never flooded. What symptom appears in cold weather?",
+    "options": [
+      "Higher subcooling and overfilled condenser",
+      "Flooded evaporator and high suction pressure",
+      "Low head pressure and a starved evaporator",
+      "High head pressure and compressor cut-out"
+    ],
+    "correctIndex": 2,
+    "explanation": "Without flooding, condensing pressure falls in low ambient and the metering device cannot feed properly. The other symptoms require high pressure or excess liquid."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-repair",
+    "topicLabel": "MWA F — Repairing Systems",
+    "chapter": 19,
+    "difficulty": "medium",
+    "question": "A liquid line solenoid on a pump-down system fails to close fully. What is the likely result?",
+    "options": [
+      "The condenser fan will rotate backward during the off cycle",
+      "Liquid can reach the low side and the system may not pump down",
+      "The receiver will collect more liquid than the whole charge",
+      "The high-pressure control will reset itself repeatedly"
+    ],
+    "correctIndex": 1,
+    "explanation": "A leaking solenoid lets refrigerant pass to the evaporator, risking migration and short cycling. It cannot affect fan rotation or create extra charge."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "medium",
+    "question": "One BACnet device reports a communication fault while others on the trunk work. What should be checked first?",
+    "options": [
+      "The building's main electrical service size",
+      "That device's power, connections, address and settings",
+      "Refrigerant pressures on all of the equipment",
+      "A full replacement of the network cable and server"
+    ],
+    "correctIndex": 1,
+    "explanation": "A single fault points to that device and its connection. Widespread replacement or refrigeration checks are premature."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "medium",
+    "question": "A temperature sensor reads 7.5 °C while a calibrated reference at the same point reads 6.0 °C. What offset corrects the error?",
+    "options": [
+      "-6.0 °C",
+      "+1.5 °C",
+      "+7.5 °C",
+      "-1.5 °C"
+    ],
+    "correctIndex": 3,
+    "explanation": "The sensor reads 1.5 °C high, so subtract 1.5 °C, provided the error is steady and within the controller's permitted range."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "easy",
+    "question": "What should be done before changing the program in an existing DDC controller?",
+    "options": [
+      "Set all outputs permanently to manual",
+      "Back up the current program and settings",
+      "Disconnect every sensor from the controller",
+      "Clear the controller memory to start fresh"
+    ],
+    "correctIndex": 1,
+    "explanation": "A backup lets the previous operation be restored. Clearing memory or leaving points in manual destroys or defeats the control."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "medium",
+    "question": "A controller commands a damper actuator to move, and the signal at the actuator is correct, but the damper stays still. What should be checked next?",
+    "options": [
+      "The time schedule and the holiday calendar",
+      "The sensor calibration and the control program",
+      "The network address and termination resistors",
+      "Actuator power, the actuator itself and the linkage"
+    ],
+    "correctIndex": 3,
+    "explanation": "The command has arrived, so the fault is at the output device. The other items are upstream of a signal already proven."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "hard",
+    "question": "A compressor short cycles on a thermostat with a very small differential while the equipment tests normal. What is the most appropriate correction?",
+    "options": [
+      "Add refrigerant until the off cycles become longer",
+      "Adjust the differential within the manufacturer's range",
+      "Bypass the thermostat and run the compressor continuously",
+      "Remove the time delay relay from the control circuit"
+    ],
+    "correctIndex": 1,
+    "explanation": "A narrow differential makes the control switch too often. Check sensor location too; the other actions create new hazards."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "easy",
+    "question": "Which maintenance item is especially important for a pneumatic control system?",
+    "options": [
+      "A clean, dry compressed air supply",
+      "Battery level in wireless sensors",
+      "The network baud rate setting",
+      "Firmware version of the operator panel"
+    ],
+    "correctIndex": 0,
+    "explanation": "Water, oil and dirt disable pneumatic devices, so drains, filters and dryers matter. The other items apply to electronic systems."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "easy",
+    "question": "After replacing a faulty controller, what completes the repair?",
+    "options": [
+      "Test the full sequence and update the settings and documentation",
+      "Discard the old drawings without replacing them",
+      "Leave the outputs in manual control until the client reports a further complaint",
+      "Confirm only that the power indicator is lit"
+    ],
+    "correctIndex": 0,
+    "explanation": "The system must be proven to work as intended and the records must match. A lit indicator proves only power."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "easy",
+    "question": "At what steady noise level over an 8-hour day should hearing protection generally be worn in an Ontario workplace?",
+    "options": [
+      "85 dBA",
+      "105 dBA",
+      "95 dBA",
+      "75 dBA"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ontario uses 85 dBA as the 8-hour exposure limit. 75 dBA is below the limit, while 95 and 105 dBA are above it and allow far less exposure time, but they are not the threshold itself."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "easy",
+    "question": "A ladder is used to reach a rooftop. How should the top of the ladder be positioned?",
+    "options": [
+      "Resting on the parapet with the top rung at roof level",
+      "Ending level with the roof edge so it stays clear",
+      "Extending about 1 m above the landing and tied off",
+      "Extending about 30 cm above the edge, left untied"
+    ],
+    "correctIndex": 2,
+    "explanation": "A ladder should extend about 1 m above the landing so a worker has a handhold, and it should be secured at the top. A ladder that ends at the edge gives no safe way to step on or off."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "medium",
+    "question": "Why is a large refrigerant release in a small, closed mechanical room a hazard even if the refrigerant is not toxic?",
+    "options": [
+      "The light vapour rises and fills the ceiling area only",
+      "The rapid expansion cools the room enough for hypothermia",
+      "The vapour breaks down into acid gas at room temperature",
+      "The heavy vapour pools low and can displace oxygen"
+    ],
+    "correctIndex": 3,
+    "explanation": "Most refrigerant vapours are heavier than air and collect low, reducing oxygen and risking asphyxiation. They do not make the room dangerously cold, and decomposition into acid gases needs a flame or hot surface."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "medium",
+    "question": "What precaution applies when brazing near insulation, wood framing or other combustibles?",
+    "options": [
+      "Wet the framing once and proceed without any fire watch",
+      "Use a larger torch tip so the work is finished sooner",
+      "Remove or shield them, and keep a fire watch and extinguisher",
+      "Braze quickly so the heat does not last long enough to ignite"
+    ],
+    "correctIndex": 2,
+    "explanation": "Hot work needs combustibles controlled, an extinguisher at hand and a fire watch afterwards because smouldering can start later. Wetting once, working fast or using a bigger flame does not remove the risk."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "easy",
+    "question": "A worker believes a task is unsafe. Under Ontario's OHSA, what is the proper first step in refusing it?",
+    "options": [
+      "Report the concern to the supervisor or employer",
+      "Finish the task and then file a written complaint",
+      "Ask a coworker to take over without telling anyone",
+      "Leave the site and notify the Ministry afterward"
+    ],
+    "correctIndex": 0,
+    "explanation": "The worker reports the circumstances to the supervisor, who must investigate with a worker representative present, and the refusal process proceeds from there. Passing the task on silently moves the hazard to someone else."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-loto",
+    "topicLabel": "MWA A — Lock-out/Tag-out",
+    "chapter": 2,
+    "difficulty": "medium",
+    "question": "What is the correct way to check that a circuit is de-energized before touching it?",
+    "options": [
+      "Check the disconnect handle position and the panel labelling, then begin work without testing",
+      "Test a known live source, test the circuit, then retest the live source",
+      "Confirm that the equipment indicator lights are off",
+      "Use a non-contact tester once and trust a silent result"
+    ],
+    "correctIndex": 1,
+    "explanation": "The live-dead-live method proves the meter works before and after it reads zero. A handle position, a single non-contact check or a dark light can each be wrong."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-communication",
+    "topicLabel": "MWA A — Learning, Communication and Mentoring",
+    "chapter": 4,
+    "difficulty": "easy",
+    "question": "Where can a mechanic find the official list of tasks and skills tested on the Red Seal exam?",
+    "options": [
+      "The Red Seal occupational standard for the trade",
+      "The manufacturer's service manual",
+      "The CSA B52 refrigeration code",
+      "The Ontario Building Code, which sets the legal construction requirements for buildings"
+    ],
+    "correctIndex": 0,
+    "explanation": "The occupational standard defines the tasks, sub-tasks and weightings. Codes and manuals govern how work is done, not what the exam tests."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-communication",
+    "topicLabel": "MWA A — Learning, Communication and Mentoring",
+    "chapter": 4,
+    "difficulty": "medium",
+    "question": "Two trades are working in the same crowded mechanical room and a disagreement starts over space. What should the mechanic do?",
+    "options": [
+      "Raise it directly with the building owner first",
+      "Discuss it calmly and involve the supervisors if needed",
+      "Move the other trade's materials aside once they have left for the day",
+      "Stop work until the other trade agrees to give way"
+    ],
+    "correctIndex": 1,
+    "explanation": "Courteous discussion and the chain of supervision resolve conflicts without delaying work or damaging relationships. Moving other people's materials, stopping work or skipping the supervisors makes things worse."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-tools",
+    "topicLabel": "MWA B — Tools and Equipment",
+    "chapter": 3,
+    "difficulty": "easy",
+    "question": "What does a swaging tool do?",
+    "options": [
+      "Expands a tube end so another tube slides into it",
+      "Cuts a tube square and leaves a clean burr-free end ready for fitting",
+      "Bends a tube around a form without kinking it",
+      "Forms a 45 degree flare on a tube end"
+    ],
+    "correctIndex": 0,
+    "explanation": "A swage forms a socket in the tube so a joint can be made without a coupling. Cutting, flaring and bending use different tools."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-tools",
+    "topicLabel": "MWA B — Tools and Equipment",
+    "chapter": 3,
+    "difficulty": "easy",
+    "question": "Why is a charging scale used when adding refrigerant to a system?",
+    "options": [
+      "It shows the saturation temperature of the refrigerant",
+      "Refrigerant can be added accurately by weight",
+      "It indicates how much oil is in the compressor",
+      "It makes superheat and subcooling checks unnecessary"
+    ],
+    "correctIndex": 1,
+    "explanation": "Charging by weight is the most accurate method when the required charge is known. A scale gives no pressure, temperature or oil information and does not replace performance checks."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-tools",
+    "topicLabel": "MWA B — Tools and Equipment",
+    "chapter": 3,
+    "difficulty": "medium",
+    "question": "Why must acetylene regulator delivery pressure not exceed 15 psig?",
+    "options": [
+      "The hose would be forced off its fittings, since standard hose clamps are rated lower",
+      "Acetylene becomes unstable and can decompose explosively",
+      "The flame would turn oxidizing and burn the copper",
+      "Acetone would be drawn out of the cylinder"
+    ],
+    "correctIndex": 1,
+    "explanation": "Free acetylene above about 15 psig can decompose explosively, so the limit is a safety limit on the gas itself. The other effects are not the reason for it."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-tools",
+    "topicLabel": "MWA B — Tools and Equipment",
+    "chapter": 3,
+    "difficulty": "medium",
+    "question": "A meter is chosen to measure the incoming supply to a rooftop unit. What should its rating match?",
+    "options": [
+      "The full-load amps of the compressor and the largest breaker on the panel",
+      "The number of digits on its display",
+      "The frequency range of the supply only",
+      "The voltage and measurement category of the supply"
+    ],
+    "correctIndex": 3,
+    "explanation": "A meter used on service panels must be rated for the voltage and the measurement category of the location. Compressor amps and display resolution do not determine safe use."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 4,
+    "difficulty": "medium",
+    "question": "A drawing is marked 1:50. A duct measures 40 mm on the drawing. What is its actual length?",
+    "options": [
+      "90 mm",
+      "2,000 mm",
+      "0.8 mm",
+      "200 mm, if the scale is applied as 1:5"
+    ],
+    "correctIndex": 1,
+    "explanation": "40 mm × 50 = 2,000 mm. Dividing by the scale gives 0.8 mm, and the other values come from misplacing a decimal or adding the scale."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 4,
+    "difficulty": "medium",
+    "question": "What does a sequence of operation describe?",
+    "options": [
+      "The steps for restarting the compressor after a power failure",
+      "The test steps used to balance airflow at commissioning",
+      "How the control system should behave under different conditions",
+      "The order in which installers should assemble and wire the equipment on site"
+    ],
+    "correctIndex": 2,
+    "explanation": "It states what the system does, for example how it responds to occupancy, temperature and alarms, and it is used for programming and verifying controls. It is not an assembly, restart or balancing procedure."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 4,
+    "difficulty": "medium",
+    "question": "A long-lead item is needed for a job that starts next month. What should the mechanic do?",
+    "options": [
+      "Order it when installation reaches that stage",
+      "Ask the owner to supply it after work starts",
+      "Substitute a similar in-stock item without checking it against the specification",
+      "Order it early and plan the work sequence around the delivery"
+    ],
+    "correctIndex": 3,
+    "explanation": "Early ordering avoids delays, and sequencing keeps other work productive. Late ordering or unapproved substitutions disrupt the schedule or the design."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 7,
+    "difficulty": "easy",
+    "question": "What should be done to protect finished floors when working in an occupied building?",
+    "options": [
+      "Ask occupants to report any damage afterward",
+      "Work quickly so the floor is exposed less",
+      "Roll equipment on hard bare wheels so it does not drag",
+      "Lay protective covering along the work route"
+    ],
+    "correctIndex": 3,
+    "explanation": "Covering the work route prevents damage to finishes. Speed alone does not protect a floor, and hard bare wheels can mark it."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 7,
+    "difficulty": "medium",
+    "question": "How should used compressor oil removed from a system be handled?",
+    "options": [
+      "Drained into a floor drain after recovering the refrigerant",
+      "Collected in a labelled container for regulated disposal",
+      "Sealed in a bag and put in the regular garbage",
+      "Filtered and reused in the next compressor"
+    ],
+    "correctIndex": 1,
+    "explanation": "Used oil can contain refrigerant and contaminants and must be collected and disposed of as regulated waste. Drains, reuse and ordinary garbage are not acceptable."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 7,
+    "difficulty": "medium",
+    "question": "What should be set up before starting work near an unprotected roof edge?",
+    "options": [
+      "A spotter watching from the roof hatch",
+      "Nothing, if the work will take under an hour",
+      "Guardrails or personal fall protection suited to the work",
+      "A rope barrier set back from the edge, outside the work zone, with no other control"
+    ],
+    "correctIndex": 2,
+    "explanation": "The work area needs actual protection such as guardrails or fall arrest as required under Ontario regulations. A rope, sign or spotter does not stop a fall, and short duration is no exemption."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-piping",
+    "topicLabel": "MWA B — Piping and Core Trade Activities",
+    "chapter": 7,
+    "difficulty": "medium",
+    "question": "How should heat be applied when brazing a copper tube into a fitting?",
+    "options": [
+      "Heat the filler rod until it melts and drips onto the joint",
+      "Heat the tube well past the joint, then slide the fitting on",
+      "Heat both pieces evenly until the filler flows into the joint",
+      "Concentrate the flame on the joint edge until the filler melts"
+    ],
+    "correctIndex": 2,
+    "explanation": "Filler flows toward heat, so both pieces must reach brazing temperature. Melting the filler with the flame instead of the base metal gives poor joints."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-piping",
+    "topicLabel": "MWA B — Piping and Core Trade Activities",
+    "chapter": 7,
+    "difficulty": "medium",
+    "question": "What is the correct way to make a flare connection?",
+    "options": [
+      "Keep the joint dry and tighten with a wrench until the nut bottoms out firmly",
+      "Apply pipe thread sealant to the flare and tighten firmly",
+      "Add a few drops of refrigerant oil and tighten to the specified torque",
+      "Wrap PTFE tape on the nut threads and hand tighten only"
+    ],
+    "correctIndex": 2,
+    "explanation": "A little oil lets the surfaces seat and the torque value prevents cracking the flare. Sealants and tape do not seal a flare, and dry or hand-tight joints leak."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-refrigerants",
+    "topicLabel": "MWA B — Refrigerants and Oils",
+    "chapter": 8,
+    "difficulty": "medium",
+    "question": "How can a mechanic reliably identify the refrigerant in a cylinder?",
+    "options": [
+      "Read the cylinder label and the equipment nameplate",
+      "Check which supplier filled the cylinder",
+      "Compare the cylinder pressure with a PT chart",
+      "Match the cylinder colour to a standard colour-code chart from the supplier"
+    ],
+    "correctIndex": 0,
+    "explanation": "The label states the refrigerant, and colour is not a dependable identifier. A single pressure reading cannot separate refrigerants or blends reliably, and the supplier name says nothing about the contents."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-refrigerants",
+    "topicLabel": "MWA B — Refrigerants and Oils",
+    "chapter": 8,
+    "difficulty": "medium",
+    "question": "A system's refrigerant type is unknown and the equipment is old. What should a mechanic do before adding any refrigerant?",
+    "options": [
+      "Add a small amount of two candidates to compare results",
+      "Top up with a blend that is a likely match",
+      "Add a common refrigerant and see whether the pressures look right afterwards",
+      "Identify the refrigerant from the nameplate or an approved test"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mixing refrigerants contaminates the system and the recovered charge. Identification comes first, from the nameplate or an approved identifier."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-refrigerants",
+    "topicLabel": "MWA B — Refrigerants and Oils",
+    "chapter": 8,
+    "difficulty": "medium",
+    "question": "When converting an R-22 system with mineral oil to an approved HFC refrigerant, what must be done about the oil?",
+    "options": [
+      "Replace it with the oil the manufacturer requires and limit the residual mineral oil",
+      "Replace it with alkylbenzene, which suits every HFC",
+      "Keep all the mineral oil in the compressor, since the new refrigerant is fully compatible with it",
+      "Drain it and run the compressor dry for a short break-in"
+    ],
+    "correctIndex": 0,
+    "explanation": "The new refrigerant must return oil, so the oil is changed as the manufacturer directs and residual mineral oil is limited. Leaving too much prevents proper circulation, and a compressor must never run without oil."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-piping",
+    "topicLabel": "MWA B — Piping and Core Trade Activities",
+    "chapter": 7,
+    "difficulty": "easy",
+    "question": "A gauge reads 100 psig. About what is that in kPa gauge?",
+    "options": [
+      "1,450 kPag",
+      "690 kPag",
+      "14.5 kPag",
+      "790 kPag"
+    ],
+    "correctIndex": 1,
+    "explanation": "1 psi is 6.895 kPa, so 100 × 6.895 ≈ 690 kPag. 790 adds atmospheric pressure, which converts to absolute, while 14.5 and 1,450 use the inverse factor."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-load",
+    "topicLabel": "MWA C — Load Calculations and Component Sizing",
+    "chapter": 9,
+    "difficulty": "easy",
+    "question": "A cooling system is rated at 5 tons. What is that in Btu/h?",
+    "options": [
+      "30,000",
+      "60,000",
+      "12,000",
+      "24,000"
+    ],
+    "correctIndex": 1,
+    "explanation": "One ton of cooling is 12,000 Btu/h, so 5 tons is 60,000. 12,000 is only one ton, and 30,000 and 24,000 are 2.5 and 2 tons."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-planning",
+    "topicLabel": "MWA C — Planning Systems and Components",
+    "chapter": 9,
+    "difficulty": "easy",
+    "question": "Using about 400 CFM per ton, roughly how much airflow does a 3-ton system need?",
+    "options": [
+      "1,200 CFM",
+      "1,600 CFM",
+      "800 CFM",
+      "2,400 CFM"
+    ],
+    "correctIndex": 0,
+    "explanation": "3 × 400 = 1,200 CFM. The other values correspond to 2, 4 and 6 tons at the same rate."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-planning",
+    "topicLabel": "MWA C — Planning Systems and Components",
+    "chapter": 9,
+    "difficulty": "medium",
+    "question": "Why must the equivalent length of fittings be included when sizing refrigerant lines?",
+    "options": [
+      "Fittings matter only on suction lines, where pressure drop is critical",
+      "Elbows and valves add pressure drop like extra pipe length",
+      "Fittings reduce the refrigerant charge needed in the line",
+      "Fittings change the boiling point of the refrigerant"
+    ],
+    "correctIndex": 1,
+    "explanation": "Each fitting adds resistance equal to a length of straight pipe, on suction, discharge and liquid lines alike. Fittings do not change refrigerant properties."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-load",
+    "topicLabel": "MWA C — Load Calculations and Component Sizing",
+    "chapter": 9,
+    "difficulty": "medium",
+    "question": "A heat pump has a COP of 3.5. About what is its EER (COP × 3.412)?",
+    "options": [
+      "1.03",
+      "7.0",
+      "11.9",
+      "10.5"
+    ],
+    "correctIndex": 2,
+    "explanation": "3.5 × 3.412 ≈ 11.9. Dividing gives 1.03, and the other values use the wrong conversion factor."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-planning",
+    "topicLabel": "MWA C — Planning Systems and Components",
+    "chapter": 9,
+    "difficulty": "easy",
+    "question": "Which Canadian standard covers the design and installation of refrigeration systems?",
+    "options": [
+      "CSA B149.1",
+      "CSA B52",
+      "CSA B51",
+      "CSA C22.1"
+    ],
+    "correctIndex": 1,
+    "explanation": "CSA B52, the Mechanical Refrigeration Code, covers refrigeration systems. B51 covers boilers and pressure vessels, B149.1 covers gas-fired equipment and C22.1 is the electrical code."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-controls",
+    "topicLabel": "MWA C — Planning Control Systems",
+    "chapter": 10,
+    "difficulty": "easy",
+    "question": "What is the difference between an analog and a digital input to a controller?",
+    "options": [
+      "Analog reads a range of values, digital reads on or off",
+      "Analog inputs use AC signals, digital inputs use DC only",
+      "Analog inputs suit temperature only, digital inputs suit pressure only",
+      "Analog reads on or off, digital reads a range of values"
+    ],
+    "correctIndex": 0,
+    "explanation": "Analog points such as temperature vary continuously, while digital points such as a status contact have two states. Signal type and measured variable do not define the difference."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-controls",
+    "topicLabel": "MWA C — Planning Control Systems",
+    "chapter": 10,
+    "difficulty": "medium",
+    "question": "How should the range of a temperature sensor be chosen?",
+    "options": [
+      "To match the actuator stroke on the controlled device",
+      "Narrow around the set point only for best resolution",
+      "As wide as available so it never goes out of range, whatever the accuracy",
+      "To cover normal and abnormal conditions with useful accuracy"
+    ],
+    "correctIndex": 3,
+    "explanation": "The range should include all normal and abnormal values and still give useful accuracy, and it must match the controller input. Extremes of width or narrowness harm accuracy or protection."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-controls",
+    "topicLabel": "MWA C — Planning Control Systems",
+    "chapter": 10,
+    "difficulty": "medium",
+    "question": "Where is a low-temperature limit (freeze) protection sensor placed on a hydronic heating coil in an air handler?",
+    "options": [
+      "Inside the outdoor air intake louvre",
+      "In the return air duct",
+      "Across the leaving face of the coil",
+      "In the supply duct near the diffusers"
+    ],
+    "correctIndex": 2,
+    "explanation": "The sensor covers the leaving face of the water coil, where freezing starts. The other locations would not detect a cold spot on the coil in time."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-retrofit",
+    "topicLabel": "MWA C — Retrofits and Environmental Upgrades",
+    "chapter": 11,
+    "difficulty": "medium",
+    "question": "A new condensing unit will reuse an existing line set. What should be planned?",
+    "options": [
+      "Flush it with the old refrigerant to move the oil out",
+      "Reuse it unchanged, since copper does not degrade and old oil does no harm",
+      "Replace only the liquid line and keep the suction line",
+      "Check size and condition, and clean or flush it if required"
+    ],
+    "correctIndex": 3,
+    "explanation": "Existing lines may hold old oil, contaminants or wrong sizes for the new refrigerant. Inspect, clean or replace as directed by the manufacturer."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-retrofit",
+    "topicLabel": "MWA C — Retrofits and Environmental Upgrades",
+    "chapter": 11,
+    "difficulty": "easy",
+    "question": "What does a heat recovery ventilator do?",
+    "options": [
+      "Transfers heat between exhaust and incoming ventilation air",
+      "Cools incoming air using the building refrigerant system",
+      "Recirculates filtered room air to cut outdoor air use",
+      "Transfers both heat and moisture between the exhaust and incoming air streams"
+    ],
+    "correctIndex": 0,
+    "explanation": "An HRV uses a core to move heat between the two air streams. Moisture transfer is the job of an energy recovery ventilator, and an HRV does not use refrigeration."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-retrofit",
+    "topicLabel": "MWA C — Retrofits and Environmental Upgrades",
+    "chapter": 11,
+    "difficulty": "medium",
+    "question": "Before specifying new equipment for an older building, what electrical check is needed?",
+    "options": [
+      "Confirm the existing disconnect is the same brand as the new equipment and fused identically",
+      "Confirm the service, panel and conductors can carry the new load",
+      "Confirm the thermostat wire gauge is unchanged",
+      "Confirm the old nameplate voltage matches only"
+    ],
+    "correctIndex": 1,
+    "explanation": "A larger load may exceed the existing service, panel capacity or conductor ratings. Brand, nameplate voltage alone and control wire gauge do not show that the supply is adequate."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-retrofit",
+    "topicLabel": "MWA C — Retrofits and Environmental Upgrades",
+    "chapter": 11,
+    "difficulty": "medium",
+    "question": "A retrofit costs $12,000 and saves $3,000 per year. What is the simple payback?",
+    "options": [
+      "9 years",
+      "36 months",
+      "0.25 years",
+      "4 years"
+    ],
+    "correctIndex": 3,
+    "explanation": "12,000 ÷ 3,000 = 4 years. Inverting gives 0.25, and 9 years or 36 months come from subtracting or misconverting the figures."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-retrofit",
+    "topicLabel": "MWA C — Retrofits and Environmental Upgrades",
+    "chapter": 11,
+    "difficulty": "medium",
+    "question": "A building has leaky ductwork. What should be considered during a retrofit?",
+    "options": [
+      "Adding an extra return grille to balance the system",
+      "Selecting a larger fan to deliver more air",
+      "Replacing the equipment and leaving the ducts as is to keep costs down",
+      "Sealing the ducts before or with the equipment upgrade"
+    ],
+    "correctIndex": 3,
+    "explanation": "Leakage wastes capacity and fan energy, so sealing can reduce the equipment needed. A bigger fan or more grilles add power or complexity without fixing losses."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "medium",
+    "question": "How should a reciprocating or scroll compressor be mounted on its base?",
+    "options": [
+      "Set loose on the base so it can move freely as it runs",
+      "Welded to the base frame so that it cannot shift at all",
+      "On the supplied isolators, with shipping restraints removed",
+      "Bolted rigidly to the frame, with the shipping bolts left in place"
+    ],
+    "correctIndex": 2,
+    "explanation": "Isolators let the compressor vibrate without passing it to the piping and frame, and shipping restraints must be removed so they can work. Rigid or loose mounting both transmit stress or allow damaging movement."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "easy",
+    "question": "A brazed joint is needed close to a valve with a rubber seat. What should be done first?",
+    "options": [
+      "Open the valve fully and braze quickly with a hot flame",
+      "Remove the seat parts or wrap the valve in a heat shield",
+      "Close the valve so the seat is isolated, then braze normally",
+      "Coat the valve body with flux to absorb the heat"
+    ],
+    "correctIndex": 1,
+    "explanation": "Heat can destroy seats and seals, so internals are removed or the body is shielded as the manufacturer directs. Closing the valve or adding flux does not stop heat reaching the seat."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "easy",
+    "question": "Why is a holding charge of dry nitrogen sometimes left in a new system?",
+    "options": [
+      "To pre-lubricate the compressor bearings in transit",
+      "To remove the need for evacuation before charging",
+      "To pre-cool the evaporator for the first start-up",
+      "To keep moisture and air out until commissioning"
+    ],
+    "correctIndex": 3,
+    "explanation": "A small positive nitrogen pressure keeps contaminants out of the system. It does not dry the system, so evacuation is still required."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "easy",
+    "question": "Which line of a typical split air conditioning system is normally insulated?",
+    "options": [
+      "The hot gas discharge line",
+      "The suction line",
+      "The liquid line",
+      "The line between the TXV and the evaporator"
+    ],
+    "correctIndex": 1,
+    "explanation": "The cold suction line is insulated to stop heat gain and sweating. The liquid line is normally left bare so it can lose heat and keep subcooling, and the discharge line is left bare to shed heat."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "medium",
+    "question": "Why are expansion loops installed on long hot gas lines?",
+    "options": [
+      "To add surface area so the gas desuperheats faster",
+      "To dampen compressor vibration before it reaches the pipe",
+      "To trap oil in the loop so that it drains back to the compressor later",
+      "To absorb the pipe growth and shrinkage from temperature change"
+    ],
+    "correctIndex": 3,
+    "explanation": "Copper lengthens when hot, and loops let it move without stress on joints. Oil return and vibration isolation are handled by pitch, traps and flexible connectors."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "medium",
+    "question": "What is a good practice when connecting a gauge manifold hose to a service valve?",
+    "options": [
+      "Crush the hose gasket by tightening with a wrench",
+      "Seal the fitting with thread sealant before tightening",
+      "Leave the hose unpurged, since the air volume is small",
+      "Purge the hose, then make a clean, tight connection"
+    ],
+    "correctIndex": 3,
+    "explanation": "Air left in a hose is carried into the system as a non-condensable, so hoses are purged first. Sealant or excess force damages the fitting and does not improve the seal."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "medium",
+    "question": "How should refrigerant tubing be supported near a vibrating compressor?",
+    "options": [
+      "By hanging it directly from the compressor shell",
+      "With rigid clamps tight against the tube",
+      "By strapping it to the compressor base",
+      "With cushioned clamps that allow slight movement"
+    ],
+    "correctIndex": 3,
+    "explanation": "Supports must stop chafing and fatigue at the vibration source, so cushioned clamps are used. Rigid attachment or tying the tube to the compressor passes the vibration straight into the line."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-ductwork",
+    "topicLabel": "MWA D — Installing Air Delivery Systems",
+    "chapter": 14,
+    "difficulty": "medium",
+    "question": "Why is a manual volume damper placed in a branch duct?",
+    "options": [
+      "To set the airflow to the branch during balancing",
+      "To stop backdraft when the fan is off",
+      "To vary the flow with zone temperature",
+      "To close the branch automatically when a fusible link melts in a fire"
+    ],
+    "correctIndex": 0,
+    "explanation": "Manual dampers are adjusted during balancing and then locked in place. Fire dampers, backdraft dampers and modulating dampers are separate devices."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-ductwork",
+    "topicLabel": "MWA D — Installing Air Delivery Systems",
+    "chapter": 14,
+    "difficulty": "medium",
+    "question": "How should a belt drive be aligned?",
+    "options": [
+      "Align the motor base with the edge of the fan housing",
+      "Check the sheaves with a straightedge or laser, then set tension",
+      "Centre the belt by eye, then tighten it fully",
+      "Set tension first, then shift the belt sideways to line up the sheaves"
+    ],
+    "correctIndex": 1,
+    "explanation": "Sheave faces are lined up with a straightedge or laser and tension is set afterward. Aligning by eye or over-tightening wears belts and loads bearings."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-ductwork",
+    "topicLabel": "MWA D — Installing Air Delivery Systems",
+    "chapter": 14,
+    "difficulty": "medium",
+    "question": "Why is a fire damper installed with an access door?",
+    "options": [
+      "To permit adjusting the damper for balancing",
+      "To permit airflow measurement with a traverse across the blades",
+      "To let air bypass the damper during a fire",
+      "To permit inspection and resetting of the damper"
+    ],
+    "correctIndex": 3,
+    "explanation": "Fire dampers must be inspected, tested and reset after operation, which needs access. They are not for balancing, measuring or bypass."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-ductwork",
+    "topicLabel": "MWA D — Installing Air Delivery Systems",
+    "chapter": 14,
+    "difficulty": "medium",
+    "question": "What is the benefit of a conical or 45 degree branch takeoff compared with a straight tap?",
+    "options": [
+      "No need for a balancing damper in the branch",
+      "Thinner duct metal can be used at the takeoff",
+      "Less turbulence and lower pressure loss",
+      "More airflow into the branch than the main"
+    ],
+    "correctIndex": 2,
+    "explanation": "A smooth takeoff lowers turbulence and pressure loss. It does not increase total flow or remove the need for balancing."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-ductwork",
+    "topicLabel": "MWA D — Installing Air Delivery Systems",
+    "chapter": 14,
+    "difficulty": "medium",
+    "question": "Why is the face velocity of a return air grille kept within limits?",
+    "options": [
+      "To control noise and pressure drop",
+      "To keep the supply air throw in range",
+      "To keep the return air above its dew point",
+      "To stop the filter behind it from loading"
+    ],
+    "correctIndex": 0,
+    "explanation": "High velocity through a grille causes noise and pressure loss. It is not tied to throw, dew point or filter loading."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-ductwork",
+    "topicLabel": "MWA D — Installing Air Delivery Systems",
+    "chapter": 14,
+    "difficulty": "medium",
+    "question": "Why are duct access doors installed near coils and dampers?",
+    "options": [
+      "For inspection, cleaning and servicing",
+      "To adjust airflow during balancing",
+      "To relieve duct pressure when a fire starts in the building",
+      "To check the refrigerant charge"
+    ],
+    "correctIndex": 0,
+    "explanation": "Access doors allow maintenance on coils, dampers and other duct components. They are not pressure relief or balancing devices."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "Which factor most affects the conductor size chosen for a long 24 V control run?",
+    "options": [
+      "Voltage drop at the device",
+      "The temperature rating of the jacket",
+      "Whether the cable is shielded",
+      "The transformer primary voltage rating"
+    ],
+    "correctIndex": 0,
+    "explanation": "Excess voltage drop over a long run can prevent a device pulling in, so conductor size is increased. Shielding, jacket rating and primary voltage do not set the size for the run."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "What happens to the resistance of an NTC thermistor as temperature rises?",
+    "options": [
+      "It stays constant until a trip point",
+      "It decreases",
+      "It increases",
+      "It rises, then levels off at a set point"
+    ],
+    "correctIndex": 1,
+    "explanation": "An NTC has a negative temperature coefficient, so its resistance falls as temperature rises. A PTC does the opposite."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "Why is a fuse or breaker installed on the secondary side of a control transformer?",
+    "options": [
+      "To regulate the secondary voltage near 24 V",
+      "To stop reverse current flowing back into the primary",
+      "To protect the line-voltage branch circuit feeding the transformer primary",
+      "To protect the transformer from overload due to secondary faults"
+    ],
+    "correctIndex": 3,
+    "explanation": "A short in the control circuit can overheat the transformer, so the secondary is protected. Primary protection is separate, and the fuse does not regulate voltage or block reverse current."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "easy",
+    "question": "Which setting must be identical on all devices of an MS/TP trunk?",
+    "options": [
+      "The device instance number",
+      "The baud rate",
+      "The MAC address",
+      "The device object name"
+    ],
+    "correctIndex": 1,
+    "explanation": "Every device on the trunk must communicate at the same baud rate. MAC addresses, instances and names must each be unique."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "Which data must be entered into a VFD during setup to protect the motor?",
+    "options": [
+      "Fan duty airflow and static pressure",
+      "Supply breaker size and conductor length",
+      "Motor nameplate voltage, current, frequency and speed",
+      "Building design cooling load, setpoints and control sequence"
+    ],
+    "correctIndex": 2,
+    "explanation": "The drive protects and controls the motor from its rated values. Duty points, breaker size and sequence do not define motor protection."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "Where is a CO2 sensor normally placed in a classroom?",
+    "options": [
+      "Inside the outdoor air intake",
+      "On the ceiling directly above a supply diffuser in the room",
+      "On a wall in the breathing zone, away from doors",
+      "Beside a door that opens often"
+    ],
+    "correctIndex": 2,
+    "explanation": "It should sample the air people breathe. Near diffusers, doors or intakes it reads supply or outdoor air instead."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "Two 24 V AC devices share one transformer. What is important for their wiring?",
+    "options": [
+      "Only one device common should be grounded",
+      "One device common goes to the other R terminal",
+      "The same secondary leg must be common for both",
+      "Each device uses a different secondary leg as common"
+    ],
+    "correctIndex": 2,
+    "explanation": "Both devices must share the same common leg or a short or erratic operation can result. Mixing legs between devices causes faults."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "Which setting must be unique for each IP device on a building network?",
+    "options": [
+      "Its default gateway",
+      "Its subnet mask",
+      "Its BACnet/IP UDP port number",
+      "Its IP address"
+    ],
+    "correctIndex": 3,
+    "explanation": "Duplicate IP addresses cause conflicts and dropped communication. Subnet mask, gateway and port are normally shared across devices."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "easy",
+    "question": "Before the first start of a compressor with a crankcase sight glass, what should be checked?",
+    "options": [
+      "That the oil is filled to the very top of the glass",
+      "That the oil is just below the glass, as it returns after start",
+      "That the oil level is checked after an hour of running",
+      "That the oil level is within the marked range"
+    ],
+    "correctIndex": 3,
+    "explanation": "The oil level must be in the correct range before start-up. Overfilling risks slugging and foaming, and an empty glass risks starting with no lubrication."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "After adjusting a TXV, what should the mechanic do before making another change?",
+    "options": [
+      "Replace the TXV with a fixed orifice to avoid hunting",
+      "Wait for the system to stabilize, then recheck superheat",
+      "Make a second full-turn adjustment right away",
+      "Adjust again in the same direction after about one minute of running"
+    ],
+    "correctIndex": 1,
+    "explanation": "A TXV reacts slowly, so readings are taken after the system settles. Rapid repeated adjustments cause hunting and overshoot."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "Why are safety controls tested before a new system is put into service?",
+    "options": [
+      "To prove each one trips at its set point",
+      "To confirm they are factory sealed and need no field check",
+      "To reset the factory trip points to field defaults",
+      "To record the compressor starting current"
+    ],
+    "correctIndex": 0,
+    "explanation": "Safeties must be proven to work before they are needed. Testing verifies trip points and does not make them factory-certified or change their settings."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "What must be verified for a new circulating pump at start-up?",
+    "options": [
+      "Dead-head pressure, by running with the discharge closed",
+      "That bearing noise is normal during the first hour",
+      "Correct rotation and flow, with air vented",
+      "That the motor is hot to the touch at full load"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rotation, flow and venting show the pump works. Running it dead-headed or tolerating noise can damage the seal or bearings."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "What is checked at start-up of a condensate pan system?",
+    "options": [
+      "That the pan stays full to keep the trap sealed",
+      "That the drain line is sloped slightly upward",
+      "That the float switch is jumpered during start-up",
+      "That water drains freely and the trap fills"
+    ],
+    "correctIndex": 3,
+    "explanation": "A free-draining pan with a primed trap prevents overflow. Standing water, a bypassed switch or an upward slope invite overflow and blockage."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "Why is a coil freeze protection device tested at start-up?",
+    "options": [
+      "To confirm it shuts down equipment and protects the coil",
+      "To confirm it raises cooling capacity at low load",
+      "To lower the coil freezing temperature so the unit can run colder",
+      "To calibrate the coil temperature sensor"
+    ],
+    "correctIndex": 0,
+    "explanation": "The test proves the device responds to a freeze condition. It does not change freezing temperature, capacity or sensor calibration."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "How should VFD acceleration time be chosen at start-up?",
+    "options": [
+      "Equal to the compressor start delay",
+      "As short as the drive will allow, so the fan reaches speed immediately",
+      "Long enough to avoid tripping, short enough for the process",
+      "So long that the fan never reaches speed"
+    ],
+    "correctIndex": 2,
+    "explanation": "Too short a ramp can overcurrent the drive and too long wastes time or stalls the process. The setting balances both."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "A few bubbles are seen in the sight glass at the moment of start-up. What does this usually mean?",
+    "options": [
+      "The metering device has failed open",
+      "The filter-drier is saturated and must be replaced at once",
+      "Pressures are still settling, so recheck once stable",
+      "The system is permanently low on charge"
+    ],
+    "correctIndex": 2,
+    "explanation": "Pressures change quickly at start, so bubbles often clear within minutes. The sight glass is judged once the system is stable."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "Before energizing a unit, why are all panels and wiring inspected?",
+    "options": [
+      "To check the phase rotation of the utility",
+      "To find loose connections and shipping damage",
+      "To confirm the factory refrigerant charge is correct by weight",
+      "To size the supply breaker"
+    ],
+    "correctIndex": 1,
+    "explanation": "Shipping can loosen terminals or damage wires, so they are corrected before power is applied. Charge, breaker size and phase are checked by other means."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "hard",
+    "question": "A newly started system trips its low-pressure control repeatedly in the first minutes. Which cause is most consistent with a brand new installation?",
+    "options": [
+      "A closed service valve or restricted line",
+      "An overcharge of refrigerant",
+      "A condenser fan rotating backward",
+      "A dirty condenser coil restricting the heat rejection"
+    ],
+    "correctIndex": 0,
+    "explanation": "A valve left closed or a restriction starves the compressor and pulls suction pressure down. Overcharge, backward condenser fans and dirty condensers raise high-side pressure instead."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "Air at 600 feet per minute flows through a 2 square foot duct. What is the airflow?",
+    "options": [
+      "2,400 CFM",
+      "1,200 CFM",
+      "600 CFM",
+      "300 CFM"
+    ],
+    "correctIndex": 1,
+    "explanation": "CFM = velocity × area = 600 × 2 = 1,200. Dividing by area gives 300, and ignoring area gives 600."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "Air at 2,000 CFM is cooled 18 °F. What is the sensible capacity using 1.08 × CFM × ΔT?",
+    "options": [
+      "21,600 Btu/h",
+      "38,880 Btu/h",
+      "34,560 Btu/h",
+      "36,000 Btu/h"
+    ],
+    "correctIndex": 1,
+    "explanation": "1.08 × 2,000 × 18 = 38,880 Btu/h. Omitting 1.08 gives 36,000, and 34,560 uses a ΔT of 16."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "What does a rise in pressure drop across a filter during commissioning indicate?",
+    "options": [
+      "The filter is bypassed, so only the coil drop is read",
+      "The filter is loading, so resistance rises and airflow may fall",
+      "The filter rating is too low, which improves airflow",
+      "The coil is frosted upstream, which is considered normal during commissioning checks"
+    ],
+    "correctIndex": 1,
+    "explanation": "A loading filter adds resistance and cuts airflow. It does not indicate a bypass, and frost on a coil is a fault."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "What does a test and balance report typically show?",
+    "options": [
+      "Measured air and water flows compared with design",
+      "Sound levels at each outlet only",
+      "Motor amps, supply voltage and winding resistance only",
+      "Refrigerant pressures logged at start-up only"
+    ],
+    "correctIndex": 0,
+    "explanation": "It documents actual flows against design flows and the adjustments made. Electrical, refrigerant and sound data are not its main content."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "How is a control sequence verified during commissioning?",
+    "options": [
+      "By reviewing the program code against the written sequence",
+      "By checking graphics and point names on the front end",
+      "By simulating each condition and observing the response",
+      "By relying on factory testing of the controller"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each mode is tested live to prove the system behaves as the sequence states. Reviewing code or graphics does not show actual operation."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "Measured airflow is 85% of design and the coil temperature drop is larger than expected. What is the likely cause?",
+    "options": [
+      "Restricted airflow, such as a loaded filter or low fan speed",
+      "Excess airflow from an incorrect pulley",
+      "A low refrigerant charge, which reduces the capacity of the coil",
+      "An overcharged system raising suction pressure"
+    ],
+    "correctIndex": 0,
+    "explanation": "Less air through the coil means a larger temperature drop. Excess airflow or low charge would shrink the drop instead."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "What is one way to improve chiller efficiency at part load?",
+    "options": [
+      "Reset the chilled water set point upward when loads allow",
+      "Run extra chillers at minimum load for redundancy",
+      "Raise condenser water temperature to the maximum allowed by the maker",
+      "Lower the chilled water set point to build reserve"
+    ],
+    "correctIndex": 0,
+    "explanation": "Raising supply temperature reduces compressor lift and power when the building can accept it. Hotter condenser water or colder chilled water increases lift."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "How is minimum outdoor air flow verified at a rooftop unit?",
+    "options": [
+      "By checking that the BAS shows the design percentage",
+      "By reading the damper actuator position feedback signal only",
+      "By comparing return and supply fan current",
+      "By measuring flow with the damper at minimum position"
+    ],
+    "correctIndex": 3,
+    "explanation": "Flow is measured and compared to design, since damper position or BAS values alone do not prove actual airflow."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "How should the change interval for air filters on a commercial rooftop unit be set?",
+    "options": [
+      "From inspections and pressure drop readings, along with a planned schedule",
+      "From occupant complaints about air quality or noticeable airflow loss",
+      "From a fixed calendar interval set at commissioning for every season",
+      "From the point where pressure drop across the filter falls to half its clean value"
+    ],
+    "correctIndex": 0,
+    "explanation": "Loading depends on site conditions, so inspections and differential pressure guide the interval. Pressure drop rises, not falls, as a filter loads, and waiting for complaints means the unit has already been starved of airflow."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "During inspection, the contacts of a compressor contactor are pitted and blackened. What is the best action?",
+    "options": [
+      "Clean the contacts with cleaner and re-inspect at the next visit",
+      "Replace the contactor and check for low voltage or short cycling",
+      "File the contacts smooth and return it to service",
+      "Replace only the coil and keep the existing contacts"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pitted contacts have high resistance and can weld, so the contactor is replaced and the cause of the arcing is found. Filing, cleaning or changing the coil leaves worn contacts in service."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "Why is blowdown performed on an open cooling tower?",
+    "options": [
+      "To reduce the amount of water lost as drift from the tower",
+      "To raise the basin level before the tower starts",
+      "To limit the concentration of dissolved solids that cause scale",
+      "To lower the basin water temperature to the wet-bulb temperature"
+    ],
+    "correctIndex": 2,
+    "explanation": "Evaporation leaves minerals behind, so some water is bled off and replaced with make-up. Blowdown does not set water temperature, reduce drift or fill the basin."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "What can an infrared camera reveal when scanning an electrical panel?",
+    "options": [
+      "Voltage imbalance between the three phases measured across the incoming line lugs",
+      "The microfarad value of a run capacitor",
+      "Loose or overheating connections and overloaded conductors",
+      "The insulation resistance of motor windings"
+    ],
+    "correctIndex": 2,
+    "explanation": "High-resistance connections and overloaded conductors run hot and show as hot spots. Voltage, capacitance and insulation resistance need a meter or megohmmeter."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "easy",
+    "question": "Why are maintenance records kept for a refrigeration system?",
+    "options": [
+      "They remove the need to take full readings at later visits once a baseline is set",
+      "They are only legally needed when the equipment is sold or the site changes owner",
+      "They show trends and prove service for warranty and compliance",
+      "They allow filter and belt changes to be skipped"
+    ],
+    "correctIndex": 2,
+    "explanation": "History shows developing problems and documents that work was done. Records do not replace measurements or planned service."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "What is the main purpose of inspecting refrigerant line supports and hangers?",
+    "options": [
+      "To verify that the line slopes toward the evaporator at a fixed grade",
+      "To check that insulation colour matches the refrigerant type",
+      "To find loose, missing or rubbing supports before vibration wears through the tube",
+      "To confirm that hangers are rated for the refrigerant working pressure at the design temperature"
+    ],
+    "correctIndex": 2,
+    "explanation": "Unsupported or rubbing lines chafe and crack from vibration, causing leaks. Hangers carry weight, not pressure, and slope and colour are not the point of the check."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "What should be recorded when superheat and subcooling are measured during a maintenance visit?",
+    "options": [
+      "The readings and the technician name, without operating conditions",
+      "Only readings that fall outside the normal range",
+      "Only the superheat and subcooling values, since conditions change anyway",
+      "The readings along with ambient temperature, load and setpoints"
+    ],
+    "correctIndex": 3,
+    "explanation": "A reading is only meaningful with the conditions it was taken under, so later visits can be compared fairly. Omitting conditions makes the trend useless."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "medium",
+    "question": "A condensing unit contactor chatters whenever the thermostat calls for cooling. Which check should be made first?",
+    "options": [
+      "Microfarad rating of the run capacitor",
+      "Winding resistance of the compressor measured at the contactor lugs with power off",
+      "Voltage at the contactor coil while the thermostat is calling",
+      "Suction pressure at the service port"
+    ],
+    "correctIndex": 2,
+    "explanation": "Chatter usually comes from low control voltage, a loose connection or a weak transformer, so coil voltage is measured under load. The other checks do not explain a contactor that cannot hold in."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "medium",
+    "question": "A heat pump is set to heating and the compressor runs, but the supply air is cool. The outdoor coil feels warm and the indoor coil feels cold. What is the likely cause?",
+    "options": [
+      "A reversing valve stuck in the cooling position",
+      "A closed liquid line service valve restricting flow to the metering device",
+      "An overcharge of refrigerant",
+      "A failed outdoor fan motor leaving the outdoor coil without airflow"
+    ],
+    "correctIndex": 0,
+    "explanation": "A warm outdoor coil and cold indoor coil mean the system is operating in cooling mode. A failed outdoor fan would leave the outdoor coil cold, and a closed valve or overcharge would not reverse the coils."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "hard",
+    "question": "A water-cooled condenser shows head pressure and approach temperature rising slowly over several months, with water flow unchanged. What is the likely cause?",
+    "options": [
+      "A restricted liquid line drier causing a pressure drop across the filter core",
+      "Scale or fouling on the water side of the tubes",
+      "Worn compressor discharge valves",
+      "A low refrigerant charge"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fouling insulates the tubes, so condensing temperature climbs relative to the water temperature. A restricted drier, low charge or worn valves would lower head pressure."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "medium",
+    "question": "A compressor knocks at start-up, the suction line is frosted back to the compressor, and measured superheat is near 0 K. What is suspected?",
+    "options": [
+      "Loose compressor mounting bolts",
+      "Low oil pressure from a low oil level in the crankcase after a long off period",
+      "Liquid refrigerant flooding back to the compressor",
+      "A broken discharge valve reed"
+    ],
+    "correctIndex": 2,
+    "explanation": "Zero superheat with a frosted suction line and knocking indicates liquid slugging, which can break valves and rods. A low oil level or loose mounts would not frost the suction line."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "medium",
+    "question": "In a walk-in cooler, the compressor and condenser fan run normally, suction pressure is low and the box is warming. The evaporator fans are not turning. What is the first step?",
+    "options": [
+      "Check superheat and add refrigerant to raise suction pressure",
+      "Replace the expansion valve",
+      "Lower the thermostat setpoint so the compressor runs longer",
+      "Check the fan motors, their controls and supply voltage"
+    ],
+    "correctIndex": 3,
+    "explanation": "Without evaporator airflow the coil frosts and heat transfer stops, which also explains the low suction pressure. The fix is to restore fan operation, not to change charge or valve."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-repair",
+    "topicLabel": "MWA F — Repairing Systems",
+    "chapter": 19,
+    "difficulty": "medium",
+    "question": "A hermetic compressor with no isolation valves has seized and cannot run. What must be done before cutting it out of the system?",
+    "options": [
+      "Leave power on and cut the suction line once it reads 0 psig",
+      "Lock out power and recover the refrigerant with a recovery machine",
+      "Lock out power and pump down into the condenser before cutting the line",
+      "Lock out power and bleed the system to 0 psig through the manifold"
+    ],
+    "correctIndex": 1,
+    "explanation": "Without isolation valves the whole charge must be recovered, and power must be locked out. Pumping down into the condenser leaves refrigerant in the compressor circuit, and bleeding it off is venting."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-repair",
+    "topicLabel": "MWA F — Repairing Systems",
+    "chapter": 19,
+    "difficulty": "medium",
+    "question": "A compressor has failed. What must be done before the replacement is installed?",
+    "options": [
+      "Run the new compressor for a day and then check the oil",
+      "Size up the overload protector so the new compressor does not trip under high ambient conditions at start-up",
+      "Determine whether the failure was electrical or mechanical and correct the cause",
+      "Install a larger run capacitor to help the new compressor start"
+    ],
+    "correctIndex": 2,
+    "explanation": "A repeat failure follows an uncorrected cause such as flooding, overheating or electrical faults. Changing the capacitor or overload size just hides the cause."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-repair",
+    "topicLabel": "MWA F — Repairing Systems",
+    "chapter": 19,
+    "difficulty": "medium",
+    "question": "A new evaporator coil is brazed into a refrigerant circuit. What must be done before charging the system?",
+    "options": [
+      "Braze with nitrogen flowing, pressure test with compressed air, then evacuate",
+      "Braze with dry nitrogen flowing, pressure test, then evacuate to a deep vacuum",
+      "Braze without nitrogen and let the evacuation remove the oxide scale",
+      "Braze with nitrogen flowing, then charge and check for leaks with an electronic detector"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nitrogen prevents internal oxide scale, a pressure test proves the joints are tight, and evacuation removes air and moisture. Compressed air adds moisture and oxygen, and scale cannot be removed by a vacuum."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-repair",
+    "topicLabel": "MWA F — Repairing Systems",
+    "chapter": 19,
+    "difficulty": "medium",
+    "question": "A brazed joint on a copper refrigerant line is leaking. How should it be repaired?",
+    "options": [
+      "Recover to 0 psig and rebraze without a purge",
+      "Reheat the joint with the line held at 10 psig and add braze filler, then pressure test it afterward",
+      "Wrap the joint with leak sealant tape and recheck",
+      "Recover the charge, clean the joint, rebraze under a nitrogen purge, then pressure test"
+    ],
+    "correctIndex": 3,
+    "explanation": "Repair is done on a recovered, nitrogen-purged line and then proven tight. Brazing under pressure is hazardous, tape does not seal a brazed joint, and no purge forms oxide scale inside the tube."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-repair",
+    "topicLabel": "MWA F — Repairing Systems",
+    "chapter": 19,
+    "difficulty": "medium",
+    "question": "A TXV has been replaced. How should the sensing bulb be installed?",
+    "options": [
+      "Clamp it to the distributor tubes at the evaporator inlet",
+      "Clamp it to the suction line at the compressor inlet, well past the accumulator, and leave it bare",
+      "Clamp it firmly to a clean suction line near the evaporator outlet and insulate it",
+      "Clamp it to the liquid line ahead of the valve and insulate it"
+    ],
+    "correctIndex": 2,
+    "explanation": "The bulb must sense suction line temperature at the evaporator outlet with good contact and insulation from ambient air. Other positions give false readings and cause hunting or flooding."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "medium",
+    "question": "How should a suspect NTC thermistor temperature sensor be checked with a meter?",
+    "options": [
+      "Disconnect it, measure resistance, and compare it with the chart at the measured temperature",
+      "Leave it connected and measure resistance across its terminals while the controller stays powered and running",
+      "Check continuity and treat any closed reading as good",
+      "Apply 24 V across it and check that it heats up"
+    ],
+    "correctIndex": 0,
+    "explanation": "Resistance at a known temperature is compared with the chart with the circuit isolated, since parallel paths and power would distort the reading. Continuity alone does not prove accuracy, and applying 24 V can damage it."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "medium",
+    "question": "A 0 to 10 V transmitter measures 0 to 200 psi and outputs 7.5 V. What is the pressure?",
+    "options": [
+      "125 psi",
+      "175 psi",
+      "75 psi",
+      "150 psi"
+    ],
+    "correctIndex": 3,
+    "explanation": "7.5 divided by 10 times 200 gives 150 psi. The other values come from incorrect scaling."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "medium",
+    "question": "A new sensor is added to an MS/TP trunk and the controllers farthest from the supervisor begin dropping offline. The cable run is now about 1,400 m. What is the most likely cause?",
+    "options": [
+      "The new sensor was given a point name that is too long for the controller database",
+      "The controllers need their clocks synchronized",
+      "The schedule is overriding the trunk baud rate",
+      "The trunk exceeds the practical segment length and needs a repeater"
+    ],
+    "correctIndex": 3,
+    "explanation": "RS-485 segments are limited to roughly 1,200 m, so a longer run needs a repeater or a redesign. Point names, clocks and schedules do not affect signal reach."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "medium",
+    "question": "After replacing a damper actuator, what should be verified before leaving?",
+    "options": [
+      "Direction of action, travel and spring-return fail position",
+      "Supply voltage and enclosure rating only",
+      "Sensor offset, trend interval and alarm delay",
+      "Network address, baud rate and polling time"
+    ],
+    "correctIndex": 0,
+    "explanation": "The actuator must move the correct way, over the correct range, and fail to the position the sequence requires. The other items concern other devices or give an incomplete check."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "medium",
+    "question": "A saturated salt solution is used to check a humidity sensor. What reading should a saturated sodium chloride solution give?",
+    "options": [
+      "About 75% RH",
+      "About 11% RH",
+      "About 97% RH",
+      "About 33% RH"
+    ],
+    "correctIndex": 0,
+    "explanation": "Saturated sodium chloride holds the air at roughly 75% RH near room temperature. 33% RH is magnesium chloride, 11% is lithium chloride and 97% is potassium sulfate."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "medium",
+    "question": "An outdoor air temperature sensor reads about 8 K above the weather station on sunny afternoons only. What should be investigated?",
+    "options": [
+      "Moisture inside the sensor housing",
+      "A wrong sensor offset in the controller",
+      "Excess lead wire resistance",
+      "Direct solar radiation on the sensor or its mounting surface"
+    ],
+    "correctIndex": 3,
+    "explanation": "A reading that is high only in sunshine points to radiant heating from the mounting location. Wire resistance, offset or moisture would give errors at all times of day."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "medium",
+    "question": "A controller output shows 100% open, but the valve actuator does not move. What should be done?",
+    "options": [
+      "Measure the output signal and supply power at the actuator terminals",
+      "Change the supply air temperature setpoint",
+      "Reload the schedule from backup",
+      "Recalibrate the controller temperature sensor"
+    ],
+    "correctIndex": 0,
+    "explanation": "If the controller is commanding correctly, the fault is in the signal, power or actuator, so these are checked at the actuator terminals. Sensors, schedules and setpoints do not stop a commanded actuator from moving."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "easy",
+    "question": "A straight ladder must reach a wall 4 m high. About how far from the wall should the base be placed?",
+    "options": [
+      "3 m",
+      "0.5 m",
+      "1 m",
+      "2 m"
+    ],
+    "correctIndex": 2,
+    "explanation": "The usual setup is a 4 to 1 ratio, so 1 m out for every 4 m of height. Too far out reduces stability against sliding, and too close risks tipping backward."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "medium",
+    "question": "How should refrigerant or nitrogen cylinders be moved in a service vehicle?",
+    "options": [
+      "Lying flat in the footwell, unsecured, with caps on",
+      "Upright and secured, with the caps off for quick access",
+      "Upright, secured, with valve protection in place",
+      "Upright and unsecured, wedged against the cab wall"
+    ],
+    "correctIndex": 2,
+    "explanation": "Cylinders are secured upright with valve protection so they cannot fall or have a valve knocked off. An unsecured or uncapped cylinder becomes a projectile if the valve breaks."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "medium",
+    "question": "A coworker is held in contact with an energized conductor and cannot let go. What is the first action?",
+    "options": [
+      "Start chest compressions while the conductor is still live",
+      "Pull them away quickly using a dry cloth",
+      "Push the conductor away with a metal pipe",
+      "Cut power at the source before touching the person"
+    ],
+    "correctIndex": 3,
+    "explanation": "Touching a person who is still in the circuit can make the rescuer a second victim, so power must be isolated first or a proper non-conductive tool used. A cloth is unreliable, metal conducts, and compressions cannot be given while contact continues."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "easy",
+    "question": "Which technique reduces back injury risk when lifting a compressor from the floor?",
+    "options": [
+      "Bend at the waist and twist to set it on the bench",
+      "Hold it out at arm's length so you can see around it",
+      "Keep it close, bend the knees and use a lift aid",
+      "Lift in one quick motion so momentum assists you"
+    ],
+    "correctIndex": 2,
+    "explanation": "Keeping the load close, using the legs and using a mechanical aid for heavy items protects the back. Twisting, reaching and jerking increase spinal loading."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "medium",
+    "question": "Where on a safety data sheet would a worker look for first aid measures?",
+    "options": [
+      "Section 8",
+      "Section 4",
+      "Section 2",
+      "Section 7"
+    ],
+    "correctIndex": 1,
+    "explanation": "SDS section 4 covers first aid measures. Section 2 covers hazard identification, section 7 covers handling and storage, and section 8 covers exposure controls and PPE."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-safety",
+    "topicLabel": "MWA A — Safety and Healthy Workplace",
+    "chapter": 2,
+    "difficulty": "medium",
+    "question": "A worker must enter a permit-required confined space. Who must remain outside?",
+    "options": [
+      "Any available worker, who may enter after a short break",
+      "The supervisor, who may leave once the permit is signed",
+      "A trained attendant who can summon rescue",
+      "No one, provided the entrant carries a phone"
+    ],
+    "correctIndex": 2,
+    "explanation": "An attendant outside monitors the entrant and calls for rescue without entering. A phone, a signed permit or a coworker who may enter does not replace a dedicated person watching."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-communication",
+    "topicLabel": "MWA A — Learning, Communication and Mentoring",
+    "chapter": 4,
+    "difficulty": "medium",
+    "question": "A new refrigerant requirement is announced that affects your daily work. What is the best way to stay current?",
+    "options": [
+      "Rely on coworkers to pass on whatever they remember hearing about the change",
+      "Wait for the next code edition to be adopted",
+      "Keep current methods until an inspector raises the issue",
+      "Read the regulator's notice and take any required training"
+    ],
+    "correctIndex": 3,
+    "explanation": "Primary sources and training show exactly what changed and what the work now requires. Waiting or relying on hearsay risks non-compliance."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-a-communication",
+    "topicLabel": "MWA A — Learning, Communication and Mentoring",
+    "chapter": 4,
+    "difficulty": "medium",
+    "question": "Which service report entry will most help the next technician?",
+    "options": [
+      "A note that the unit was repaired and is running",
+      "Symptoms, readings, actions taken and open issues",
+      "A comment on the previous contractor's workmanship",
+      "Total time on site and the parts used"
+    ],
+    "correctIndex": 1,
+    "explanation": "A useful report records what was found, measured and done so the work can be followed. Time and parts alone, vague notes or opinions give the next person nothing to build on."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-tools",
+    "topicLabel": "MWA B — Tools and Equipment",
+    "chapter": 3,
+    "difficulty": "medium",
+    "question": "Why should a micron gauge be placed away from the pump, close to the system?",
+    "options": [
+      "It keeps the pump motor heat and oil vapour from reaching the sensor element",
+      "It reads the vacuum in the system rather than at the pump",
+      "It lets the gauge be zeroed against atmospheric pressure",
+      "It stops pump oil from draining back into the gauge"
+    ],
+    "correctIndex": 1,
+    "explanation": "Restrictions in hoses and manifolds make the pump read lower than the system. A gauge near the system gives the true value."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-tools",
+    "topicLabel": "MWA B — Tools and Equipment",
+    "chapter": 3,
+    "difficulty": "medium",
+    "question": "What does the compound gauge on a manifold set read that a plain pressure gauge does not?",
+    "options": [
+      "Absolute pressure measured from a perfect vacuum",
+      "Pressure above atmospheric and vacuum below it",
+      "Pressure difference between the suction and discharge sides",
+      "Pressure only up to the system relief setting"
+    ],
+    "correctIndex": 1,
+    "explanation": "A compound gauge covers both positive pressure and partial vacuum, which is why it is used on the low side. It does not read absolute or differential pressure."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-tools",
+    "topicLabel": "MWA B — Tools and Equipment",
+    "chapter": 3,
+    "difficulty": "medium",
+    "question": "A heated diode leak detector is used on a system. What should be done to keep results reliable?",
+    "options": [
+      "Keep the tip clean and check it on a reference leak",
+      "Work in a strong draft so refrigerant reaches the tip",
+      "Zero it in the suspected leak area before testing",
+      "Soak the tip in solvent before each use"
+    ],
+    "correctIndex": 0,
+    "explanation": "A clean sensor and a reference leak confirm it responds. It should be zeroed in clean air, drafts disperse the refrigerant, and solvent can contaminate the sensor."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-tools",
+    "topicLabel": "MWA B — Tools and Equipment",
+    "chapter": 3,
+    "difficulty": "easy",
+    "question": "What is a recovery machine used for?",
+    "options": [
+      "Cleaning the inside of a system with solvent",
+      "Adding oil to the compressor crankcase",
+      "Drawing a deep vacuum on a system to remove moisture before charging",
+      "Removing refrigerant from a system into a cylinder"
+    ],
+    "correctIndex": 3,
+    "explanation": "A recovery machine pulls refrigerant out of equipment into an approved cylinder. A vacuum pump removes air and moisture, which is a separate step."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 4,
+    "difficulty": "medium",
+    "question": "What is the purpose of a submittal or shop drawing review before ordering equipment?",
+    "options": [
+      "Fix the delivery date with the supplier",
+      "Record the final operating readings for the owner",
+      "Confirm the specific product meets the design requirements",
+      "Give the manufacturer permission to change the design after approval is signed"
+    ],
+    "correctIndex": 2,
+    "explanation": "Submittals let the designer approve what is actually being supplied before it is bought. They are not a delivery schedule or commissioning record."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 4,
+    "difficulty": "easy",
+    "question": "Why does a mechanic keep manufacturer manuals and service records?",
+    "options": [
+      "They must be returned to the supplier after each job",
+      "They allow later visits to skip taking measurements since old readings apply",
+      "They guide correct service and show the equipment history",
+      "They are only needed for warranty paperwork"
+    ],
+    "correctIndex": 2,
+    "explanation": "Manuals and records guide correct service and show the history for troubleshooting and warranty. Past data do not replace current measurements."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 4,
+    "difficulty": "easy",
+    "question": "Which document normally lists the permits, codes and standards that apply to a project?",
+    "options": [
+      "The apprentice logbook",
+      "The project specification",
+      "The equipment nameplate attached to the condensing unit",
+      "The startup checklist"
+    ],
+    "correctIndex": 1,
+    "explanation": "The specification states applicable requirements and standards. A nameplate describes a product, a startup checklist records commissioning steps, and a logbook records training."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 7,
+    "difficulty": "medium",
+    "question": "A compressor weighs more than one person can safely lift. What is the best way to move it?",
+    "options": [
+      "Have two people lift it with one hand each",
+      "Slide it along the floor by pulling on the pipe stubs",
+      "Carry it on one shoulder in short trips",
+      "Use a hoist, dolly or additional trained workers"
+    ],
+    "correctIndex": 3,
+    "explanation": "Heavy items need a mechanical aid or a planned team lift. Pulling on piping or carrying one-handed risks injury and damage."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 7,
+    "difficulty": "easy",
+    "question": "Why is good housekeeping important on a mechanical room job site?",
+    "options": [
+      "It keeps exits clear and reduces trips and fires",
+      "It reduces the number of inspections required",
+      "It replaces the need for hazard assessments",
+      "It increases the amount of material that can be stored"
+    ],
+    "correctIndex": 0,
+    "explanation": "A tidy site keeps egress open and cuts slip, trip and fire risks. It does not replace assessments or reduce inspections."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-documentation",
+    "topicLabel": "MWA B — Work Organization and Site Preparation",
+    "chapter": 7,
+    "difficulty": "medium",
+    "question": "A condensing unit is to be placed on the ground in a location with heavy snowfall. What is a sound preparation?",
+    "options": [
+      "Raise it on a stand or pad above the expected snow depth",
+      "Face the coil toward the wall to block the wind",
+      "Place it directly on the ground and clear the snow away as needed each winter",
+      "Wall it in on all sides to keep snow back"
+    ],
+    "correctIndex": 0,
+    "explanation": "Raising the unit keeps the coil and base from being buried, and clearances must still be kept. A solid wall or blocked coil restricts airflow."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-piping",
+    "topicLabel": "MWA B — Piping and Core Trade Activities",
+    "chapter": 7,
+    "difficulty": "medium",
+    "question": "A thermostatic expansion valve is brazed into a line. How can the valve body be protected from heat damage?",
+    "options": [
+      "Use a larger flame so the work takes less time",
+      "Use a heat shield or wet rag and aim the flame away from the body",
+      "Heat the body evenly with a wide flame so the joint forms faster and cleaner",
+      "Screw the adjusting stem fully in before brazing"
+    ],
+    "correctIndex": 1,
+    "explanation": "Valve bodies can be damaged by heat, so they are shielded and the flame is aimed away from them, following the manufacturer's instructions. Overheating risks seats and seals."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-refrigerants",
+    "topicLabel": "MWA B — Refrigerants and Oils",
+    "chapter": 8,
+    "difficulty": "medium",
+    "question": "What pressure limit applies when pressure testing a system with nitrogen?",
+    "options": [
+      "The pressure marked on the nitrogen cylinder",
+      "The highest pressure the regulator can deliver",
+      "Twice the low-side design pressure",
+      "The lowest design pressure of any component"
+    ],
+    "correctIndex": 3,
+    "explanation": "A test must stay within the rated pressure of the weakest component, with a pressure-relief regulator. Using the regulator maximum or cylinder pressure can burst parts."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-refrigerants",
+    "topicLabel": "MWA B — Refrigerants and Oils",
+    "chapter": 8,
+    "difficulty": "easy",
+    "question": "What is the difference between recovering and reclaiming refrigerant?",
+    "options": [
+      "Recovery needs a certificate, while reclaiming does not",
+      "Recovery takes out liquid only, while reclaiming takes out vapour only",
+      "Recovery processes it to a standard, while reclaiming only removes it from the equipment",
+      "Recovery removes it from equipment, while reclaiming processes it to a standard"
+    ],
+    "correctIndex": 3,
+    "explanation": "Recovery removes refrigerant from a system, and reclaiming reprocesses it to meet a new-product specification. They are separate steps, and handling refrigerant requires a certificate either way."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-refrigerants",
+    "topicLabel": "MWA B — Refrigerants and Oils",
+    "chapter": 8,
+    "difficulty": "medium",
+    "question": "What happens to POE oil if it is left exposed to humid air?",
+    "options": [
+      "It absorbs moisture readily and can form acid in the system",
+      "It repels moisture but oxidizes and thickens",
+      "It is unaffected, because moisture matters only with refrigerant present",
+      "It breaks down into wax that plugs metering devices"
+    ],
+    "correctIndex": 0,
+    "explanation": "POE is strongly hygroscopic, and moisture leads to acid formation with refrigerant. Containers should be kept sealed."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-refrigerants",
+    "topicLabel": "MWA B — Refrigerants and Oils",
+    "chapter": 8,
+    "difficulty": "easy",
+    "question": "In Ontario, what is required of a person who handles refrigerants in refrigeration and air conditioning equipment?",
+    "options": [
+      "A valid WHMIS certificate",
+      "A certificate to handle refrigerants under O. Reg. 463/10",
+      "A first aid certificate",
+      "Nothing, provided the employer holds a valid contractor licence for the work"
+    ],
+    "correctIndex": 1,
+    "explanation": "O. Reg. 463/10 requires a person to hold the appropriate certificate before working with refrigerants. An employer's licence, WHMIS or first aid does not substitute for it."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-b-refrigerants",
+    "topicLabel": "MWA B — Refrigerants and Oils",
+    "chapter": 8,
+    "difficulty": "hard",
+    "question": "A system is evacuated to 400 microns and isolated. The reading rises to 900 microns within two minutes and keeps rising at the same rate. What should the mechanic do?",
+    "options": [
+      "Keep pumping, since a steady rise is normal outgassing",
+      "Change the pump oil and repeat without checking the system",
+      "Charge the system, since the rise is only moisture",
+      "Find and repair the leak before evacuating again"
+    ],
+    "correctIndex": 3,
+    "explanation": "A rise that continues steadily points to a leak, while moisture shows a rise that levels off. Charging would trap air and moisture, and pump work alone will not fix a leak."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-load",
+    "topicLabel": "MWA C — Load Calculations and Component Sizing",
+    "chapter": 9,
+    "difficulty": "medium",
+    "question": "Air at 1,000 CFM is cooled by 20 °F. What is the sensible cooling using 1.08 × CFM × ΔT?",
+    "options": [
+      "10,800 Btu/h",
+      "21,600 Btu/h",
+      "90,000 Btu/h",
+      "2,160 Btu/h"
+    ],
+    "correctIndex": 1,
+    "explanation": "1.08 × 1,000 × 20 = 21,600 Btu/h. 90,000 uses the 4.5 total-heat factor, and the others halve or shift the decimal."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-load",
+    "topicLabel": "MWA C — Load Calculations and Component Sizing",
+    "chapter": 9,
+    "difficulty": "medium",
+    "question": "What is a common problem caused by oversizing a cooling system?",
+    "options": [
+      "Insufficient airflow across the evaporator coil",
+      "Long run times and higher indoor humidity",
+      "Short cycling and poor humidity control",
+      "Higher discharge pressure from an overcharge"
+    ],
+    "correctIndex": 2,
+    "explanation": "An oversized unit satisfies the sensible load quickly and shuts off before it removes enough moisture. It does not run longer, and airflow and charge are unrelated to size."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-load",
+    "topicLabel": "MWA C — Load Calculations and Component Sizing",
+    "chapter": 9,
+    "difficulty": "medium",
+    "question": "What is the balance point of an air-source heat pump?",
+    "options": [
+      "The outdoor temperature where heat pump output equals the building heat loss",
+      "The outdoor temperature at which the compressor first starts short cycling",
+      "The outdoor temperature where the defrost cycle begins",
+      "The outdoor temperature where the indoor coil matches the set point"
+    ],
+    "correctIndex": 0,
+    "explanation": "Below the balance point the heat pump alone cannot meet the load and supplementary heat is needed. Defrost onset and COP are different quantities."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-planning",
+    "topicLabel": "MWA C — Planning Systems and Components",
+    "chapter": 9,
+    "difficulty": "medium",
+    "question": "Which factor determines the correct size of a thermostatic expansion valve?",
+    "options": [
+      "Evaporator tube length only",
+      "Suction line diameter only, matched to the connection size on the evaporator outlet",
+      "Refrigerant, evaporator capacity and pressure drop across the valve",
+      "Compressor motor horsepower"
+    ],
+    "correctIndex": 2,
+    "explanation": "A valve is sized for the refrigerant and the capacity and pressure drop at design conditions. Line size, tube length or motor horsepower alone do not set valve size."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-load",
+    "topicLabel": "MWA C — Load Calculations and Component Sizing",
+    "chapter": 9,
+    "difficulty": "hard",
+    "question": "A building's cooling load is mostly latent, from many people and outdoor air. What does this mean for equipment selection?",
+    "options": [
+      "The equipment needs high airflow per ton at a high sensible heat ratio",
+      "The equipment needs good moisture removal at a low sensible heat ratio",
+      "A larger condenser will solve the humidity problem",
+      "Any unit with the right total tonnage is suitable"
+    ],
+    "correctIndex": 1,
+    "explanation": "A high latent share needs equipment that dehumidifies well, not just total capacity. High airflow per ton reduces moisture removal, and condenser size does not control humidity."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-controls",
+    "topicLabel": "MWA C — Planning Control Systems",
+    "chapter": 10,
+    "difficulty": "medium",
+    "question": "What does an outdoor air reset strategy do?",
+    "options": [
+      "Returns the controller set points to defaults on a schedule",
+      "Adjusts a supply set point according to outdoor temperature",
+      "Locks out mechanical cooling below a set outdoor temperature",
+      "Opens the outdoor air damper further as outdoor air warms"
+    ],
+    "correctIndex": 1,
+    "explanation": "Reset changes a set point, for example supply water temperature, as outdoor conditions change, to save energy. A cooling lockout or damper command is a different strategy."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-controls",
+    "topicLabel": "MWA C — Planning Control Systems",
+    "chapter": 10,
+    "difficulty": "medium",
+    "question": "Which condition should be proven before a heating section is allowed to operate?",
+    "options": [
+      "Condensate pan level below the alarm",
+      "Outdoor air temperature above lockout",
+      "Filter differential pressure within limits",
+      "Supply airflow through the unit"
+    ],
+    "correctIndex": 3,
+    "explanation": "An airflow proving interlock prevents the heater from overheating. The other conditions are monitoring or alarm points and do not protect the heater."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-controls",
+    "topicLabel": "MWA C — Planning Control Systems",
+    "chapter": 10,
+    "difficulty": "medium",
+    "question": "Why is a 24 V control circuit's wire size checked at the planning stage?",
+    "options": [
+      "To increase the transformer's VA rating",
+      "To limit voltage drop on long runs",
+      "To reduce interference from nearby power wiring",
+      "To meet the colour code for 24 V wiring"
+    ],
+    "correctIndex": 1,
+    "explanation": "Long runs of small wire drop voltage and can stop a relay or actuator working. Wire size does not set transformer capacity, and interference is handled by routing and shielding."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-retrofit",
+    "topicLabel": "MWA C — Retrofits and Environmental Upgrades",
+    "chapter": 11,
+    "difficulty": "medium",
+    "question": "Why is a growing share of R-22 service work using recovered or reclaimed refrigerant?",
+    "options": [
+      "Reclaimed R-22 no longer harms the ozone layer",
+      "Reclaimed R-22 is cheaper than any alternative",
+      "New production and import have been phased out",
+      "New equipment is still built for R-22"
+    ],
+    "correctIndex": 2,
+    "explanation": "R-22 production and import have been phased out, so service supplies are recovered or reclaimed. It still depletes ozone, it is not cheap, and it is not used in new equipment."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-retrofit",
+    "topicLabel": "MWA C — Retrofits and Environmental Upgrades",
+    "chapter": 11,
+    "difficulty": "medium",
+    "question": "A building envelope upgrade lowers the heating load. What should be done before sizing replacement equipment?",
+    "options": [
+      "Use the old equipment capacity as the starting point",
+      "Recalculate the load with the improved envelope",
+      "Add a safety margin to the old equipment capacity",
+      "Size it for the lowest outdoor temperature on record"
+    ],
+    "correctIndex": 1,
+    "explanation": "Equipment should match the new load, not the old one. Starting from old capacity or adding margins leads to oversizing and cycling."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-retrofit",
+    "topicLabel": "MWA C — Retrofits and Environmental Upgrades",
+    "chapter": 11,
+    "difficulty": "medium",
+    "question": "What is one benefit of replacing old pneumatic controls with DDC?",
+    "options": [
+      "Commissioning is no longer required",
+      "Sensors are no longer required because the controller estimates conditions itself",
+      "Routine maintenance is no longer required",
+      "Better monitoring, scheduling and data for diagnostics"
+    ],
+    "correctIndex": 3,
+    "explanation": "DDC gives trends, alarms and precise control. It still needs sensors, commissioning and ongoing maintenance such as calibration."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-retrofit",
+    "topicLabel": "MWA C — Retrofits and Environmental Upgrades",
+    "chapter": 11,
+    "difficulty": "hard",
+    "question": "A fan is slowed to 50% speed by a VFD. Using the fan laws, about what fraction of full power does it use?",
+    "options": [
+      "25%",
+      "50%",
+      "12.5%",
+      "87.5%"
+    ],
+    "correctIndex": 2,
+    "explanation": "Power varies with the cube of speed: 0.5³ = 0.125. 50% treats it as linear, 25% uses the square, and 87.5% is the saving rather than the power used."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-c-retrofit",
+    "topicLabel": "MWA C — Retrofits and Environmental Upgrades",
+    "chapter": 11,
+    "difficulty": "medium",
+    "question": "Which upgrade most directly reduces the environmental impact of refrigerant leaks?",
+    "options": [
+      "Switching to a zero-ODP refrigerant even if it has a high GWP and leaks equally",
+      "Using a lower-GWP refrigerant and improving leak tightness",
+      "Adding extra charge to allow for expected leakage",
+      "Changing mineral oil to POE oil"
+    ],
+    "correctIndex": 1,
+    "explanation": "Low-GWP refrigerants and leak-tight design reduce the climate impact. A zero-ODP, high-GWP refrigerant still warms the climate, and extra charge increases releases."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "medium",
+    "question": "How should a horizontal suction line be pitched?",
+    "options": [
+      "Dead level, relying on gas velocity alone",
+      "Slightly away from the compressor",
+      "Slightly toward the compressor",
+      "Steeply upward toward the evaporator"
+    ],
+    "correctIndex": 2,
+    "explanation": "A small slope toward the compressor, commonly about 1/2 inch per 10 feet, helps oil return. Pitching away from it tends to leave oil trapped in the evaporator."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "medium",
+    "question": "On what basis should a replacement filter-drier be selected?",
+    "options": [
+      "Oil type only, ignoring the line connection size",
+      "Line size only, choosing the largest drier that fits",
+      "Refrigerant type, line size and system capacity",
+      "Compressor horsepower only, ignoring the refrigerant"
+    ],
+    "correctIndex": 2,
+    "explanation": "The drier must suit the refrigerant, the flow capacity and the connection size. Choosing on one factor alone can leave it restricting flow or unable to protect the system."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "medium",
+    "question": "How should a condensate drain from an air handler be sloped?",
+    "options": [
+      "In small humps along the run to slow the water",
+      "Downward toward the drain, about 1/8 inch per foot",
+      "Level, relying on the trap water to push flow",
+      "Upward after the trap, so that water is lifted out to the drain"
+    ],
+    "correctIndex": 1,
+    "explanation": "A steady downward slope keeps water moving to the drain. Level, humped or rising runs hold water and lead to blockages and overflow."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "medium",
+    "question": "What does a vibration eliminator on a compressor line do?",
+    "options": [
+      "Absorbs compressor vibration so piping does not fatigue",
+      "Prevents liquid refrigerant from entering the compressor",
+      "Removes moisture and acid from the circulating refrigerant",
+      "Separates oil from the discharge gas and returns it"
+    ],
+    "correctIndex": 0,
+    "explanation": "The flexible section isolates compressor movement from rigid piping. Oil separation, drying and liquid protection belong to an oil separator, a filter-drier and an accumulator."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "medium",
+    "question": "What does a pressure relief valve on a refrigerant receiver require?",
+    "options": [
+      "Its set pressure raised if it lifts on hot days",
+      "Its outlet capped and sealed to prevent leaks, with a tamper seal fitted",
+      "Mounting below the liquid level so it stays sealed",
+      "Its discharge piped to a safe location as the code directs"
+    ],
+    "correctIndex": 3,
+    "explanation": "A relief valve must be free to discharge safely and must not be capped, adjusted upward or otherwise defeated. Raising or blocking it removes the protection it provides."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "medium",
+    "question": "A manufacturer lists a maximum line set length and vertical rise for a condensing unit. The planned installation exceeds both. What should be done?",
+    "options": [
+      "Exceed the rise if an extra oil charge is added",
+      "Stay within the limits, or get approval for the layout",
+      "Exceed both if a suction accumulator is fitted",
+      "Go over the length if the suction and liquid lines are one size larger"
+    ],
+    "correctIndex": 1,
+    "explanation": "The limits protect oil return and capacity, so a layout outside them needs the manufacturer's approval. A larger pipe, extra oil or an accumulator does not by itself make it acceptable."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-installation",
+    "topicLabel": "MWA D — Installing HVAC/R Systems",
+    "chapter": 12,
+    "difficulty": "easy",
+    "question": "Why is nitrogen flowed through a line while it is being brazed?",
+    "options": [
+      "To pressure test the joint while it is still hot",
+      "To cool the joint so the filler sets faster",
+      "To prevent oxide scale forming inside the tube",
+      "To help the filler metal flow into the joint"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nitrogen displaces air so the inside stays clean and scale does not break loose later. It is not a coolant, a leak test or a flow aid for the filler."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-ductwork",
+    "topicLabel": "MWA D — Installing Air Delivery Systems",
+    "chapter": 14,
+    "difficulty": "easy",
+    "question": "A new centrifugal fan delivers far less air than designed. What simple check should be made first?",
+    "options": [
+      "Whether the refrigerant charge is correct for the coil size",
+      "Whether the heating coil valve is closed",
+      "Whether it is rotating in the correct direction",
+      "Whether the motor bearings need grease"
+    ],
+    "correctIndex": 2,
+    "explanation": "A centrifugal fan running backward moves much less air, and rotation takes a minute to check. Charge, grease and coil valves do not explain a new fan with low flow."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-ductwork",
+    "topicLabel": "MWA D — Installing Air Delivery Systems",
+    "chapter": 14,
+    "difficulty": "easy",
+    "question": "In which direction should an air filter be installed?",
+    "options": [
+      "In either direction if the filter is pleated",
+      "With the arrow pointing against the airflow",
+      "With the arrow pointing in the direction of airflow",
+      "With the arrow pointing up whatever the flow direction"
+    ],
+    "correctIndex": 2,
+    "explanation": "The arrow shows the intended airflow direction through the media. Installing it backward can load the filter unevenly and release dirt."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-ductwork",
+    "topicLabel": "MWA D — Installing Air Delivery Systems",
+    "chapter": 14,
+    "difficulty": "medium",
+    "question": "When should duct seams be sealed relative to insulating the duct?",
+    "options": [
+      "Before the insulation is applied",
+      "Only on ducts that run outdoors",
+      "Never on ducts that are internally lined",
+      "After the insulation is installed"
+    ],
+    "correctIndex": 0,
+    "explanation": "Sealing first allows leaks to be found and fixed before they are hidden. Insulating over unsealed seams buries the leakage."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-ductwork",
+    "topicLabel": "MWA D — Installing Air Delivery Systems",
+    "chapter": 14,
+    "difficulty": "easy",
+    "question": "What do turning vanes in a square elbow do?",
+    "options": [
+      "Absorb sound travelling along the duct",
+      "Remove dust from the airstream",
+      "Guide the air around the turn to reduce loss",
+      "Increase air velocity through the elbow by narrowing it"
+    ],
+    "correctIndex": 2,
+    "explanation": "Vanes guide the airflow through a sharp turn and cut pressure loss. They do not speed up the air, absorb sound or filter."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-ductwork",
+    "topicLabel": "MWA D — Installing Air Delivery Systems",
+    "chapter": 14,
+    "difficulty": "medium",
+    "question": "Where should an outdoor air intake be located?",
+    "options": [
+      "On the same wall as the plumbing vents, for short ducting runs",
+      "Near the building exhaust to allow energy recovery",
+      "Away from exhausts, vents and sources of contamination",
+      "Below grade in a well protected from weather"
+    ],
+    "correctIndex": 2,
+    "explanation": "Intakes must be sited so they do not draw in exhaust or fumes. Nearby vents, exhaust outlets or a low well bring in contaminated or damp air."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-ductwork",
+    "topicLabel": "MWA D — Installing Air Delivery Systems",
+    "chapter": 14,
+    "difficulty": "easy",
+    "question": "How should flexible duct be connected to a rigid collar?",
+    "options": [
+      "Taped on the top side of the collar only",
+      "Held by the insulation jacket wrapped around the collar",
+      "Pushed on with a snug friction fit only",
+      "Secured with a clamp or strap and sealed"
+    ],
+    "correctIndex": 3,
+    "explanation": "The connection must be mechanically fastened and sealed. Friction fits, partial tape or the jacket alone leak and can pull off."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "How should low-voltage control wiring be routed relative to line-voltage conductors?",
+    "options": [
+      "Bundled with the power conductors to cancel interference",
+      "Run parallel and touching if both conductors are copper",
+      "In the same conduit if the cable is twisted pair",
+      "Kept separate as the electrical code requires"
+    ],
+    "correctIndex": 3,
+    "explanation": "Mixing the two risks insulation faults and interference, so the code requires separation or suitable barriers. Twisting or bundling does not remove that requirement."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "Why must a contactor coil voltage match the control circuit voltage?",
+    "options": [
+      "A wrong voltage can burn the coil or prevent pull-in",
+      "The coil voltage must match the compressor motor voltage",
+      "A lower coil voltage is fine since contacts carry the load",
+      "A higher coil voltage gives longer contact life"
+    ],
+    "correctIndex": 0,
+    "explanation": "The coil is sized for the control voltage, and a mismatch causes burnout or weak pull-in with chattering contacts. The coil is unrelated to the compressor voltage."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "What must be true of device instance numbers on a BACnet network?",
+    "options": [
+      "Each must equal the device MAC address",
+      "Each must be unique only within its own MS/TP trunk segment",
+      "Each device must have a unique instance number",
+      "Each must start at 1 on every controller"
+    ],
+    "correctIndex": 2,
+    "explanation": "Device instances must be unique across the whole BACnet internetwork, not just per trunk. They are separate from MAC addresses."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "Why does a ratiometric pressure transducer need a stable supply voltage?",
+    "options": [
+      "It uses the supply to heat the sensing diaphragm",
+      "It outputs 4 to 20 mA regardless of supply",
+      "It sets its span from the supply frequency",
+      "Its output is a fraction of the supply voltage"
+    ],
+    "correctIndex": 3,
+    "explanation": "Output scales with the supply, so a drifting supply shifts the reading. It is not about heating, current loops or frequency."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "Where is a space humidity sensor best located?",
+    "options": [
+      "On an interior wall in representative air, away from sources",
+      "On an exterior wall near a window, where it senses outdoor humidity",
+      "Directly downstream of a humidifier",
+      "On top of a supply diffuser"
+    ],
+    "correctIndex": 0,
+    "explanation": "The sensor must read typical room conditions. Exterior walls, humidifier discharge and diffusers give unrepresentative readings."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "Where is a duct static pressure sensor usually placed to control a VAV supply fan?",
+    "options": [
+      "Inside the first branch off the riser",
+      "At the fan discharge",
+      "Roughly two-thirds of the way along the main duct",
+      "In the return air plenum"
+    ],
+    "correctIndex": 2,
+    "explanation": "This position reflects the pressure the farthest boxes need while staying in steady air. At the fan it overstates what the boxes see."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "What is good practice when landing wires on terminals?",
+    "options": [
+      "Leave screws snug by hand, as torque is for factory work",
+      "Tighten to the stated torque and label each conductor",
+      "Tighten until the wire flattens in the terminal",
+      "Skip labels where wire colours are already unique"
+    ],
+    "correctIndex": 1,
+    "explanation": "Correct torque avoids loose or damaged connections, and labels help later troubleshooting. Over-tightening or hand-snug screws both cause failures."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-d-controls",
+    "topicLabel": "MWA D — Installing Control Systems",
+    "chapter": 13,
+    "difficulty": "medium",
+    "question": "A new controller is replacing an old one. What is a good first step?",
+    "options": [
+      "Copy the old program without checking the new I/O",
+      "Label and record existing wiring and settings first",
+      "Disconnect everything and use the new unit terminal guide",
+      "Wire in the new unit with the old one still powered"
+    ],
+    "correctIndex": 1,
+    "explanation": "Recording what is connected avoids mistakes and shows how the old system worked. Working live or copying blind risks faults and mismatched I/O."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "What should be confirmed about a condenser fan motor at start-up?",
+    "options": [
+      "That it runs at the same speed as the evaporator fan",
+      "That it rotates in the direction of the airflow arrow",
+      "That its amp draw is above nameplate to ensure airflow",
+      "That its overload is jumpered until break-in is complete"
+    ],
+    "correctIndex": 1,
+    "explanation": "A backward fan moves little air and raises head pressure, so rotation is checked first. Running above nameplate amps or bypassing the overload risks motor damage."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "A TXV system has been charged to the weight shown on the nameplate. What is a normal way to fine tune the charge?",
+    "options": [
+      "Add charge until suction pressure matches the nameplate value",
+      "Add charge until discharge pressure reaches the nameplate value",
+      "Add charge until superheat reads 20 °F, as on a fixed orifice",
+      "Check subcooling against the target and trim if needed"
+    ],
+    "correctIndex": 3,
+    "explanation": "On a TXV system, subcooling shows whether the charge is correct because the valve holds superheat steady. Superheat and nameplate pressures are not reliable charge indicators here."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "What should be measured while a compressor is first running to judge its electrical loading?",
+    "options": [
+      "Running amps compared with the nameplate RLA",
+      "Winding resistance with the compressor running",
+      "Locked-rotor amps compared with the nameplate LRA",
+      "Supply frequency compared with the nameplate"
+    ],
+    "correctIndex": 0,
+    "explanation": "Running current against RLA shows whether the compressor is overloaded. LRA applies only at start, and winding resistance cannot be measured while energized."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "What should be checked for refrigerant leaks after a new system runs for the first time?",
+    "options": [
+      "Only the brazed joints, as flares do not leak",
+      "All joints and connections, with the system running",
+      "Only the compressor connections, which vibrate most",
+      "Nothing, since it passed a pressure test"
+    ],
+    "correctIndex": 1,
+    "explanation": "Operating pressure, temperature and vibration can reveal leaks that a static test missed, so every joint is checked."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "What should be done when programming a new controller's schedules and set points?",
+    "options": [
+      "Change them only after a complaint is received",
+      "Leave all factory defaults in place",
+      "Enter the specified values and test each mode",
+      "Copy the settings from a similar controller in another building"
+    ],
+    "correctIndex": 2,
+    "explanation": "Values come from the design and are tested so the controller behaves as intended. Defaults or copied values may not suit this building."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "A heat exchanger has a high-limit safety. What should be tested?",
+    "options": [
+      "That it stops the supply fan so that the heat is contained in the unit",
+      "That it shuts off the heat source at its set point",
+      "That it resets automatically without any alarm",
+      "That it energizes the second stage of heat"
+    ],
+    "correctIndex": 1,
+    "explanation": "A high limit must stop heating before overheating occurs, and it is verified by simulating the condition. The fan normally keeps running to remove heat."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "hard",
+    "question": "Voltage readings at a new three-phase unit are 600, 590 and 586 V. Using the largest deviation from the average, what is the voltage imbalance?",
+    "options": [
+      "About 1.4%",
+      "About 14%",
+      "About 2.4%",
+      "About 0.3%"
+    ],
+    "correctIndex": 0,
+    "explanation": "The average is 592 V and the largest deviation is 8 V (600), so 8 / 592 × 100 is about 1.4%. 2.4% uses the full 14 V spread instead, and 14% treats volts as percent."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "What should be done with a low-pressure control during start-up of a pump-down system?",
+    "options": [
+      "Set it to the lowest cut-out possible for a deeper pump-down",
+      "Jumper it for first start and set it later",
+      "Set the cut-out and cut-in to the specified points",
+      "Remove it until the system is stable"
+    ],
+    "correctIndex": 2,
+    "explanation": "The control must be set so pump-down ends correctly while still protecting the compressor. Extreme settings or bypassing remove that protection."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-startup",
+    "topicLabel": "MWA E — Commissioning Systems",
+    "chapter": 15,
+    "difficulty": "medium",
+    "question": "Why is incoming supply voltage checked while a motor is starting?",
+    "options": [
+      "To see how far it sags under starting load",
+      "To measure the motor power factor",
+      "To confirm the frequency matches the nameplate",
+      "To measure the motor winding resistance"
+    ],
+    "correctIndex": 0,
+    "explanation": "Excess voltage drop at start points to an undersized supply or a loose connection and affects motor performance."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "What is a typical temperature drop of air across a comfort cooling coil?",
+    "options": [
+      "About 16 to 22 °F (9 to 12 °C)",
+      "About 28 to 34 °F (16 to 19 °C)",
+      "About 8 to 12 °F (4 to 7 °C)",
+      "About 2 to 5 °F (1 to 3 °C)"
+    ],
+    "correctIndex": 0,
+    "explanation": "A drop of roughly 16 to 22 °F is a common guide for a properly loaded system. A much smaller or larger drop points to airflow or charge problems."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "A coil carries 120,000 Btu/h with a 10 °F water temperature rise. Using GPM = Btu/h ÷ (500 × ΔT), what is the flow?",
+    "options": [
+      "240 GPM",
+      "24 GPM",
+      "12 GPM",
+      "60 GPM"
+    ],
+    "correctIndex": 1,
+    "explanation": "120,000 ÷ (500 × 10) = 24 GPM. Dropping the ΔT gives 240, and the other values use a wrong factor."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "A system delivers 36,000 Btu/h while drawing 3,000 W. What is its EER?",
+    "options": [
+      "12",
+      "3.5",
+      "36",
+      "0.083"
+    ],
+    "correctIndex": 0,
+    "explanation": "EER = Btu/h ÷ watts = 36,000 ÷ 3,000 = 12. A value of 3.5 is the COP, and 0.083 inverts the ratio."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "What is compared with the nameplate when verifying motor performance?",
+    "options": [
+      "Running amps under load",
+      "Winding resistance with the motor running",
+      "Starting inrush amps",
+      "No-load amps"
+    ],
+    "correctIndex": 0,
+    "explanation": "Amps under normal load against nameplate current show whether the motor is overloaded. No-load and inrush readings do not represent working load."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "What tolerance on design airflow is commonly accepted at a balanced outlet?",
+    "options": [
+      "About plus or minus 25%",
+      "Only at or above design flow",
+      "About plus or minus 2%",
+      "About plus or minus 10%"
+    ],
+    "correctIndex": 3,
+    "explanation": "A tolerance around 10% is typical for balancing. Plus or minus 2% is impractical to hold, and 25% is too loose."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "Why are baseline readings recorded at commissioning?",
+    "options": [
+      "To compare with future readings and detect drift",
+      "To remove the need for periodic maintenance visits later",
+      "To recalibrate sensors each year",
+      "To set the warranty start date"
+    ],
+    "correctIndex": 0,
+    "explanation": "A baseline shows how the system performed when new and helps spot degradation later. It does not replace maintenance."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "What is verified when an economizer is commissioned?",
+    "options": [
+      "Damper stroke, minimum position and changeover set point",
+      "Compressor staging, refrigerant charge and crankcase heater",
+      "Filter pressure drop and belt tension",
+      "Heat exchanger high-limit operation"
+    ],
+    "correctIndex": 0,
+    "explanation": "The dampers must modulate correctly, hold minimum ventilation and change over at the right condition."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-e-performance",
+    "topicLabel": "MWA E — Performance Verification",
+    "chapter": 16,
+    "difficulty": "medium",
+    "question": "Which document given to the owner after commissioning explains operating procedures, set points and maintenance schedules?",
+    "options": [
+      "The test and balance report",
+      "The submittal data package approved before purchase",
+      "The equipment warranty certificate",
+      "The operation and maintenance manual"
+    ],
+    "correctIndex": 3,
+    "explanation": "The O&M manual tells operators how to run and maintain the system. Submittals, warranties and balance reports serve other purposes."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "What is the correct way to clean a fouled air-cooled condenser coil during preventive maintenance?",
+    "options": [
+      "Apply coil cleaner, then rinse gently from the leaving-air side against airflow",
+      "Blow compressed air from the entering-air side in the direction of airflow",
+      "Wire-brush the fins across the face and rinse from the entering-air side",
+      "Pressure wash at high pressure from the entering-air side close to the fins to blast out the deposits"
+    ],
+    "correctIndex": 0,
+    "explanation": "A cleaner followed by a low-pressure rinse against the normal airflow pushes dirt back out the way it came in. High pressure or wire brushes bend fins, and blowing or brushing from the entering side packs dirt deeper into the coil."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "A sample of compressor oil is sent for laboratory analysis. Which condition can the analysis show?",
+    "options": [
+      "The location of a slow refrigerant leak on the low side",
+      "Bearing wear from metal particles carried in the oil",
+      "Condenser fouling from the oil colour and viscosity",
+      "An undercharge from the amount of refrigerant dissolved in the oil"
+    ],
+    "correctIndex": 1,
+    "explanation": "Wear metals, acid and moisture in the oil reveal internal wear and contamination. Leaks, charge level and coil fouling are found by other measurements, not by oil analysis."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "A fan drive uses a set of three matched V-belts, and one is frayed. How should the belts be serviced?",
+    "options": [
+      "Replace the frayed belt and increase tension to make up for wear",
+      "Replace only the frayed belt and tension it to match the others",
+      "Replace the frayed belt and move the old belts to the outer grooves",
+      "Replace all three with a matched set and re-tension after run-in"
+    ],
+    "correctIndex": 3,
+    "explanation": "Old and new belts stretch differently, so the new belt carries more load and fails early or the old ones slip. A matched set shares load evenly."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "How is a compressor crankcase heater checked during maintenance?",
+    "options": [
+      "Measure its current draw with the compressor off and compare it to its rating",
+      "Confirm that shell temperature falls while the heater is energized",
+      "Confirm that it is wired in series with the compressor run winding",
+      "Confirm that it draws current only while the compressor is running under load"
+    ],
+    "correctIndex": 0,
+    "explanation": "The heater works during off cycles to keep refrigerant out of the oil, so its current draw is checked then. It is not in series with the run winding and it warms the shell, not cools it."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "What is confirmed when a heat pump reversing valve is tested during maintenance?",
+    "options": [
+      "That it shifts completely in both modes, shown by line temperatures and pressures",
+      "That the solenoid coil has continuity and pulls in when energized, which proves the valve shifts",
+      "That it shifts into heating only, since cooling is its default position",
+      "That discharge and suction line temperatures are equal in both modes"
+    ],
+    "correctIndex": 0,
+    "explanation": "A valve can have a good coil yet stick or leak by internally, so each mode is proven by pressure and temperature changes. In either mode the discharge line is hot and the suction line is cool."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "A motor bearing is getting louder and the housing is warmer than at the last visit. What is the right response?",
+    "options": [
+      "Check lubrication and shaft alignment and plan a bearing replacement",
+      "Raise the overload setting to avoid nuisance trips",
+      "Monitor it monthly and replace it only after it seizes",
+      "Grease the bearing heavily every week until the housing runs cool and quiet"
+    ],
+    "correctIndex": 0,
+    "explanation": "Rising noise and heat indicate wear or poor lubrication or alignment, so the cause is found and the bearing planned for. Over-greasing hides the fault and raising the overload removes protection."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-maintenance",
+    "topicLabel": "MWA F — Performing Maintenance",
+    "chapter": 17,
+    "difficulty": "medium",
+    "question": "Why is a hermetic compressor oil sample tested for acid on a routine basis?",
+    "options": [
+      "Acid shows the oil viscosity is too high and the oil needs thinning with fresh oil",
+      "Acid confirms that the oil is compatible with the refrigerant",
+      "Acid shows that the refrigerant is slowly leaking out",
+      "Acid signals moisture or motor stress, so action can be taken before damage"
+    ],
+    "correctIndex": 3,
+    "explanation": "Acid builds up from moisture, heat or winding insulation breakdown and attacks the motor and valves. It does not indicate viscosity, compatibility or a leak."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "medium",
+    "question": "A single-phase compressor hums and does not start, and the contactor pulls in with line voltage present at the compressor terminals. What is a likely cause?",
+    "options": [
+      "A tripped high-pressure switch",
+      "A weak start capacitor or start relay that is not closing",
+      "A failed crankcase heater",
+      "An open compressor run winding that stops current flowing through the motor at start"
+    ],
+    "correctIndex": 1,
+    "explanation": "A hum with voltage applied means the motor is drawing locked-rotor current without enough starting torque, which a bad start device can cause. An open winding would not hum, and a tripped high-pressure switch would drop the contactor out."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "medium",
+    "question": "A split system does not run, and a meter shows no 24 V between R and C at the thermostat. What is the best first check?",
+    "options": [
+      "Run capacitor microfarad value measured with the capacitor discharged and removed",
+      "Reversing valve coil continuity",
+      "Transformer secondary output and its primary supply voltage",
+      "Contactor contact resistance"
+    ],
+    "correctIndex": 2,
+    "explanation": "No control voltage at the thermostat points to the transformer, its fuse or its supply. The other items are downstream loads or power-side parts that cannot remove 24 V from the thermostat."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "medium",
+    "question": "On a single-phase compressor, the winding resistance is 5 ohms common to start and 3 ohms common to run. What should the reading between run and start be?",
+    "options": [
+      "About 4 ohms",
+      "About 15 ohms",
+      "About 2 ohms",
+      "About 8 ohms"
+    ],
+    "correctIndex": 3,
+    "explanation": "The run-to-start reading is the sum of the other two, 5 + 3 = 8 ohms. 2 ohms is the difference, 4 ohms is the average and 15 ohms is the product, none of which apply."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "medium",
+    "question": "A compressor short cycles on its low-pressure control. Suction pressure and head pressure are both low, superheat is 25 K and subcooling is about 1 K. What is the likely cause?",
+    "options": [
+      "Low refrigerant charge",
+      "A restricted liquid line drier",
+      "Refrigerant overcharge",
+      "A dirty evaporator coil"
+    ],
+    "correctIndex": 0,
+    "explanation": "Low suction, high superheat and almost no subcooling show the evaporator is starved by a shortage of refrigerant. A restricted drier would give high subcooling, a dirty coil would give low superheat, and overcharge gives high head pressure."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "medium",
+    "question": "A system with a TXV has bubbles in the sight glass, a hissing sound at the valve inlet, low suction pressure and about 0 K subcooling. What is the likely cause?",
+    "options": [
+      "Low refrigerant charge",
+      "A dirty evaporator coil",
+      "Non-condensables in the system",
+      "A loose TXV sensing bulb"
+    ],
+    "correctIndex": 0,
+    "explanation": "Flash gas ahead of the valve with no subcooling means there is not enough liquid. Non-condensables raise head pressure, a loose bulb overfeeds and floods, and a dirty coil does not cause bubbles."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-diagnostics",
+    "topicLabel": "MWA F — Diagnosing Systems",
+    "chapter": 18,
+    "difficulty": "medium",
+    "question": "A rooftop unit trips on high pressure at 35 degrees C ambient. The condenser coil is clean, the fans run, and subcooling is about 20 K. What is the likely cause?",
+    "options": [
+      "Worn compressor valves",
+      "Refrigerant overcharge",
+      "Restricted evaporator airflow",
+      "Non-condensables in the circuit"
+    ],
+    "correctIndex": 1,
+    "explanation": "High head pressure with high subcooling and a clean coil points to excess liquid backing up in the condenser. Evaporator airflow problems and worn valves give low head pressure, and non-condensables do not usually add subcooling."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-repair",
+    "topicLabel": "MWA F — Repairing Systems",
+    "chapter": 19,
+    "difficulty": "medium",
+    "question": "Why is the filter-drier replaced whenever a refrigeration circuit is opened for repair?",
+    "options": [
+      "To remove moisture and acid picked up while the circuit was open",
+      "To filter oil returning to the compressor",
+      "To balance pressure between the high and low sides",
+      "To replace the evacuation step so a vacuum pump is not needed on small circuits"
+    ],
+    "correctIndex": 0,
+    "explanation": "Opening the circuit lets in moisture and contaminants, and a new drier protects the system from them. A drier does not substitute for evacuation or balance pressures."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-repair",
+    "topicLabel": "MWA F — Repairing Systems",
+    "chapter": 19,
+    "difficulty": "medium",
+    "question": "What is the safest way to discharge a run capacitor after power is locked out and before testing it?",
+    "options": [
+      "Wait a few minutes with the power locked out because capacitors always discharge themselves fully",
+      "Touch a jumper wire from one terminal to ground",
+      "Short the terminals with a screwdriver blade",
+      "Bridge the terminals with a resistor of about 20 kilo-ohms using an insulated tool"
+    ],
+    "correctIndex": 3,
+    "explanation": "A resistor drains the stored energy in a controlled way. Shorting with a screwdriver causes arcing and can damage the capacitor, and a capacitor without a bleed resistor can hold charge for a long time."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-repair",
+    "topicLabel": "MWA F — Repairing Systems",
+    "chapter": 19,
+    "difficulty": "medium",
+    "question": "A compressor has burned out and the oil is dark and acidic. What should be done with the old oil?",
+    "options": [
+      "Top up with new oil to dilute the contamination",
+      "Filter it and reuse it in the replacement compressor",
+      "Drain it, clean the system, and refill with new oil and new driers",
+      "Leave it in the system and rely on a liquid-line drier to remove acid"
+    ],
+    "correctIndex": 2,
+    "explanation": "Acidic oil attacks the new motor windings, so it must be removed and the system cleaned. A drier cannot handle heavy contamination, and reusing or diluting the oil keeps the acid in the circuit."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-repair",
+    "topicLabel": "MWA F — Repairing Systems",
+    "chapter": 19,
+    "difficulty": "medium",
+    "question": "After a repair on a split system, how should the final refrigerant charge be determined?",
+    "options": [
+      "Add refrigerant until the suction pressure matches the value on the nameplate at the current outdoor temperature",
+      "Charge until the sight glass clears, then stop",
+      "Charge until the compressor amp draw matches the nameplate",
+      "Weigh it in or follow the manufacturer procedure, then verify with superheat and subcooling"
+    ],
+    "correctIndex": 3,
+    "explanation": "The charge is measured accurately and checked against superheat or subcooling for the conditions. Single indicators such as pressure, sight glass or amps are affected by load and ambient and are unreliable alone."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-repair",
+    "topicLabel": "MWA F — Repairing Systems",
+    "chapter": 19,
+    "difficulty": "medium",
+    "question": "What should be done after a repaired system is returned to service?",
+    "options": [
+      "Confirm the compressor starts, run it for five minutes, check for noise and log the repair date",
+      "Check only suction and discharge pressures against a chart and log them",
+      "Run it through a full cycle, check pressures, superheat, subcooling and amps, and log them",
+      "Reset the safety controls to factory defaults and log the date"
+    ],
+    "correctIndex": 2,
+    "explanation": "Proof of operation across a full cycle plus recorded readings completes the repair and gives a baseline. Short runs or single readings can miss problems, and resetting controls may remove correct settings."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "medium",
+    "question": "A pressure transmitter with a 4 to 20 mA output is ranged 0 to 300 psi and outputs 12 mA. What is the pressure?",
+    "options": [
+      "150 psi",
+      "180 psi",
+      "120 psi",
+      "225 psi"
+    ],
+    "correctIndex": 0,
+    "explanation": "The span is 16 mA, so 12 mA is 8 mA above 4, which is 50% of 300 psi, or 150 psi. 180 psi comes from dividing by 20 mA and forgetting the 4 mA live zero."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "medium",
+    "question": "A 4 to 20 mA transmitter loop is measured at the controller input with a meter in series and reads 0 mA. What is the most likely problem?",
+    "options": [
+      "The process is at the very bottom of the transmitter range, at zero percent",
+      "The transmitter span is set too wide",
+      "High wire resistance from a long cable run",
+      "An open loop wire or a loss of loop power to the transmitter"
+    ],
+    "correctIndex": 3,
+    "explanation": "A live-zero signal never falls below 4 mA at 0% of range, so 0 mA indicates a broken circuit or no loop power. Bottom of range reads 4 mA, and span or wire resistance does not reduce a current loop to zero."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "medium",
+    "question": "How does trend data help when troubleshooting a hunting control loop?",
+    "options": [
+      "It proves the sensor is accurate whenever the trend curve stays smooth and steady",
+      "It removes the need to check actuator travel",
+      "It shows the cycle time and amplitude of the oscillation to guide tuning",
+      "It automatically resets the loop gains to defaults"
+    ],
+    "correctIndex": 2,
+    "explanation": "Plotting output and measured value over time reveals oscillation period and size, which guide gain changes. Trends do not tune the loop, calibrate sensors or test actuators."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "medium",
+    "question": "After a new controller is added to a network, it and one existing controller keep dropping in and out of the network list, while all others are normal. What should be suspected?",
+    "options": [
+      "Network wiring longer than the maximum segment length",
+      "A failed end-of-line termination resistor",
+      "Low supply voltage at the existing controller",
+      "A duplicate address between the new and existing controller"
+    ],
+    "correctIndex": 3,
+    "explanation": "Two devices with the same address interfere with each other while the rest of the network stays healthy. Length or termination problems would affect many devices."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "medium",
+    "question": "A pneumatic controller on a 3 to 15 psi signal outputs 9 psi. What percentage of the range is that?",
+    "options": [
+      "40%",
+      "50%",
+      "60%",
+      "75%"
+    ],
+    "correctIndex": 1,
+    "explanation": "(9 - 3) divided by (15 - 3) equals 50%. Dividing 9 by 15 gives 60%, which ignores the 3 psi offset."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "medium",
+    "question": "Why are alarm histories reviewed when troubleshooting a control problem?",
+    "options": [
+      "They recalibrate setpoints automatically",
+      "They show the sensor accuracy at each trend point",
+      "They confirm that the maintenance schedule was followed",
+      "They show when faults occurred and in what order, pointing to the root cause"
+    ],
+    "correctIndex": 3,
+    "explanation": "The sequence and timing of alarms often reveals which fault came first and caused the others. They do not calibrate, measure accuracy or track maintenance."
+  },
+  {
+    "tradeSlug": "refrigeration-air-conditioning-mechanic",
+    "topicId": "mwa-f-controls",
+    "topicLabel": "MWA F — Maintaining and Servicing Control Systems",
+    "chapter": 20,
+    "difficulty": "medium",
+    "question": "After repairing a control fault, why is the whole sequence of operation retested?",
+    "options": [
+      "To clear the alarm history",
+      "To confirm the firmware version is current",
+      "To restart the maintenance interval",
+      "A repair or setting change may have affected interlocks or other functions"
+    ],
+    "correctIndex": 3,
+    "explanation": "Changes can disturb other parts of the sequence, so the full sequence is proven before handover. The other reasons are not purposes of the retest."
   }
+
 ];

@@ -13,6 +13,7 @@ import welderQuestions from './welder.js';
 import autoservtechQuestions from './autoservtech.js';
 import cookQuestions from './cook.js';
 import steamfitterQuestions from './steamfitpipefit.js';
+import machinistQuestions from './machinist.js';
 
 export { TRADE_TOPICS, getTopicLabel };
 
@@ -27,6 +28,7 @@ export const getQuestions = () => [
   ...autoservtechQuestions,
   ...cookQuestions,
   ...steamfitterQuestions,
+  ...machinistQuestions
 ];
 
 export const QUESTIONS = getQuestions();

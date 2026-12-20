@@ -188,5 +188,26 @@ export const seedCourses = [
       'Based on Red Seal Occupational Standard (RSOS) – Steamfitter-Pipefitter 2020',
       '5-year access — study at your own pace',
     ],
+  },
+  {
+    slug: 'machinist-429a',
+    title: 'Machinist (Red Seal 429A) Exam Prep',
+    subtitle: 'Complete study guide — Red Seal Interprovincial Exam, 135 questions',
+    description: 'Prepare for the Red Seal Machinist (429A) interprovincial exam. 17 chapters covering all 4 Major Work Activities, formulas reference, key terms glossary, and exam strategy.',
+    trade: 'Machinist',
+    tradeCode: '429A',
+    price: 4999,
+    currency: 'cad',
+    totalChapters: 39,
+    totalQuestions: 135,
+    isPublished: true,
+    features: [
+      '39 chapters covering all 4 Major Work Activities (MWA)',
+      '300 practice questions with detailed explanations',
+      'Red Seal-style mock exam and exam strategy',
+      'Formulas reference and key terms glossary',
+      'Based on Red Seal Occupational Standard (RSOS) – Machinist 2023',
+      '5-year access — study at your own pace',
+    ],
   }
 ];

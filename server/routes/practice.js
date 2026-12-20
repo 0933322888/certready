@@ -18,6 +18,7 @@ const TRADE_SLUG_TO_COURSE_SLUG = {
   autoservtech: 'autoservtech-310s',
   cook: 'cook-415a',
   steamfitter: 'steamfitter-307a',
+  machinist: 'machinist-429a',
 };
 
 /** Full mock exam question count per trade (for readiness 20% calculation) */
@@ -32,6 +33,7 @@ const EXAM_QUESTIONS_BY_TRADE = {
   autoservtech: 125,
   cook: 150,
   steamfitter: 130,
+  machinist: 135,
 };
 
 /**

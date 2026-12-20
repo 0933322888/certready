@@ -4,7 +4,7 @@ import { getQuestions } from '../scripts/practiceQuestions/index.js';
 
 describe('tradeTopics and practiceQuestions integrity', () => {
   it('has valid trade topic definitions for all major trades', () => {
-    const trades = ['carpenter', 'construction-electrician', 'hairstylist', 'plumber'];
+    const trades = ['carpenter', 'construction-electrician', 'hairstylist', 'plumber', 'machinist'];
     trades.forEach((trade) => {
       expect(TRADE_TOPICS[trade]).toBeDefined();
       expect(Array.isArray(TRADE_TOPICS[trade])).toBe(true);
