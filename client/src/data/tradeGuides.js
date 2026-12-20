@@ -643,7 +643,7 @@ export const tradeGuides = [
   },
   {
     slug: "machinist",
-    name: "Machinist",
+    tradeName: "Machinist",
     tradeCode: "72100 (429A)",
     apprenticeshipHours: 7200,
     examQuestions: 135,

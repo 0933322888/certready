@@ -121,7 +121,7 @@ export const machinistCourse = {
               title: 'Maintaining a Safe Work Environment (1.01)',
               content: [
                 { type: 'text', text: 'A machine shop combines rotating spindles, sharp cutting edges, hot chips, pressurized coolant, heavy workpieces and electrical power in a small space. Almost every injury in the shop comes from a short list of causes: contact with a rotating part, flying chips or abrasive fragments, a dropped or shifting load, slips on oily floors, and skipped procedures. Safe work is therefore a habit of checking the machine, the workpiece and the area before pressing the start button, not a separate task done at the end.' },
-                { type: 'image', src: '/course-images/machinist/machinist-01-safe-shop-floor.png', alt: 'Plan-view diagram of a machine shop floor showing clear aisles, painted machine zones, fire extinguisher, eyewash station, first aid kit, emergency stop buttons and marked exits, all labelled', caption: 'A safe machine shop layout: clear aisles, marked zones and emergency equipment' },
+                // { type: 'image', src: '/course-images/machinist/machinist-01-safe-shop-floor.png', alt: 'Plan-view diagram of a machine shop floor showing clear aisles, painted machine zones, fire extinguisher, eyewash station, first aid kit, emergency stop buttons and marked exits, all labelled', caption: 'A safe machine shop layout: clear aisles, marked zones and emergency equipment' },
                 { type: 'text', text: 'Responsibilities are shared. Employers must provide training, guards and PPE. Workers must follow procedures, use the equipment provided, and report hazards. Under occupational health and safety legislation in every Canadian jurisdiction, workers have the right to know about hazards, the right to participate in safety decisions, and the right to refuse work they believe is dangerous. The exact wording and process differ by province, so exam questions focus on the principle: if a condition is unsafe, stop, report it and do not continue until it is corrected.' },
                 {
                   type: 'table',
@@ -146,7 +146,7 @@ export const machinistCourse = {
               title: 'Personal Protective Equipment and Safety Equipment (1.02)',
               content: [
                 { type: 'text', text: 'PPE is the last line of defence. It does not remove a hazard, it only reduces the injury if the hazard reaches you. It works only if it is the right type, fits properly, is in good condition and is worn all the time the hazard is present. Safety equipment such as eyewash stations, fire extinguishers, first aid kits and emergency stops complements PPE and must be known and accessible before an emergency happens.' },
-                { type: 'image', src: '/course-images/machinist/machinist-02-ppe-machinist.png', alt: 'Front view of a faceless machinist figure wearing safety glasses, hearing protection, safety boots and close-fitting clothing with tied-back hair and no jewellery or gloves, each item labelled', caption: 'Correct PPE for machine shop work' },
+                // { type: 'image', src: '/course-images/machinist/machinist-02-ppe-machinist.png', alt: 'Front view of a faceless machinist figure wearing safety glasses, hearing protection, safety boots and close-fitting clothing with tied-back hair and no jewellery or gloves, each item labelled', caption: 'Correct PPE for machine shop work' },
                 {
                   type: 'table',
                   headers: ['PPE or safety item', 'Protects against', 'Key use or limit'],
@@ -180,7 +180,7 @@ export const machinistCourse = {
               title: 'Machine Guarding and Lock-Out',
               content: [
                 { type: 'text', text: 'Guards are physical barriers that keep hands and clothing away from the point of operation, belts, pulleys, gears and spindles. Interlocks stop the machine when a guard is opened. A chuck guard on a lathe, a belt guard on a drill press, a wheel guard on a grinder and an enclosure on a CNC machine all work the same way: they must be in place, undamaged and working before the machine is started.' },
-                { type: 'image', src: '/course-images/machinist/machinist-03-lockout-tagout.png', alt: 'Close-up of a machine electrical disconnect switch in the off position with a padlock on a lockout hasp and a danger tag, beside a machine with its chuck guard closed, labelled', caption: 'Lock-out and tag-out on a machine disconnect' },
+                // { type: 'image', src: '/course-images/machinist/machinist-03-lockout-tagout.png', alt: 'Close-up of a machine electrical disconnect switch in the off position with a padlock on a lockout hasp and a danger tag, beside a machine with its chuck guard closed, labelled', caption: 'Lock-out and tag-out on a machine disconnect' },
                 { type: 'text', text: 'Lock-out and tag-out stops a machine from starting while someone is working on it. When you change a belt, clean inside a gearbox, clear a jam, repair an electrical fault or replace parts that expose you to moving components, the energy source must be isolated and locked. Each worker applies their own personal lock, and the lock is removed only by the person who applied it.' },
                 {
                   type: 'list',
@@ -202,7 +202,7 @@ export const machinistCourse = {
               title: 'WHMIS, Labels and Safety Data Sheets',
               content: [
                 { type: 'text', text: 'WHMIS (Workplace Hazardous Materials Information System) is the national system for classifying and communicating hazards of workplace chemicals. In a machine shop it applies to cutting fluids, coolants, lubricants, cleaning solvents, rust preventives, adhesives and thread locking compounds. It has three parts: labels on containers, safety data sheets and worker education.' },
-                { type: 'image', src: '/course-images/machinist/machinist-04-whmis-labels.png', alt: 'Reference sheet of the WHMIS hazard pictograms (flame, gas cylinder, corrosion, exclamation mark, health hazard, environment) next to a sample supplier label with product identifier, hazard statements and a Safety Data Sheet icon, labelled', caption: 'WHMIS pictograms and a supplier label' },
+                // { type: 'image', src: '/course-images/machinist/machinist-04-whmis-labels.png', alt: 'Reference sheet of the WHMIS hazard pictograms (flame, gas cylinder, corrosion, exclamation mark, health hazard, environment) next to a sample supplier label with product identifier, hazard statements and a Safety Data Sheet icon, labelled', caption: 'WHMIS pictograms and a supplier label' },
                 {
                   type: 'table',
                   headers: ['WHMIS element', 'What it provides', 'What you do'],
@@ -221,7 +221,7 @@ export const machinistCourse = {
               title: 'Housekeeping, Fire Safety and Chip Handling',
               content: [
                 { type: 'text', text: 'A clean shop is a safe shop. Oil and coolant on a floor create a slip hazard, chips under a machine create a trip and cut hazard, and rags soaked with oil or solvent create a fire hazard. Cleaning is part of the job, not something done after the shift.' },
-                { type: 'image', src: '/course-images/machinist/machinist-05-chip-handling.png', alt: 'Illustration of a lathe with a long stringy chip being removed with a chip hook, plus a brush, chip bin and a clean floor, with labels for chip hook, brush, swarf bin and coolant tray', caption: 'Safe chip handling and shop housekeeping' },
+                // { type: 'image', src: '/course-images/machinist/machinist-05-chip-handling.png', alt: 'Illustration of a lathe with a long stringy chip being removed with a chip hook, plus a brush, chip bin and a clean floor, with labels for chip hook, brush, swarf bin and coolant tray', caption: 'Safe chip handling and shop housekeeping' },
                 {
                   type: 'list',
                   items: [
@@ -279,7 +279,7 @@ export const machinistCourse = {
               title: 'Hand Tools and Power Tools',
               content: [
                 { type: 'text', text: 'Hand tools and portable power tools do most of the work at the bench before and after a part is machined: cutting stock to length, removing burrs, making and finishing holes, cutting threads, and assembling or pressing parts. Choosing the right tool and using it correctly matters more than how fast it is used.' },
-                { type: 'image', src: '/course-images/machinist/machinist-06-hand-power-tools.png', alt: 'Flat-lay arrangement of machinist hand tools: files, hacksaw, scriber, ball-peen hammer, adjustable wrench, hex key set, screwdrivers, plus a portable drill and die grinder, each labelled', caption: 'Common hand tools and portable power tools' },
+                // { type: 'image', src: '/course-images/machinist/machinist-06-hand-power-tools.png', alt: 'Flat-lay arrangement of machinist hand tools: files, hacksaw, scriber, ball-peen hammer, adjustable wrench, hex key set, screwdrivers, plus a portable drill and die grinder, each labelled', caption: 'Common hand tools and portable power tools' },
                 {
                   type: 'table',
                   headers: ['Tool', 'Use', 'Key point'],
@@ -304,7 +304,7 @@ export const machinistCourse = {
               title: 'Machine Tools',
               content: [
                 { type: 'text', text: 'Machine tools are classified by the way they remove material. In a lathe the workpiece rotates and the tool is fed along or across it. In a mill the cutter rotates and the workpiece is fed into it. A drill press rotates the drill into a fixed workpiece. A saw cuts with a multi-tooth blade. A grinder removes tiny amounts of material with abrasive grains. CNC machines do the same operations but follow coded instructions.' },
-                { type: 'image', src: '/course-images/machinist/machinist-07-machine-tools.png', alt: 'Side-by-side line-up of an engine lathe, a vertical milling machine, a drill press, a surface grinder and a horizontal band saw, each labelled by name', caption: 'The main machine tools in a machine shop' },
+                // { type: 'image', src: '/course-images/machinist/machinist-07-machine-tools.png', alt: 'Side-by-side line-up of an engine lathe, a vertical milling machine, a drill press, a surface grinder and a horizontal band saw, each labelled by name', caption: 'The main machine tools in a machine shop' },
                 {
                   type: 'table',
                   headers: ['Machine', 'What rotates', 'Typical operations'],
@@ -327,7 +327,7 @@ export const machinistCourse = {
               title: 'Layout Equipment',
               content: [
                 { type: 'text', text: 'Layout puts visible reference lines, centres and hole positions on stock so that machining starts from the correct places. Accuracy of the finished part depends on the flatness of the reference surface and the care taken when scribing and measuring.' },
-                { type: 'image', src: '/course-images/machinist/machinist-08-layout-equipment.png', alt: 'Surface plate carrying a height gauge, angle plate, V-blocks, combination square, scriber, prick punch and surface gauge, all labelled', caption: 'Layout equipment on a surface plate' },
+                // { type: 'image', src: '/course-images/machinist/machinist-08-layout-equipment.png', alt: 'Surface plate carrying a height gauge, angle plate, V-blocks, combination square, scriber, prick punch and surface gauge, all labelled', caption: 'Layout equipment on a surface plate' },
                 {
                   type: 'table',
                   headers: ['Layout tool', 'Use', 'Notes'],
@@ -350,7 +350,7 @@ export const machinistCourse = {
               title: 'Cutting Tools',
               content: [
                 { type: 'text', text: 'Cutting tool selection affects cutting speed, surface finish, tool life and the accuracy of the part. The tool material must be harder than the workpiece and strong enough to resist the cutting forces and heat. Material grade, geometry and coating are all part of the choice.' },
-                { type: 'image', src: '/course-images/machinist/machinist-09-cutting-tools.png', alt: 'Arranged set of cutting tools: twist drill, end mill, face mill, reamer, tap, die, lathe insert and tool holder, band saw blade, each labelled', caption: 'Common machine shop cutting tools' },
+                // { type: 'image', src: '/course-images/machinist/machinist-09-cutting-tools.png', alt: 'Arranged set of cutting tools: twist drill, end mill, face mill, reamer, tap, die, lathe insert and tool holder, band saw blade, each labelled', caption: 'Common machine shop cutting tools' },
                 {
                   type: 'table',
                   headers: ['Tool material', 'Strength', 'Limit', 'Typical use'],
@@ -372,7 +372,7 @@ export const machinistCourse = {
               title: 'Measuring Tools',
               content: [
                 { type: 'text', text: 'Measuring tools are chosen by the tolerance of the feature. As a rule of thumb, an instrument should read to at least one tenth of the tolerance, so a tolerance of 0.005 inch needs a gauge reading to 0.0005 inch. Instruments must be clean, calibrated and used with correct technique, since a worn or dirty gauge gives a wrong reading as surely as a bad cut.' },
-                { type: 'image', src: '/course-images/machinist/machinist-10-measuring-tools.png', alt: 'Arranged set of measuring tools: outside micrometer, vernier caliper, dial indicator, gauge block set, telescoping gauge, thread pitch gauge and depth micrometer, each labelled', caption: 'Precision measuring tools' },
+                // { type: 'image', src: '/course-images/machinist/machinist-10-measuring-tools.png', alt: 'Arranged set of measuring tools: outside micrometer, vernier caliper, dial indicator, gauge block set, telescoping gauge, thread pitch gauge and depth micrometer, each labelled', caption: 'Precision measuring tools' },
                 {
                   type: 'table',
                   headers: ['Instrument', 'Typical resolution', 'Used for', 'Tip'],
@@ -399,7 +399,7 @@ export const machinistCourse = {
               title: 'Setup Accessories and Work Holding Devices',
               content: [
                 { type: 'text', text: 'Work holding devices locate the workpiece relative to the machine and hold it against cutting forces. A rigid, correctly located setup gives better accuracy, a better finish and longer tool life, and it is safer. Most scrap and many accidents come from poor work holding, not from poor machining.' },
-                { type: 'image', src: '/course-images/machinist/machinist-11-work-holding.png', alt: 'Arranged work holding devices: machine vise, parallels, T-slot clamp with step block, three-jaw chuck, collet, magnetic chuck and V-blocks, each labelled', caption: 'Work holding devices' },
+                // { type: 'image', src: '/course-images/machinist/machinist-11-work-holding.png', alt: 'Arranged work holding devices: machine vise, parallels, T-slot clamp with step block, three-jaw chuck, collet, magnetic chuck and V-blocks, each labelled', caption: 'Work holding devices' },
                 {
                   type: 'table',
                   headers: ['Device', 'Machine', 'Use', 'Key point'],
@@ -442,7 +442,7 @@ export const machinistCourse = {
               title: 'Interpreting Documentation (2.01)',
               content: [
                 { type: 'text', text: 'Machinists work from engineering drawings, sketches, work orders, process sheets, job travellers, material specifications and, in CNC shops, CAD models. Before touching a machine, read all the documentation: what is the part, what material, how many, what tolerances and finish, and what operations are required. Missing or conflicting information is resolved by asking, not by guessing.' },
-                { type: 'image', src: '/course-images/machinist/machinist-12-engineering-drawing.png', alt: 'Annotated engineering drawing of a simple shaft showing title block, front and side views, dimensions, tolerances, surface finish symbol, a geometric tolerance frame and a general notes area, each element labelled', caption: 'Reading an engineering drawing' },
+                // { type: 'image', src: '/course-images/machinist/machinist-12-engineering-drawing.png', alt: 'Annotated engineering drawing of a simple shaft showing title block, front and side views, dimensions, tolerances, surface finish symbol, a geometric tolerance frame and a general notes area, each element labelled', caption: 'Reading an engineering drawing' },
                 {
                   type: 'table',
                   headers: ['Drawing element', 'What it tells you', 'Why it matters'],
@@ -476,7 +476,7 @@ export const machinistCourse = {
               title: 'Planning the Sequence of Operations (2.02)',
               content: [
                 { type: 'text', text: 'A plan of operations lists what is machined, in what order, on which machine and with what tools and work holding. A good sequence removes bulk material first, leaves finishing for the end, machines features that share a datum in the same setup, and keeps the number of times the part is moved to a minimum, since every re-clamping adds error.' },
-                { type: 'image', src: '/course-images/machinist/machinist-13-operation-sequence.png', alt: 'Horizontal flowchart of a machining sequence: cut material to length, face and turn, drill and mill features, heat treat, grind, deburr, inspect, each step in a box with a small icon', caption: 'Planning the sequence of operations' },
+                // { type: 'image', src: '/course-images/machinist/machinist-13-operation-sequence.png', alt: 'Horizontal flowchart of a machining sequence: cut material to length, face and turn, drill and mill features, heat treat, grind, deburr, inspect, each step in a box with a small icon', caption: 'Planning the sequence of operations' },
                 {
                   type: 'list',
                   items: [
@@ -551,7 +551,7 @@ export const machinistCourse = {
               title: 'Selecting Workpiece Material (4.01)',
               content: [
                 { type: 'text', text: 'Material choice affects strength, wear, corrosion resistance, machinability, cost and what heat treatment is possible. Machinists often select stock based on a drawing callout or a material specification, and verify that the material received matches. Material certification is provided in a material test report (MTR), which confirms the chemical and mechanical properties and the heat or lot number for traceability.' },
-                { type: 'image', src: '/course-images/machinist/machinist-14-spark-test.png', alt: 'Diagram of a bench grinder with spark streams for low carbon steel, high carbon steel, stainless steel and cast iron, each stream labelled with its colour and shape (long straw-coloured streaks, many bursting stars, short red streaks, short dull red sparks)', caption: 'Spark test patterns for common materials' },
+                // { type: 'image', src: '/course-images/machinist/machinist-14-spark-test.png', alt: 'Diagram of a bench grinder with spark streams for low carbon steel, high carbon steel, stainless steel and cast iron, each stream labelled with its colour and shape (long straw-coloured streaks, many bursting stars, short red streaks, short dull red sparks)', caption: 'Spark test patterns for common materials' },
                 {
                   type: 'table',
                   headers: ['Material family', 'Common examples', 'Machining notes'],
@@ -577,7 +577,7 @@ export const machinistCourse = {
               title: 'Hoisting, Lifting and Rigging Equipment (4.02)',
               content: [
                 { type: 'text', text: 'Machinists regularly lift heavy workpieces, vises, chucks and fixtures with overhead cranes, jib cranes, portable hoists, forklifts and lifting aids. A load that is lifted incorrectly can fall, swing or tip. Before any lift, know the weight, the centre of gravity, the rated capacity of the equipment, and the path the load will travel.' },
-                { type: 'image', src: '/course-images/machinist/machinist-15-rigging-slings.png', alt: 'Three-panel diagram of vertical, choker and basket sling hitches on a load, plus a small diagram showing how a smaller sling angle from horizontal increases sling tension, with an overhead crane hook and a shouldered eye bolt, labelled', caption: 'Sling hitches and the effect of sling angle' },
+                // { type: 'image', src: '/course-images/machinist/machinist-15-rigging-slings.png', alt: 'Three-panel diagram of vertical, choker and basket sling hitches on a load, plus a small diagram showing how a smaller sling angle from horizontal increases sling tension, with an overhead crane hook and a shouldered eye bolt, labelled', caption: 'Sling hitches and the effect of sling angle' },
                 {
                   type: 'table',
                   headers: ['Equipment', 'Use', 'Inspection and use points'],
@@ -612,7 +612,7 @@ export const machinistCourse = {
               title: 'Marking Workpieces and Quality Control (4.03 and 4.05)',
               content: [
                 { type: 'text', text: 'Identification marks keep material and finished parts traceable: part number, heat or lot number, material grade, revision and serial number. The method depends on the part. Stamps and engraving are permanent but can create stress risers on critical parts, so soft marking, laser etching, vibro-etching or tags are used when marks must not damage the part.' },
-                { type: 'image', src: '/course-images/machinist/machinist-16-marking-inspection.png', alt: 'Illustration of a workpiece being marked with a scribe on layout dye and a part identification stamp, next to a three-step inspection chain: first article, in-process check, final inspection, labelled', caption: 'Marking workpieces and inspection checkpoints' },
+                // { type: 'image', src: '/course-images/machinist/machinist-16-marking-inspection.png', alt: 'Illustration of a workpiece being marked with a scribe on layout dye and a part identification stamp, next to a three-step inspection chain: first article, in-process check, final inspection, labelled', caption: 'Marking workpieces and inspection checkpoints' },
                 { type: 'text', text: 'Quality control confirms that each part meets the drawing. It starts with checking material and drawing revisions, continues with in-process checks, and ends with final inspection. The first piece is measured and approved before running a batch. Measurements are recorded so that trends such as tool wear can be seen before parts go out of tolerance.' },
                 {
                   type: 'table',
@@ -634,7 +634,7 @@ export const machinistCourse = {
               title: 'Heat Treatment (4.04)',
               content: [
                 { type: 'text', text: 'Heat treatment is the heating and cooling of metals to change mechanical properties such as hardness, toughness and machinability. Machinists should know the main processes and what each one achieves, and when in the sequence it must happen. Heat treatment can distort parts, so allowance is left for finish grinding or machining after hardening.' },
-                { type: 'image', src: '/course-images/machinist/machinist-17-heat-treatment-cycle.png', alt: 'Temperature versus time graph showing heating, soaking, quench and tempering stages, with annealing, normalizing, hardening and tempering curves shown separately and labelled', caption: 'The heat treatment cycle for steel' },
+                // { type: 'image', src: '/course-images/machinist/machinist-17-heat-treatment-cycle.png', alt: 'Temperature versus time graph showing heating, soaking, quench and tempering stages, with annealing, normalizing, hardening and tempering curves shown separately and labelled', caption: 'The heat treatment cycle for steel' },
                 {
                   type: 'table',
                   headers: ['Process', 'What it does', 'How it is done (in general terms)'],
@@ -657,7 +657,7 @@ export const machinistCourse = {
               title: 'Deburring and Sketching Parts (4.06 and 4.07)',
               content: [
                 { type: 'text', text: 'A burr is a raised edge or small piece of material left on a part after cutting. Burrs cause cuts, prevent proper assembly, interfere with measurement and can break off in service. Deburring is part of finishing every part unless the drawing says otherwise, and it must be done without changing critical dimensions or edge breaks.' },
-                { type: 'image', src: '/course-images/machinist/machinist-18-deburring-sketch.png', alt: 'Left panel: hand deburring tool, file and scraper removing a burr from a drilled hole edge. Right panel: a freehand orthographic sketch of a stepped shaft with basic dimensions, labelled', caption: 'Deburring tools and a freehand part sketch' },
+                // { type: 'image', src: '/course-images/machinist/machinist-18-deburring-sketch.png', alt: 'Left panel: hand deburring tool, file and scraper removing a burr from a drilled hole edge. Right panel: a freehand orthographic sketch of a stepped shaft with basic dimensions, labelled', caption: 'Deburring tools and a freehand part sketch' },
                 {
                   type: 'table',
                   headers: ['Deburring method', 'Best for', 'Caution'],
@@ -703,7 +703,7 @@ export const machinistCourse = {
               title: 'Cleaning and Lubricating Machines (5.01 and 5.02)',
               content: [
                 { type: 'text', text: 'Regular care keeps machines accurate and extends their life. Chips, dirt and old coolant wear the ways and leadscrews, clog filters and cause rust. Lack of lubrication causes wear, heat and failure of bearings, gears and slideways. A good maintenance routine is built into the day: clean at the end of each shift, lubricate on schedule, and inspect for leaks, noise and unusual wear.' },
-                { type: 'image', src: '/course-images/machinist/machinist-19-lubrication-points.png', alt: 'Engine lathe with numbered lubrication points highlighted: way oil cups, gearbox sight glass, grease fittings, lead screw and tailstock, plus a lubrication chart legend', caption: 'Lubrication points on a machine tool' },
+                // { type: 'image', src: '/course-images/machinist/machinist-19-lubrication-points.png', alt: 'Engine lathe with numbered lubrication points highlighted: way oil cups, gearbox sight glass, grease fittings, lead screw and tailstock, plus a lubrication chart legend', caption: 'Lubrication points on a machine tool' },
                 {
                   type: 'table',
                   headers: ['Machine area', 'Cleaning', 'Lubrication'],
@@ -726,7 +726,7 @@ export const machinistCourse = {
               title: 'Sharpening Tooling (5.03)',
               content: [
                 { type: 'text', text: 'Dull tools raise cutting forces, heat, chatter and surface roughness, and they break more often. Sharpening restores the correct angles on twist drills, lathe tool bits, end mills and other cutters. Tool geometry is chosen for the material being cut and for the operation, and the machinist must know the names of the angles and what each one does.' },
-                { type: 'image', src: '/course-images/machinist/machinist-20-drill-point-geometry.png', alt: 'Close-up of a twist drill tip showing point angle, lip relief angle, cutting lips, chisel edge and web, with a drill point gauge checking the lips, labelled', caption: 'Drill point geometry for sharpening' },
+                // { type: 'image', src: '/course-images/machinist/machinist-20-drill-point-geometry.png', alt: 'Close-up of a twist drill tip showing point angle, lip relief angle, cutting lips, chisel edge and web, with a drill point gauge checking the lips, labelled', caption: 'Drill point geometry for sharpening' },
                 {
                   type: 'table',
                   headers: ['Tool', 'Angle or feature', 'Purpose'],
@@ -748,7 +748,7 @@ export const machinistCourse = {
               title: 'Cutting Fluids and Coolants (5.04)',
               content: [
                 { type: 'text', text: 'Cutting fluid reduces heat, reduces friction, washes chips away, extends tool life and improves surface finish. Choosing the right fluid and applying it properly depends on the material and the operation. Some materials, such as cast iron, are usually machined dry, since the chips are powdery and mix with fluid to form an abrasive paste.' },
-                { type: 'image', src: '/course-images/machinist/machinist-21-coolant-system.png', alt: 'Schematic of a machine coolant system: sump tank, pump, filter, hose and nozzle directing coolant at the cutting zone, return trough, with three fluid types (soluble oil, synthetic, straight oil) labelled', caption: 'Cutting fluid delivery and recirculation' },
+                // { type: 'image', src: '/course-images/machinist/machinist-21-coolant-system.png', alt: 'Schematic of a machine coolant system: sump tank, pump, filter, hose and nozzle directing coolant at the cutting zone, return trough, with three fluid types (soluble oil, synthetic, straight oil) labelled', caption: 'Cutting fluid delivery and recirculation' },
                 {
                   type: 'table',
                   headers: ['Type', 'Main benefit', 'Typical use', 'Notes'],
@@ -770,7 +770,7 @@ export const machinistCourse = {
               title: 'Troubleshooting Equipment (5.05)',
               content: [
                 { type: 'text', text: 'Troubleshooting starts with observing the symptom, thinking about the likely cause, checking the simplest and cheapest causes first, and testing one change at a time. Most problems come from setup, tooling or speeds and feeds before a machine fault is considered. Do not repair electrical or major mechanical problems unless authorized; report them.' },
-                { type: 'image', src: '/course-images/machinist/machinist-22-troubleshooting-chatter.png', alt: 'Decision-tree style diagram linking symptoms (chatter, taper, poor finish, tool wear) to likely causes (loose gib, worn bearings, dull tool, wrong speed), labelled', caption: 'Troubleshooting common machining faults' },
+                // { type: 'image', src: '/course-images/machinist/machinist-22-troubleshooting-chatter.png', alt: 'Decision-tree style diagram linking symptoms (chatter, taper, poor finish, tool wear) to likely causes (loose gib, worn bearings, dull tool, wrong speed), labelled', caption: 'Troubleshooting common machining faults' },
                 {
                   type: 'table',
                   headers: ['Symptom', 'Possible cause', 'Check or correction'],
@@ -794,7 +794,7 @@ export const machinistCourse = {
               title: 'Machine Alignment and Inspection Equipment (5.06 and 5.07)',
               content: [
                 { type: 'text', text: 'Machine alignment determines how accurately parts can be made. The machine is levelled and aligned when installed and checked on a schedule. Typical checks include levelling the bed with a precision level, checking spindle runout, checking tailstock alignment on a lathe, checking squareness of a mill head or table, and checking parallelism of spindle to table. Alignment is checked with a dial indicator, test bar, precision level or test cut.' },
-                { type: 'image', src: '/course-images/machinist/machinist-23-alignment-runout.png', alt: 'Dial indicator on a magnetic base measuring spindle runout on a test bar in a lathe headstock, and a second small view checking tailstock alignment, labelled', caption: 'Checking alignment and runout with a dial indicator' },
+                // { type: 'image', src: '/course-images/machinist/machinist-23-alignment-runout.png', alt: 'Dial indicator on a magnetic base measuring spindle runout on a test bar in a lathe headstock, and a second small view checking tailstock alignment, labelled', caption: 'Checking alignment and runout with a dial indicator' },
                 {
                   type: 'table',
                   headers: ['Check', 'Tool', 'What it confirms'],
@@ -851,7 +851,7 @@ export const machinistCourse = {
               title: 'Performing Layout (6.01)',
               content: [
                 { type: 'text', text: 'Benchwork is the hand work done before, between and after machine operations. It begins with layout: transferring the dimensions on a drawing to the stock so that cutting, drilling and machining start from the right place. Layout is only as accurate as the reference surface, the measuring tools and the care taken. A mistake in layout is repeated in every operation that follows, so check it twice before cutting.' },
-                { type: 'image', src: '/course-images/machinist/machinist-24-layout-on-plate.png', alt: 'Workpiece coated with layout dye on a surface plate, a height gauge scribing a line, hole centre crossings and a prick punch mark, with a combination square, labelled', caption: 'Layout on a surface plate' },
+                // { type: 'image', src: '/course-images/machinist/machinist-24-layout-on-plate.png', alt: 'Workpiece coated with layout dye on a surface plate, a height gauge scribing a line, hole centre crossings and a prick punch mark, with a combination square, labelled', caption: 'Layout on a surface plate' },
                 {
                   type: 'list',
                   items: [
@@ -887,7 +887,7 @@ export const machinistCourse = {
               title: 'Sawing Workpieces by Hand (6.02)',
               content: [
                 { type: 'text', text: 'Hand hacksawing is used for cutting small stock, trimming parts at the bench and making cuts where a power saw is not practical. A hacksaw cuts only on the forward stroke. The blade is installed with the teeth pointing away from the handle, tensioned so that it does not wander, and used with long, steady strokes at a moderate pace.' },
-                { type: 'image', src: '/course-images/machinist/machinist-25-hand-hacksaw.png', alt: 'Hacksaw frame with the blade teeth pointing forward away from the handle, blade tension wing nut, workpiece in a vise with cut near the jaws, arrow showing cutting stroke on the forward push, labelled', caption: 'Hand hacksaw blade and technique' },
+                // { type: 'image', src: '/course-images/machinist/machinist-25-hand-hacksaw.png', alt: 'Hacksaw frame with the blade teeth pointing forward away from the handle, blade tension wing nut, workpiece in a vise with cut near the jaws, arrow showing cutting stroke on the forward push, labelled', caption: 'Hand hacksaw blade and technique' },
                 {
                   type: 'table',
                   headers: ['Material or section', 'Blade pitch (teeth per inch)', 'Why'],
@@ -927,7 +927,7 @@ export const machinistCourse = {
               title: 'Filing Workpieces (6.03)',
               content: [
                 { type: 'text', text: 'Filing removes small amounts of material, shapes edges, breaks sharp corners and fits parts together. A file cuts only on the forward stroke and is lifted slightly or relieved on the return. Files are chosen by shape, by cut (the coarseness of the teeth) and by whether the teeth are single cut or double cut.' },
-                { type: 'image', src: '/course-images/machinist/machinist-26-file-types.png', alt: 'Row of file cross-sections (flat, half-round, round, square, triangular), tooth cuts (single cut, double cut, rasp) and a small view of draw filing, labelled', caption: 'File shapes, cuts and filing technique' },
+                // { type: 'image', src: '/course-images/machinist/machinist-26-file-types.png', alt: 'Row of file cross-sections (flat, half-round, round, square, triangular), tooth cuts (single cut, double cut, rasp) and a small view of draw filing, labelled', caption: 'File shapes, cuts and filing technique' },
                 {
                   type: 'table',
                   headers: ['File cut', 'Teeth', 'Use'],
@@ -985,7 +985,7 @@ export const machinistCourse = {
               title: 'Hole Making Operations (6.04)',
               content: [
                 { type: 'text', text: 'Bench hole making includes drilling with portable or bench drills, enlarging with a larger drill or reamer, and finishing the end of the hole with a countersink, counterbore or spot face. A hole that starts off position cannot be moved back, so accurate layout, centre punching and an accurate start are essential.' },
-                { type: 'image', src: '/course-images/machinist/machinist-27-hole-making-operations.png', alt: 'Cross-section diagrams side by side of a drilled hole, reamed hole, counterbore, countersink and spot face, each shown with its tool, labelled', caption: 'Hole making operations compared' },
+                // { type: 'image', src: '/course-images/machinist/machinist-27-hole-making-operations.png', alt: 'Cross-section diagrams side by side of a drilled hole, reamed hole, counterbore, countersink and spot face, each shown with its tool, labelled', caption: 'Hole making operations compared' },
                 {
                   type: 'table',
                   headers: ['Operation', 'Tool', 'Purpose'],
@@ -1020,7 +1020,7 @@ export const machinistCourse = {
               title: 'Tapping Internal Threads (6.05)',
               content: [
                 { type: 'text', text: 'Tapping cuts or forms an internal thread in a drilled hole. The hole must be drilled to the correct tap drill size, since too small a hole breaks the tap and too large a hole leaves a weak thread. Tap drill sizes come from a chart in the Machinery Handbook or from a simple rule: for a unified thread, tap drill equals the major diameter minus one divided by the number of threads per inch; for a metric thread, tap drill equals the major diameter minus the pitch. These give about a 75 percent thread.' },
-                { type: 'image', src: '/course-images/machinist/machinist-28-tap-types.png', alt: 'Three hand taps (taper, plug, bottoming) with chamfer lengths, and a cross-section of a tapped hole showing tap drill diameter, major diameter and thread depth, labelled', caption: 'Hand taps and tap drill size' },
+                // { type: 'image', src: '/course-images/machinist/machinist-28-tap-types.png', alt: 'Three hand taps (taper, plug, bottoming) with chamfer lengths, and a cross-section of a tapped hole showing tap drill diameter, major diameter and thread depth, labelled', caption: 'Hand taps and tap drill size' },
                 {
                   type: 'table',
                   headers: ['Thread size', 'Tap drill', 'Decimal size', 'Comment'],
@@ -1068,7 +1068,7 @@ export const machinistCourse = {
               title: 'Cutting External Threads with Dies (6.05)',
               content: [
                 { type: 'text', text: 'A die cuts an external thread on a rod or bolt. A round split die can be adjusted slightly for fit and is held in a die stock. A hex rethreading die is used to clean up or repair damaged threads. The stock must be chamfered at the end so that the die starts squarely, and the diameter of the rod should be close to the major diameter of the thread, no larger.' },
-                { type: 'image', src: '/course-images/machinist/machinist-29-die-threading.png', alt: 'Round split die in a die stock being turned onto a chamfered steel rod held in a vise, with an adjusting screw and lead chamfer labelled, plus an arrow showing forward turn and back-off turn', caption: 'Cutting external threads with a die' },
+                // { type: 'image', src: '/course-images/machinist/machinist-29-die-threading.png', alt: 'Round split die in a die stock being turned onto a chamfered steel rod held in a vise, with an adjusting screw and lead chamfer labelled, plus an arrow showing forward turn and back-off turn', caption: 'Cutting external threads with a die' },
                 {
                   type: 'list',
                   items: [
@@ -1098,7 +1098,7 @@ export const machinistCourse = {
               title: 'Installing Thread Inserts (6.06)',
               content: [
                 { type: 'text', text: 'A thread insert repairs a stripped or damaged hole, or strengthens threads in soft materials such as aluminum, magnesium and cast iron. The most common is the wire coil (helical) insert, which is a diamond-section stainless steel wire wound into a spring. Solid inserts, such as key-locking and thin-wall bushings, are used where more strength or a locking action is needed. In all cases, the hole is enlarged and tapped with special tools and the insert is installed with a matching installation tool.' },
-                { type: 'image', src: '/course-images/machinist/machinist-30-thread-insert-install.png', alt: 'Four-step panel: drill oversize hole, tap with insert tap, install insert with installation tool, break off the tang, each step labelled', caption: 'Installing a helical wire thread insert' },
+                // { type: 'image', src: '/course-images/machinist/machinist-30-thread-insert-install.png', alt: 'Four-step panel: drill oversize hole, tap with insert tap, install insert with installation tool, break off the tang, each step labelled', caption: 'Installing a helical wire thread insert' },
                 {
                   type: 'table',
                   headers: ['Insert type', 'Description', 'Typical use'],
@@ -1145,7 +1145,7 @@ export const machinistCourse = {
               title: 'Broaching a Workpiece (6.07)',
               content: [
                 { type: 'text', text: 'A broach is a long tool with a row of cutting teeth that increase slightly in height from the front to the back. Each tooth removes a thin layer, so the entire shape is cut in a single pass. At the bench, broaching most often means cutting a keyway or a spline in a bore using an arbor press and a keyway broach set. Broaches may also be used on a machine to cut square, hex or splined holes.' },
-                { type: 'image', src: '/course-images/machinist/machinist-31-broaching-keyway.png', alt: 'Cross-section of an arbor press pushing a keyway broach through a bushing and workpiece with a shim behind the broach, progressive tooth rise visible, labelled', caption: 'Broaching a keyway' },
+                // { type: 'image', src: '/course-images/machinist/machinist-31-broaching-keyway.png', alt: 'Cross-section of an arbor press pushing a keyway broach through a bushing and workpiece with a shim behind the broach, progressive tooth rise visible, labelled', caption: 'Broaching a keyway' },
                 {
                   type: 'table',
                   headers: ['Item', 'Purpose', 'Key point'],
@@ -1176,7 +1176,7 @@ export const machinistCourse = {
               title: 'Performing Pressing Operations (6.08)',
               content: [
                 { type: 'text', text: 'Pressing assembles or removes parts that have an interference fit, such as bearings, bushings, pins and gears pressed onto shafts or into housings. The force needed rises with the amount of interference, the length of engagement and the material. Correct alignment, support and lubrication prevent damage. Pressing is done with an arbor press, a hydraulic press or specialty tools, never with a hammer on bearings.' },
-                { type: 'image', src: '/course-images/machinist/machinist-32-arbor-press.png', alt: 'Arbor press with a bearing being pressed onto a shaft using a sleeve that contacts the inner race, with a support plate beneath, labelled with ram, sleeve, bearing and support', caption: 'Pressing a bearing onto a shaft' },
+                // { type: 'image', src: '/course-images/machinist/machinist-32-arbor-press.png', alt: 'Arbor press with a bearing being pressed onto a shaft using a sleeve that contacts the inner race, with a support plate beneath, labelled with ram, sleeve, bearing and support', caption: 'Pressing a bearing onto a shaft' },
                 {
                   type: 'table',
                   headers: ['Pressing task', 'Correct practice', 'Common error'],
@@ -1209,7 +1209,7 @@ export const machinistCourse = {
               title: 'Forming a Workpiece (6.09)',
               content: [
                 { type: 'text', text: 'Forming changes the shape of a workpiece without removing material. At the bench, this usually means bending bar, sheet, strip or tube using a vise, a bending brake, a press or a bending fixture. When metal is bent, the outside stretches and the inside compresses. The neutral axis, which neither stretches nor compresses, lies part way through the thickness, and this is used to calculate the length of material needed for a bend.' },
-                { type: 'image', src: '/course-images/machinist/machinist-33-sheet-bending.png', alt: 'Press brake bending a sheet metal strip, with a diagram showing bend radius, bend allowance, neutral axis and springback, labelled', caption: 'Forming and bending sheet metal' },
+                // { type: 'image', src: '/course-images/machinist/machinist-33-sheet-bending.png', alt: 'Press brake bending a sheet metal strip, with a diagram showing bend radius, bend allowance, neutral axis and springback, labelled', caption: 'Forming and bending sheet metal' },
                 { type: 'text', text: 'Bend allowance is the length of the neutral axis through the bend. It is calculated as the bend angle in degrees times pi divided by 180, times the sum of the inside radius and the K-factor times the thickness. The K-factor is typically between 0.33 and 0.5 depending on the material and the radius, with 0.4 a common value for general work. The flat length of a part equals the sum of the straight legs plus the bend allowance for each bend.' },
                 {
                   type: 'table',
@@ -1240,7 +1240,7 @@ export const machinistCourse = {
               title: 'Finishing the Workpiece (6.10)',
               content: [
                 { type: 'text', text: 'Finishing is the last stage of benchwork and gives the part the surface condition required by the drawing. It includes removing burrs, smoothing machine marks, polishing, applying a coating or protective film and marking. Surface finish is specified by roughness average (Ra) in micrometres or microinches, and a finishing method is chosen to reach that value without changing size or shape.' },
-                { type: 'image', src: '/course-images/machinist/machinist-34-surface-finishing.png', alt: 'Four small panels: abrasive cloth polishing a shaft, hand stoning, lapping plate, burnishing roller, plus a surface roughness scale from rough to mirror, labelled', caption: 'Surface finishing methods' },
+                // { type: 'image', src: '/course-images/machinist/machinist-34-surface-finishing.png', alt: 'Four small panels: abrasive cloth polishing a shaft, hand stoning, lapping plate, burnishing roller, plus a surface roughness scale from rough to mirror, labelled', caption: 'Surface finishing methods' },
                 {
                   type: 'table',
                   headers: ['Finishing method', 'Result', 'Notes'],
@@ -1278,7 +1278,7 @@ export const machinistCourse = {
               title: 'Disassembling Components (7.01)',
               content: [
                 { type: 'text', text: 'Refurbishing restores worn or damaged machinery to working condition. It starts with careful disassembly. The aim is to take the assembly apart without causing more damage, to keep the parts organized, and to learn why the component failed. Before any part is loosened, know how the assembly goes together and record the condition in which it arrived.' },
-                { type: 'image', src: '/course-images/machinist/machinist-35-exploded-view.png', alt: 'Exploded view of a simple gearbox or pump with housing, cover, shaft, gear, bearings, seal and fasteners, numbered in disassembly order, with a magnetic parts tray, labelled', caption: 'Disassembly sequence and exploded view' },
+                // { type: 'image', src: '/course-images/machinist/machinist-35-exploded-view.png', alt: 'Exploded view of a simple gearbox or pump with housing, cover, shaft, gear, bearings, seal and fasteners, numbered in disassembly order, with a magnetic parts tray, labelled', caption: 'Disassembly sequence and exploded view' },
                 {
                   type: 'list',
                   items: [
@@ -1312,7 +1312,7 @@ export const machinistCourse = {
               title: 'Analyzing Components (7.02)',
               content: [
                 { type: 'text', text: 'Analysis decides whether each part can be reused, repaired or must be replaced, and finds the cause of the failure so that it does not repeat. Parts are cleaned, inspected visually, and measured against the drawing or the manufacturer limits. A repair is worthwhile only if the cost and risk are lower than a replacement and the part will meet specification afterward.' },
-                { type: 'image', src: '/course-images/machinist/machinist-36-wear-patterns.png', alt: 'Grid of close-up illustrations of component damage: pitted gear tooth, scored shaft, spalled bearing race, fatigue crack, corrosion, each labelled with its name', caption: 'Recognizing wear and failure patterns' },
+                // { type: 'image', src: '/course-images/machinist/machinist-36-wear-patterns.png', alt: 'Grid of close-up illustrations of component damage: pitted gear tooth, scored shaft, spalled bearing race, fatigue crack, corrosion, each labelled with its name', caption: 'Recognizing wear and failure patterns' },
                 {
                   type: 'table',
                   headers: ['Failure mode', 'What it looks like', 'Common cause'],
@@ -1349,7 +1349,7 @@ export const machinistCourse = {
               title: 'Assembling Components (7.03)',
               content: [
                 { type: 'text', text: 'Reassembly follows the reverse of disassembly, but it demands more care. Every part must be clean, undamaged and in the correct position. Fits, clearances, lubrication, torque and sequence all affect how long the component will last. The goal is to return the assembly to the specified condition and record the results.' },
-                { type: 'image', src: '/course-images/machinist/machinist-37-assembly-torque-sequence.png', alt: 'Circular flange with bolts numbered in a star tightening pattern, next to a torque wrench and a bearing being seated with a sleeve, labelled', caption: 'Assembly practice and bolt tightening sequence' },
+                // { type: 'image', src: '/course-images/machinist/machinist-37-assembly-torque-sequence.png', alt: 'Circular flange with bolts numbered in a star tightening pattern, next to a torque wrench and a bearing being seated with a sleeve, labelled', caption: 'Assembly practice and bolt tightening sequence' },
                 {
                   type: 'list',
                   items: [
@@ -1409,7 +1409,7 @@ export const machinistCourse = {
               title: 'Selecting Power Saw Types (8.01)',
               content: [
                 { type: 'text', text: 'Power saws cut stock to length, cut off sections and rough out shapes before further machining. A saw is a machine that cuts material using a multi-tooth blade. The right saw depends on the size and shape of the stock, the material, the accuracy and finish needed, and the number of parts. Choosing the right saw saves time and material, and reduces the amount of finish machining needed afterward.' },
-                { type: 'image', src: '/course-images/machinist/machinist-38-power-saw-types.png', alt: 'Four-panel illustration of a vertical band saw, horizontal band saw, cold saw and abrasive cut-off saw, each labelled and showing blade type', caption: 'Types of power saws' },
+                // { type: 'image', src: '/course-images/machinist/machinist-38-power-saw-types.png', alt: 'Four-panel illustration of a vertical band saw, horizontal band saw, cold saw and abrasive cut-off saw, each labelled and showing blade type', caption: 'Types of power saws' },
                 {
                   type: 'table',
                   headers: ['Saw type', 'How it cuts', 'Best used for', 'Limits'],
@@ -1431,7 +1431,7 @@ export const machinistCourse = {
               title: 'Selecting Saw Blades (8.02)',
               content: [
                 { type: 'text', text: 'A blade is chosen for its material, tooth form, pitch (teeth per inch), set, width and thickness. The blade must suit the workpiece material and the size of the cut. A blade that is too coarse strips teeth on thin sections, and a blade that is too fine clogs with chips and cuts slowly on solid material.' },
-                { type: 'image', src: '/course-images/machinist/machinist-39-saw-blade-anatomy.png', alt: 'Enlarged band saw blade segment showing tooth, gullet, set, pitch and kerf, plus tooth forms (raker, wavy, straight) and variable pitch, labelled', caption: 'Saw blade anatomy and tooth forms' },
+                // { type: 'image', src: '/course-images/machinist/machinist-39-saw-blade-anatomy.png', alt: 'Enlarged band saw blade segment showing tooth, gullet, set, pitch and kerf, plus tooth forms (raker, wavy, straight) and variable pitch, labelled', caption: 'Saw blade anatomy and tooth forms' },
                 {
                   type: 'table',
                   headers: ['Blade feature', 'Choices', 'Selection guide'],
@@ -1462,7 +1462,7 @@ export const machinistCourse = {
               title: 'Installing Saw Blades (8.03)',
               content: [
                 { type: 'text', text: 'A correctly installed blade is tensioned properly, tracks on the wheels, and runs in properly set guides. An incorrect installation causes poor cuts, early blade wear and sometimes a broken blade. Blade changes require the saw to be stopped, locked out and the guards opened.' },
-                { type: 'image', src: '/course-images/machinist/machinist-40-band-saw-blade-change.png', alt: 'Band saw with wheels, blade guides, blade tension handle and tracking adjustment shown, blade being threaded through guides with teeth pointing toward the cut, labelled', caption: 'Installing a band saw blade' },
+                // { type: 'image', src: '/course-images/machinist/machinist-40-band-saw-blade-change.png', alt: 'Band saw with wheels, blade guides, blade tension handle and tracking adjustment shown, blade being threaded through guides with teeth pointing toward the cut, labelled', caption: 'Installing a band saw blade' },
                 {
                   type: 'list',
                   items: [
@@ -1501,7 +1501,7 @@ export const machinistCourse = {
               title: 'Selecting Power Saw Speeds and Feeds (8.04)',
               content: [
                 { type: 'text', text: 'Blade speed is how fast the teeth move through the material, measured in surface feet per minute (SFPM) or metres per minute. Feed is how fast the blade advances into the work, controlled by the feed rate or the weight on the head. Speed and feed must be balanced: too much speed with too little feed rubs and work hardens the material, and too much feed with too little speed overloads the teeth and wanders the cut.' },
-                { type: 'image', src: '/course-images/machinist/machinist-41-saw-speed-feed.png', alt: 'Chart graphic of blade speed versus material (aluminum high, mild steel medium, stainless low), and a diagram showing at least three teeth in contact with the workpiece, labelled', caption: 'Speed and feed selection for sawing' },
+                // { type: 'image', src: '/course-images/machinist/machinist-41-saw-speed-feed.png', alt: 'Chart graphic of blade speed versus material (aluminum high, mild steel medium, stainless low), and a diagram showing at least three teeth in contact with the workpiece, labelled', caption: 'Speed and feed selection for sawing' },
                 { type: 'text', text: 'Band speed is the blade travel in feet per minute. It is calculated as pi times the wheel diameter in inches times the wheel speed in revolutions per minute, divided by 12. For example, a 14 inch wheel turning at 90 revolutions per minute gives 3.1416 times 14 times 90 divided by 12, which is about 330 feet per minute.' },
                 {
                   type: 'table',
@@ -1535,7 +1535,7 @@ export const machinistCourse = {
               title: 'Making Power Saw Adjustments (8.05)',
               content: [
                 { type: 'text', text: 'Adjustments set the saw for the work and keep the cut accurate. Most can be made quickly on the saw, but they must be made with the machine stopped. A saw that is out of adjustment gives crooked cuts, tapered cuts, short blade life and an unsafe machine.' },
-                { type: 'image', src: '/course-images/machinist/machinist-42-saw-adjustments.png', alt: 'Close-up of a band saw blade guide assembly with guide spacing, back-up roller, blade tension gauge and wheel tracking adjustment, labelled', caption: 'Band saw adjustments' },
+                // { type: 'image', src: '/course-images/machinist/machinist-42-saw-adjustments.png', alt: 'Close-up of a band saw blade guide assembly with guide spacing, back-up roller, blade tension gauge and wheel tracking adjustment, labelled', caption: 'Band saw adjustments' },
                 {
                   type: 'table',
                   headers: ['Adjustment', 'What it controls', 'Notes'],
@@ -1571,7 +1571,7 @@ export const machinistCourse = {
               title: 'Setting Up the Workpiece on the Power Saw (8.06)',
               content: [
                 { type: 'text', text: 'The workpiece must be held rigidly and supported on both sides of the cut. A loose part can shift, pinch the blade, strip teeth or be thrown. Setup includes allowing for the blade kerf and for the material that will be removed later when the part is faced or finished to size.' },
-                { type: 'image', src: '/course-images/machinist/machinist-43-saw-workpiece-setup.png', alt: 'Horizontal band saw with round bar clamped in a vise, a length stop, outboard support stand and blade descending, labelled', caption: 'Setting up the workpiece on a horizontal band saw' },
+                // { type: 'image', src: '/course-images/machinist/machinist-43-saw-workpiece-setup.png', alt: 'Horizontal band saw with round bar clamped in a vise, a length stop, outboard support stand and blade descending, labelled', caption: 'Setting up the workpiece on a horizontal band saw' },
                 {
                   type: 'list',
                   items: [
@@ -1619,7 +1619,7 @@ export const machinistCourse = {
               title: 'Sawing Straight and Angle Cuts (9.01)',
               content: [
                 { type: 'text', text: 'Straight and angle cuts are the most common saw operations. A good cut is square or at the correct angle, on the correct line, with a finish that needs only light machining. Accuracy comes from a good setup, a sharp blade of the right pitch, steady feed and correct speed.' },
-                { type: 'image', src: '/course-images/machinist/machinist-44-angle-cuts.png', alt: 'Top view of a horizontal band saw head swivelled to a mitre angle cutting flat bar, plus a vertical band saw following a scribed line, labelled', caption: 'Straight and angle cuts' },
+                // { type: 'image', src: '/course-images/machinist/machinist-44-angle-cuts.png', alt: 'Top view of a horizontal band saw head swivelled to a mitre angle cutting flat bar, plus a vertical band saw following a scribed line, labelled', caption: 'Straight and angle cuts' },
                 {
                   type: 'list',
                   items: [
@@ -1653,7 +1653,7 @@ export const machinistCourse = {
               title: 'Cutting Irregular Shapes (9.02)',
               content: [
                 { type: 'text', text: 'Irregular shapes, curves and internal cut-outs are cut on a vertical band saw (a contour saw). The operator guides the work into the blade by hand, following a scribed layout line, while the blade runs vertically through a flat table. The blade width limits how tight a curve can be cut: a narrow blade turns tighter than a wide blade.' },
-                { type: 'image', src: '/course-images/machinist/machinist-45-contour-sawing.png', alt: 'Vertical band saw cutting a curved profile in plate, showing relief cuts and a radius chart for blade width versus minimum radius, labelled', caption: 'Cutting irregular shapes with a band saw' },
+                // { type: 'image', src: '/course-images/machinist/machinist-45-contour-sawing.png', alt: 'Vertical band saw cutting a curved profile in plate, showing relief cuts and a radius chart for blade width versus minimum radius, labelled', caption: 'Cutting irregular shapes with a band saw' },
                 {
                   type: 'list',
                   items: [
@@ -1686,7 +1686,7 @@ export const machinistCourse = {
               title: 'Safe Operation and Finishing the Cut',
               content: [
                 { type: 'text', text: 'Power saws are involved in cuts, struck-by and entanglement injuries. Most can be avoided with a stable setup, correct guards, and good habits. After the cut, parts are deburred, since a saw leaves sharp burrs and hot edges.' },
-                { type: 'image', src: '/course-images/machinist/machinist-46-band-saw-safety.png', alt: 'Vertical band saw with guard set just above the workpiece, hands kept clear of the blade line, a push stick, and a danger zone marked in red, labelled', caption: 'Safe band saw operation' },
+                // { type: 'image', src: '/course-images/machinist/machinist-46-band-saw-safety.png', alt: 'Vertical band saw with guard set just above the workpiece, hands kept clear of the blade line, a push stick, and a danger zone marked in red, labelled', caption: 'Safe band saw operation' },
                 {
                   type: 'table',
                   headers: ['Hazard', 'Typical cause', 'Control'],
@@ -1734,7 +1734,7 @@ export const machinistCourse = {
               title: 'Selecting Drill Press Types (10.01)',
               content: [
                 { type: 'text', text: 'A drill press is a machine used to produce holes in workpieces. Reaming, tapping, spot facing and countersinking can also be performed on drill presses. The tool rotates and is fed straight into the stationary workpiece, which is held on the table. The machine is chosen by the size of the work, the size of the hole, the accuracy needed and the number of holes.' },
-                { type: 'image', src: '/course-images/machinist/machinist-47-drill-press-types.png', alt: 'Line-up of a bench drill press, floor drill press, radial arm drill and gang drill, each labelled with its main feature', caption: 'Types of drill presses' },
+                // { type: 'image', src: '/course-images/machinist/machinist-47-drill-press-types.png', alt: 'Line-up of a bench drill press, floor drill press, radial arm drill and gang drill, each labelled with its main feature', caption: 'Types of drill presses' },
                 {
                   type: 'table',
                   headers: ['Drill press type', 'Description', 'Typical use'],
@@ -1769,7 +1769,7 @@ export const machinistCourse = {
               title: 'Planning the Drilling Operation (10.02)',
               content: [
                 { type: 'text', text: 'Planning decides the sequence of operations, the tools needed, how the work will be held, and how the hole will be checked. A good plan reduces setup time, avoids scrapped parts and leads to a safe operation. Read the drawing for the hole size, tolerance, depth, location, surface finish and any chamfer, thread or counterbore.' },
-                { type: 'image', src: '/course-images/machinist/machinist-48-drilling-sequence.png', alt: 'Cross-section sequence: centre drill, pilot drill, then final size drill for a large hole, with depth stop and workpiece clamped, labelled', caption: 'Planning a drilling operation' },
+                // { type: 'image', src: '/course-images/machinist/machinist-48-drilling-sequence.png', alt: 'Cross-section sequence: centre drill, pilot drill, then final size drill for a large hole, with depth stop and workpiece clamped, labelled', caption: 'Planning a drilling operation' },
                 {
                   type: 'list',
                   items: [
@@ -1804,7 +1804,7 @@ export const machinistCourse = {
               title: 'Selecting Drill Press Speeds and Feeds (10.03)',
               content: [
                 { type: 'text', text: 'Spindle speed is set in revolutions per minute (RPM) and depends on the drill diameter and the cutting speed that suits the material. Feed is how far the drill advances per revolution of the spindle. If the speed is too high the drill overheats and dulls, and if the feed is too heavy the drill can break or the hole oversize. As the drill diameter increases, the RPM must go down to keep the same cutting speed at the drill edge.' },
-                { type: 'image', src: '/course-images/machinist/machinist-49-drill-speed-chart.png', alt: 'Table-style graphic of cutting speed versus material with the RPM formula and a worked example for a drill, plus a small graphic showing larger drills run slower, labelled', caption: 'Drill speed and feed relationships' },
+                // { type: 'image', src: '/course-images/machinist/machinist-49-drill-speed-chart.png', alt: 'Table-style graphic of cutting speed versus material with the RPM formula and a worked example for a drill, plus a small graphic showing larger drills run slower, labelled', caption: 'Drill speed and feed relationships' },
                 { type: 'text', text: 'The formula for spindle speed in inch units is RPM equals cutting speed in feet per minute times 12, divided by pi times the diameter in inches. This is about 3.82 times the cutting speed divided by the diameter. In metric units, RPM equals cutting speed in metres per minute times 1000, divided by pi times the diameter in millimetres.' },
                 {
                   type: 'table',
@@ -1869,7 +1869,7 @@ export const machinistCourse = {
               title: 'Jigs, Fixtures and Work Holding Devices (10.04)',
               content: [
                 { type: 'text', text: 'The work must be held firmly against the torque of the drill. When a drill grabs, a loose workpiece spins with the drill and can cause serious injury and ruin the part. The work holding device must resist the rotation, support the part against the thrust, and locate the part accurately under the spindle.' },
-                { type: 'image', src: '/course-images/machinist/machinist-50-drill-jig.png', alt: 'Drill jig with a hardened drill bushing guiding a drill into a workpiece, beside a vise and a T-bolt clamp setup on a drill press table, labelled', caption: 'Drill jig and work holding on a drill press' },
+                // { type: 'image', src: '/course-images/machinist/machinist-50-drill-jig.png', alt: 'Drill jig with a hardened drill bushing guiding a drill into a workpiece, beside a vise and a T-bolt clamp setup on a drill press table, labelled', caption: 'Drill jig and work holding on a drill press' },
                 {
                   type: 'table',
                   headers: ['Work holding device', 'Use', 'Key point'],
@@ -1903,7 +1903,7 @@ export const machinistCourse = {
               title: 'Setting Up Tooling for Drill Presses (10.05)',
               content: [
                 { type: 'text', text: 'The tool must be held on centre, secure and running true. A drill that runs out makes an oversize and out-of-round hole and breaks easily. Tool holders connect the cutting tool to the spindle through a taper, a chuck or a collet. The most common systems are the Jacobs taper, used for drill chucks, and the Morse taper, which holds tools by friction in the spindle.' },
-                { type: 'image', src: '/course-images/machinist/machinist-51-drill-tooling.png', alt: 'Drill chuck, Morse taper sleeve, drift, taper shank and collet shown separately and assembled into a spindle, labelled', caption: 'Drill press tooling and tapers' },
+                // { type: 'image', src: '/course-images/machinist/machinist-51-drill-tooling.png', alt: 'Drill chuck, Morse taper sleeve, drift, taper shank and collet shown separately and assembled into a spindle, labelled', caption: 'Drill press tooling and tapers' },
                 {
                   type: 'table',
                   headers: ['Tool holder', 'Description', 'Notes'],
@@ -1966,7 +1966,7 @@ export const machinistCourse = {
               title: 'Drilling Holes Using a Drill Press (11.01)',
               content: [
                 { type: 'text', text: 'Drilling is the basic operation on the drill press. A twist drill has two cutting lips at the point, a chisel edge at the centre, flutes that carry the chips out, and a web that gives the drill its strength. The cutting lips cut the metal, while the chisel edge does not cut and pushes the metal aside, which is why a drill needs a large thrust unless the web is thinned or a pilot hole is used.' },
-                { type: 'image', src: '/course-images/machinist/machinist-52-drilling-holes.png', alt: 'Workpiece clamped on a backing board on a drill press table, centre punch mark, drill entering, chip clearing with peck motion arrows, labelled', caption: 'Drilling a hole on a drill press' },
+                // { type: 'image', src: '/course-images/machinist/machinist-52-drilling-holes.png', alt: 'Workpiece clamped on a backing board on a drill press table, centre punch mark, drill entering, chip clearing with peck motion arrows, labelled', caption: 'Drilling a hole on a drill press' },
                 {
                   type: 'table',
                   headers: ['Drill part', 'Function'],
@@ -2013,7 +2013,7 @@ export const machinistCourse = {
               title: 'Countersinks, Counterbores, Chamfers and Spot Faces (11.02)',
               content: [
                 { type: 'text', text: 'These operations shape the end of a hole. Because the cutting tool has large cutting edges in contact with the work, chatter is a common problem. Reduce the speed to about one half or one third of the drilling speed for the same material, use light and steady feed, a rigid setup and cutting fluid.' },
-                { type: 'image', src: '/course-images/machinist/machinist-53-countersink-counterbore.png', alt: 'Cross-section views showing a counterbore holding a socket head cap screw, a countersink holding a flat head screw, a spot face and a chamfer, labelled', caption: 'Countersink, counterbore, spot face and chamfer' },
+                // { type: 'image', src: '/course-images/machinist/machinist-53-countersink-counterbore.png', alt: 'Cross-section views showing a counterbore holding a socket head cap screw, a countersink holding a flat head screw, a spot face and a chamfer, labelled', caption: 'Countersink, counterbore, spot face and chamfer' },
                 {
                   type: 'table',
                   headers: ['Operation', 'Tool', 'Purpose', 'Setup point'],
@@ -2033,7 +2033,7 @@ export const machinistCourse = {
               title: 'Tapping Using a Drill Press (11.03)',
               content: [
                 { type: 'text', text: 'A drill press helps to start a tap straight and square to the surface. Tapping is done by hand, using the spindle to align the tap, or with a tapping attachment that reverses the tap automatically. The hole must be drilled to the correct tap drill size and chamfered first, and the correct cutting fluid used for the material.' },
-                { type: 'image', src: '/course-images/machinist/machinist-54-tapping-on-drill-press.png', alt: 'Drill press with a tap held in a chuck and being turned by hand for alignment, tapping fluid applied, workpiece clamped, labelled', caption: 'Tapping with a drill press' },
+                // { type: 'image', src: '/course-images/machinist/machinist-54-tapping-on-drill-press.png', alt: 'Drill press with a tap held in a chuck and being turned by hand for alignment, tapping fluid applied, workpiece clamped, labelled', caption: 'Tapping with a drill press' },
                 {
                   type: 'list',
                   items: [
@@ -2064,7 +2064,7 @@ export const machinistCourse = {
               title: 'Finishing Holes Using a Drill Press (11.04)',
               content: [
                 { type: 'text', text: 'A drilled hole is rarely accurate enough for a close fit. Reaming, boring, and burnishing or honing finish the hole to size, round it and improve the surface finish. For a reamed hole, drill slightly undersize, then ream at a slower speed with a heavier feed than drilling. The reamer follows the existing hole, so it improves size and finish but does not correct position.' },
-                { type: 'image', src: '/course-images/machinist/machinist-55-reaming-holes.png', alt: 'Cross-section of a reamer finishing a drilled hole with a small stock allowance, showing the drilled hole slightly undersize, reamer flutes and lead, labelled', caption: 'Finishing holes by reaming' },
+                // { type: 'image', src: '/course-images/machinist/machinist-55-reaming-holes.png', alt: 'Cross-section of a reamer finishing a drilled hole with a small stock allowance, showing the drilled hole slightly undersize, reamer flutes and lead, labelled', caption: 'Finishing holes by reaming' },
                 {
                   type: 'table',
                   headers: ['Finishing operation', 'Tool', 'Setup and speed'],
@@ -2120,7 +2120,7 @@ export const machinistCourse = {
               title: 'Selecting Conventional Lathe Types (12.01)',
               content: [
                 { type: 'text', text: 'A lathe is a machine that holds and rotates the workpiece. A cutting tool is moved on ways to cut cylindrical, tapered or threaded features on a workpiece. Conventional lathes are manually controlled machines: the operator moves the carriage and cross slide by hand or by power feed, and sets speeds and feeds with levers and dials. The right lathe depends on the size and weight of the workpiece, the accuracy required and the operations needed.' },
-                { type: 'image', src: '/course-images/machinist/machinist-56-lathe-types.png', alt: 'Line-up of an engine lathe, tool room lathe, bench lathe, turret lathe and gap bed lathe, each labelled with a short feature note', caption: 'Types of conventional lathes' },
+                // { type: 'image', src: '/course-images/machinist/machinist-56-lathe-types.png', alt: 'Line-up of an engine lathe, tool room lathe, bench lathe, turret lathe and gap bed lathe, each labelled with a short feature note', caption: 'Types of conventional lathes' },
                 {
                   type: 'table',
                   headers: ['Lathe type', 'Description', 'Typical use'],
@@ -2154,7 +2154,7 @@ export const machinistCourse = {
               title: 'Parts and Controls of the Engine Lathe',
               content: [
                 { type: 'text', text: 'Knowing the parts and controls is the base for every lathe question. The headstock holds the spindle and the speed change gears. The carriage carries the tool along the bed and across the work. The tailstock supports the other end of long work and holds drills and centres. The gearbox and leadscrew control the feed and the thread pitch.' },
-                { type: 'image', src: '/course-images/machinist/machinist-57-engine-lathe-parts.png', alt: 'Labelled diagram of an engine lathe identifying headstock, spindle, chuck, bed and ways, carriage, apron, cross slide, compound rest, tool post, tailstock, lead screw and feed rod', caption: 'Parts of an engine lathe' },
+                // { type: 'image', src: '/course-images/machinist/machinist-57-engine-lathe-parts.png', alt: 'Labelled diagram of an engine lathe identifying headstock, spindle, chuck, bed and ways, carriage, apron, cross slide, compound rest, tool post, tailstock, lead screw and feed rod', caption: 'Parts of an engine lathe' },
                 {
                   type: 'table',
                   headers: ['Part', 'Function', 'Notes'],
@@ -2183,7 +2183,7 @@ export const machinistCourse = {
               title: 'Planning the Operation of Conventional Lathes (12.02)',
               content: [
                 { type: 'text', text: 'A plan lists the operations in order, the tools, the speeds and feeds, how the work will be held, and how each feature will be measured. A good plan minimizes the number of setups and holds the reference surfaces so that the finished features are concentric and square. Read the drawing for the size, tolerance, finish, material and quantity before beginning.' },
-                { type: 'image', src: '/course-images/machinist/machinist-58-lathe-planning.png', alt: 'Side view comparing a workpiece held in a chuck, supported by a live centre and held between centres, with a note about length to diameter ratio, labelled', caption: 'Planning a lathe operation' },
+                // { type: 'image', src: '/course-images/machinist/machinist-58-lathe-planning.png', alt: 'Side view comparing a workpiece held in a chuck, supported by a live centre and held between centres, with a note about length to diameter ratio, labelled', caption: 'Planning a lathe operation' },
                 {
                   type: 'list',
                   items: [
@@ -2233,7 +2233,7 @@ export const machinistCourse = {
               title: 'Setting Up Work Holding Devices (12.03)',
               content: [
                 { type: 'text', text: 'The work holding device must grip firmly, locate the part accurately and avoid damaging the finish. It must also be mounted on the spindle correctly and be safe to use. A worn or poorly mounted chuck is a common cause of taper and runout.' },
-                { type: 'image', src: '/course-images/machinist/machinist-59-lathe-work-holding.png', alt: 'Panels showing a three-jaw chuck, four-jaw chuck, collet chuck, faceplate and work held between centres with a lathe dog, each labelled', caption: 'Lathe work holding devices' },
+                // { type: 'image', src: '/course-images/machinist/machinist-59-lathe-work-holding.png', alt: 'Panels showing a three-jaw chuck, four-jaw chuck, collet chuck, faceplate and work held between centres with a lathe dog, each labelled', caption: 'Lathe work holding devices' },
                 {
                   type: 'table',
                   headers: ['Device', 'Description', 'Best used for', 'Key point'],
@@ -2270,7 +2270,7 @@ export const machinistCourse = {
               title: 'Cutting Tools and Tool Holders (12.04)',
               content: [
                 { type: 'text', text: 'Lathe tools are either solid HSS tool bits that the machinist grinds to shape, or carbide inserts held in a holder. Both need a correct geometry for the material and the operation, and both must be set at the centre height and secured with minimal overhang.' },
-                { type: 'image', src: '/course-images/machinist/machinist-60-lathe-tool-geometry.png', alt: 'Close-up of a single-point lathe tool showing back rake, side rake, side relief, end relief, nose radius and cutting edge, plus an indexable insert in a holder, labelled', caption: 'Lathe cutting tool geometry' },
+                // { type: 'image', src: '/course-images/machinist/machinist-60-lathe-tool-geometry.png', alt: 'Close-up of a single-point lathe tool showing back rake, side rake, side relief, end relief, nose radius and cutting edge, plus an indexable insert in a holder, labelled', caption: 'Lathe cutting tool geometry' },
                 {
                   type: 'table',
                   headers: ['Tool angle', 'What it does', 'Effect of too much or too little'],
@@ -2340,7 +2340,7 @@ export const machinistCourse = {
               title: 'Setting Up Conventional Lathe Accessories (12.05)',
               content: [
                 { type: 'text', text: 'Accessories extend the capabilities of the lathe. They must be correctly mounted, adjusted and used safely. A badly set up accessory can damage the work, the accessory or the machine, or cause injury.' },
-                { type: 'image', src: '/course-images/machinist/machinist-61-lathe-accessories.png', alt: 'Steady rest, follow rest, live centre, mandrel and tailstock chuck shown mounted on or near a lathe, each labelled', caption: 'Lathe accessories' },
+                // { type: 'image', src: '/course-images/machinist/machinist-61-lathe-accessories.png', alt: 'Steady rest, follow rest, live centre, mandrel and tailstock chuck shown mounted on or near a lathe, each labelled', caption: 'Lathe accessories' },
                 {
                   type: 'table',
                   headers: ['Accessory', 'Purpose', 'Setup point'],
@@ -2383,7 +2383,7 @@ export const machinistCourse = {
               title: 'Setting Up the Workpiece on a Conventional Lathe (12.06)',
               content: [
                 { type: 'text', text: 'The way the work is mounted decides how accurate the finished part will be. A workpiece must run true, be held firmly and be supported against the cutting forces. The three main setups are chucking, mounting between centres and mounting on a faceplate or mandrel.' },
-                { type: 'image', src: '/course-images/machinist/machinist-62-lathe-setup.png', alt: 'Dial indicator touching a workpiece held in a four-jaw chuck to true it, and a lathe tool set at centre height against the tailstock centre, labelled', caption: 'Setting up the workpiece on a lathe' },
+                // { type: 'image', src: '/course-images/machinist/machinist-62-lathe-setup.png', alt: 'Dial indicator touching a workpiece held in a four-jaw chuck to true it, and a lathe tool set at centre height against the tailstock centre, labelled', caption: 'Setting up the workpiece on a lathe' },
                 {
                   type: 'list',
                   items: [
@@ -2424,7 +2424,7 @@ export const machinistCourse = {
               title: 'Selecting Conventional Lathe Speeds and Feeds (12.07)',
               content: [
                 { type: 'text', text: 'Spindle speed is set in revolutions per minute (RPM) and is chosen from the cutting speed for the material and tool, and the diameter of the work. Feed on a lathe is the distance the tool moves along or across the work for each revolution of the spindle, in inches or millimetres per revolution. Depth of cut is the amount of material removed on each pass, measured as the radial depth.' },
-                { type: 'image', src: '/course-images/machinist/machinist-63-lathe-speeds-feeds.png', alt: 'Diagram of a rotating workpiece with labels for cutting speed, RPM, feed per revolution and depth of cut, and the RPM formula with a worked example, labelled', caption: 'Lathe speeds and feeds' },
+                // { type: 'image', src: '/course-images/machinist/machinist-63-lathe-speeds-feeds.png', alt: 'Diagram of a rotating workpiece with labels for cutting speed, RPM, feed per revolution and depth of cut, and the RPM formula with a worked example, labelled', caption: 'Lathe speeds and feeds' },
                 { type: 'text', text: 'The RPM formula for inch units is RPM equals cutting speed in feet per minute times 12, divided by pi times the work diameter in inches. This is about 3.82 times cutting speed divided by diameter. For metric units, RPM equals cutting speed in metres per minute times 1000, divided by pi times the diameter in millimetres. Feed rate in inches per minute equals feed per revolution times RPM. Time to cut equals the length of cut divided by the feed rate.' },
                 {
                   type: 'table',
@@ -2491,7 +2491,7 @@ export const machinistCourse = {
               title: 'Facing Surfaces Using a Conventional Lathe (13.01)',
               content: [
                 { type: 'text', text: 'Facing machines a flat surface at right angles to the axis of the work. It is the first operation on most parts: it squares the end, sets the overall length and creates a clean reference face. The tool feeds across the end of the work with the cross slide, from the outside toward the centre or from the centre outward.' },
-                { type: 'image', src: '/course-images/machinist/machinist-64-facing-operation.png', alt: 'Top view of a lathe tool facing the end of a bar, showing feed direction from outside to centre, tool at centre height and the finished face, labelled', caption: 'Facing on a lathe' },
+                // { type: 'image', src: '/course-images/machinist/machinist-64-facing-operation.png', alt: 'Top view of a lathe tool facing the end of a bar, showing feed direction from outside to centre, tool at centre height and the finished face, labelled', caption: 'Facing on a lathe' },
                 {
                   type: 'list',
                   items: [
@@ -2523,7 +2523,7 @@ export const machinistCourse = {
               title: 'Turning External Surfaces (13.02)',
               content: [
                 { type: 'text', text: 'Turning reduces the outside diameter of the work as the tool feeds along the axis. Roughing removes most of the stock with heavy cuts and fast feed. Finishing takes one or two light cuts to bring the diameter to size and give the required surface finish. A trial cut is made and measured before the final cut.' },
-                { type: 'image', src: '/course-images/machinist/machinist-65-turning-operation.png', alt: 'Lathe tool turning a diameter with roughing pass, finishing pass, shoulder and depth of cut shown, with a micrometer measuring the result, labelled', caption: 'Turning external surfaces' },
+                // { type: 'image', src: '/course-images/machinist/machinist-65-turning-operation.png', alt: 'Lathe tool turning a diameter with roughing pass, finishing pass, shoulder and depth of cut shown, with a micrometer measuring the result, labelled', caption: 'Turning external surfaces' },
                 {
                   type: 'list',
                   items: [
@@ -2565,7 +2565,7 @@ export const machinistCourse = {
               title: 'Drilling, Boring and Reaming on a Lathe (13.03, 13.04 and 13.05)',
               content: [
                 { type: 'text', text: 'Internal diameters are produced by drilling, boring and reaming. Drilling in the lathe makes the starting hole. Boring is a machining process that enlarges a round hole using a single point cutting tool. It corrects the position and straightness of a drilled hole and sets the hole to the finished diameter. Reaming then finishes the hole to a precise size and smooth surface.' },
-                { type: 'image', src: '/course-images/machinist/machinist-66-lathe-drill-bore-ream.png', alt: 'Cross-section sequence of a drill in the tailstock, a boring bar enlarging the hole, and a reamer finishing it, labelled', caption: 'Drilling, boring and reaming on a lathe' },
+                // { type: 'image', src: '/course-images/machinist/machinist-66-lathe-drill-bore-ream.png', alt: 'Cross-section sequence of a drill in the tailstock, a boring bar enlarging the hole, and a reamer finishing it, labelled', caption: 'Drilling, boring and reaming on a lathe' },
                 {
                   type: 'table',
                   headers: ['Operation', 'Tool', 'Setup', 'Key point'],
@@ -2624,7 +2624,7 @@ export const machinistCourse = {
               title: 'Turning Tapers (13.06)',
               content: [
                 { type: 'text', text: 'A taper is a gradual change in diameter along the length of a part. Tapers are used for tool holding (such as Morse tapers), for self-locking fits, and for sealing. Taper is described as taper per inch (or per foot), as an included angle, or as a half angle (the angle between one side and the centre line).' },
-                { type: 'image', src: '/course-images/machinist/machinist-67-taper-methods.png', alt: 'Three-panel diagram: compound rest set to half the taper angle, tailstock set-over, and a taper attachment, each labelled with the setting direction', caption: 'Methods of turning tapers' },
+                // { type: 'image', src: '/course-images/machinist/machinist-67-taper-methods.png', alt: 'Three-panel diagram: compound rest set to half the taper angle, tailstock set-over, and a taper attachment, each labelled with the setting direction', caption: 'Methods of turning tapers' },
                 {
                   type: 'table',
                   headers: ['Taper quantity', 'Formula', 'Example (large diameter 1.000, small diameter 0.750, length 4.000 inch)'],
@@ -2670,7 +2670,7 @@ export const machinistCourse = {
               title: 'Knurling (13.07)',
               content: [
                 { type: 'text', text: 'Knurling uses a hardened tool with patterned wheels to press a regular pattern onto the diameter of a workpiece in a lathe. It does not cut: it displaces metal and raises the diameter slightly. Knurling gives a grip on handles, thumbscrews and tool shanks, and can also be used to build up a worn surface for a press fit.' },
-                { type: 'image', src: '/course-images/machinist/machinist-68-knurling.png', alt: 'Straight and diamond knurl patterns on a cylinder, a push-type knurling tool with two wheels pressing on the work, labelled', caption: 'Knurling patterns and tools' },
+                // { type: 'image', src: '/course-images/machinist/machinist-68-knurling.png', alt: 'Straight and diamond knurl patterns on a cylinder, a push-type knurling tool with two wheels pressing on the work, labelled', caption: 'Knurling patterns and tools' },
                 {
                   type: 'table',
                   headers: ['Knurl pattern or pitch', 'Description', 'Use'],
@@ -2711,7 +2711,7 @@ export const machinistCourse = {
               title: 'Cutting Grooves and Parting Off the Workpiece (13.08 and 13.10)',
               content: [
                 { type: 'text', text: 'Grooving cuts a narrow channel in the outside, inside or face of the work, for O-rings, retaining rings, thread relief and undercuts. Parting off cuts the finished part from the bar. Both use narrow blades that cut with the full width of the tool, so cutting forces are high relative to the strength of the blade, and chatter and breakage are common.' },
-                { type: 'image', src: '/course-images/machinist/machinist-69-grooving-parting.png', alt: 'Lathe parting tool cutting off a bar at centre height with minimal overhang, groove shapes (square, round, V), coolant applied, labelled', caption: 'Grooving and parting off' },
+                // { type: 'image', src: '/course-images/machinist/machinist-69-grooving-parting.png', alt: 'Lathe parting tool cutting off a bar at centre height with minimal overhang, groove shapes (square, round, V), coolant applied, labelled', caption: 'Grooving and parting off' },
                 {
                   type: 'table',
                   headers: ['Operation', 'Tool', 'Key points'],
@@ -2772,7 +2772,7 @@ export const machinistCourse = {
               title: 'Thread Terms and Thread Forms',
               content: [
                 { type: 'text', text: 'Cutting threads on a lathe uses the leadscrew to move the tool a fixed distance for each turn of the spindle. The gearbox sets that distance so that the tool cuts a helix of the correct pitch. Because the tool must follow the same path on every pass, the half-nut stays engaged and the tool is retracted and returned between cuts.' },
-                { type: 'image', src: '/course-images/machinist/machinist-70-thread-nomenclature.png', alt: 'Cross-section of a 60 degree unified thread showing major diameter, minor diameter, pitch, crest, root, flank, thread angle and depth, labelled', caption: 'Thread nomenclature' },
+                // { type: 'image', src: '/course-images/machinist/machinist-70-thread-nomenclature.png', alt: 'Cross-section of a 60 degree unified thread showing major diameter, minor diameter, pitch, crest, root, flank, thread angle and depth, labelled', caption: 'Thread nomenclature' },
                 {
                   type: 'table',
                   headers: ['Thread term', 'Meaning'],
@@ -2809,7 +2809,7 @@ export const machinistCourse = {
               title: 'Thread Calculations',
               content: [
                 { type: 'text', text: 'For a 60 degree unified or metric thread, the basic thread depth is about 0.65 times the pitch (0.6495 times the pitch). The pitch is one divided by the number of threads per inch for inch threads, and is stated directly for metric threads. The minor diameter of an external thread is approximately the major diameter minus twice the thread depth.' },
-                { type: 'image', src: '/course-images/machinist/machinist-71-thread-calculations.png', alt: 'Graphic showing the formulas for pitch from threads per inch and thread depth from pitch, applied to a worked example on a thread cross-section, labelled', caption: 'Thread calculation reference' },
+                // { type: 'image', src: '/course-images/machinist/machinist-71-thread-calculations.png', alt: 'Graphic showing the formulas for pitch from threads per inch and thread depth from pitch, applied to a worked example on a thread cross-section, labelled', caption: 'Thread calculation reference' },
                 {
                   type: 'table',
                   headers: ['Thread', 'Pitch', 'Thread depth (0.6495 times pitch)', 'Approximate minor diameter'],
@@ -2831,7 +2831,7 @@ export const machinistCourse = {
               title: 'Setting Up and Cutting Threads on the Lathe',
               content: [
                 { type: 'text', text: 'Thread cutting needs a careful setup: the work diameter, the thread tool, the gearbox settings, the speed, the infeed and the way the half-nut is engaged. A thread is not cut in one pass. It is cut in a series of passes, each slightly deeper, until the thread fits its gauge or the mating part.' },
-                { type: 'image', src: '/course-images/machinist/machinist-72-lathe-threading.png', alt: 'Lathe thread tool at 60 degrees set square to the work with a centre gauge, compound rest at 29.5 degrees for infeed, threading dial engagement, labelled', caption: 'Cutting a thread on a lathe' },
+                // { type: 'image', src: '/course-images/machinist/machinist-72-lathe-threading.png', alt: 'Lathe thread tool at 60 degrees set square to the work with a centre gauge, compound rest at 29.5 degrees for infeed, threading dial engagement, labelled', caption: 'Cutting a thread on a lathe' },
                 {
                   type: 'list',
                   items: [
@@ -2915,7 +2915,7 @@ export const machinistCourse = {
               title: 'Selecting Conventional Milling Machine Types (14.01)',
               content: [
                 { type: 'text', text: 'A mill is a machine that holds the workpiece while a rotating cutter with single or multiple cutting edges cuts surfaces and contours. On a conventional mill the operator moves the table, saddle and knee (or the head) by handwheel or power feed. The right machine depends on the size and weight of the work, the cutters needed and the type of surface to be machined.' },
-                { type: 'image', src: '/course-images/machinist/machinist-73-mill-types.png', alt: 'Line-up of a vertical knee mill, horizontal mill, bed type mill, universal mill and turret mill, each labelled', caption: 'Types of milling machines' },
+                // { type: 'image', src: '/course-images/machinist/machinist-73-mill-types.png', alt: 'Line-up of a vertical knee mill, horizontal mill, bed type mill, universal mill and turret mill, each labelled', caption: 'Types of milling machines' },
                 {
                   type: 'table',
                   headers: ['Mill type', 'Description', 'Typical use'],
@@ -2962,7 +2962,7 @@ export const machinistCourse = {
                     ['Digital readout (DRO)', 'Displays the position of each axis', 'Zero at a known position and check regularly']
                   ]
                 },
-                { type: 'image', src: '/course-images/machinist/machinist-74-mill-parts.png', alt: 'Labelled diagram of a vertical knee mill identifying column, knee, saddle, table, spindle, quill, head, handwheels and power feed', caption: 'Parts of a vertical milling machine' },
+                // { type: 'image', src: '/course-images/machinist/machinist-74-mill-parts.png', alt: 'Labelled diagram of a vertical knee mill identifying column, knee, saddle, table, spindle, quill, head, handwheels and power feed', caption: 'Parts of a vertical milling machine' },
                 { type: 'text', text: 'Handwheel dials move the table by a set amount per division. A dial graduated in 0.001 inch moves the table 0.001 inch per division. Unlike the lathe, the movement on a mill is direct, not doubled, so 0.001 inch on the dial changes the cut by 0.001 inch. Backlash, the free movement in the screw and nut before the table moves, affects the dial reading. Always approach the final position from the same direction, and if you overshoot, back off a full turn and approach again.' },
                 { type: 'callout', style: 'warning', text: 'Lock the axes that are not being used (for example the saddle and the knee when cutting along the table). An unlocked slide can move under the cutting force and spoil the work or break the cutter.' }
               ]
@@ -2972,7 +2972,7 @@ export const machinistCourse = {
               title: 'Planning Milling Operations and Cutting Direction (14.02)',
               content: [
                 { type: 'text', text: 'A plan lists the operations, the order, the cutters, the work holding and the checks. A good plan machines the reference faces first, completes as many features as possible in one setup and leaves delicate or finishing cuts for the end. Read the drawing for tolerances, finishes, material, quantity and datums before starting.' },
-                { type: 'image', src: '/course-images/machinist/machinist-75-climb-vs-conventional.png', alt: 'Two side-by-side top views of an end mill cutting a slot edge, one showing climb milling and one showing conventional milling, with cutter rotation and table feed arrows and chip thickness shape, labelled', caption: 'Climb milling versus conventional milling' },
+                // { type: 'image', src: '/course-images/machinist/machinist-75-climb-vs-conventional.png', alt: 'Two side-by-side top views of an end mill cutting a slot edge, one showing climb milling and one showing conventional milling, with cutter rotation and table feed arrows and chip thickness shape, labelled', caption: 'Climb milling versus conventional milling' },
                 {
                   type: 'list',
                   items: [
@@ -3034,7 +3034,7 @@ export const machinistCourse = {
               title: 'Setting Up Work Holding Devices (14.03)',
               content: [
                 { type: 'text', text: 'Work holding on a mill must resist cutting forces in every direction. A mill cutter does not push the work in one direction like a lathe tool, so the work must be secure against pushing, pulling and lifting. A poor setup causes inaccurate parts, broken cutters and injuries.' },
-                { type: 'image', src: '/course-images/machinist/machinist-76-mill-work-holding.png', alt: 'Mill table with a machine vise, parallels, T-slot clamps with step blocks, a rotary table and an angle plate, each labelled', caption: 'Milling work holding' },
+                // { type: 'image', src: '/course-images/machinist/machinist-76-mill-work-holding.png', alt: 'Mill table with a machine vise, parallels, T-slot clamps with step blocks, a rotary table and an angle plate, each labelled', caption: 'Milling work holding' },
                 {
                   type: 'table',
                   headers: ['Device', 'Description', 'Best used for', 'Key point'],
@@ -3071,7 +3071,7 @@ export const machinistCourse = {
               title: 'Milling Cutters and Tool Holders (14.04)',
               content: [
                 { type: 'text', text: 'The cutter must suit the material, the operation and the machine. Cutters are made of high speed steel (HSS), cobalt HSS or carbide, and may be coated. Cutter geometry (the number of flutes, helix angle, rake and relief) affects how the chips form and clear. More flutes give a better finish but less chip space, and fewer flutes give more space and suit soft materials such as aluminum.' },
-                { type: 'image', src: '/course-images/machinist/machinist-77-milling-cutters.png', alt: 'Arranged milling cutters: end mill, ball nose end mill, face mill, fly cutter, shell mill, keyseat cutter, T-slot cutter, each labelled', caption: 'Milling cutters' },
+                // { type: 'image', src: '/course-images/machinist/machinist-77-milling-cutters.png', alt: 'Arranged milling cutters: end mill, ball nose end mill, face mill, fly cutter, shell mill, keyseat cutter, T-slot cutter, each labelled', caption: 'Milling cutters' },
                 {
                   type: 'table',
                   headers: ['Cutter', 'Description', 'Typical use'],
@@ -3125,7 +3125,7 @@ export const machinistCourse = {
               title: 'Setting Up Milling Accessories (14.05)',
               content: [
                 { type: 'text', text: 'Accessories extend what the mill can do or make setups quicker and more accurate. They must be properly mounted and aligned. Poorly set accessories cause inaccurate parts and damage.' },
-                { type: 'image', src: '/course-images/machinist/machinist-78-mill-accessories.png', alt: 'Rotary table, dividing head with tailstock, boring head, edge finder and tilting vise shown separately, labelled', caption: 'Milling accessories' },
+                // { type: 'image', src: '/course-images/machinist/machinist-78-mill-accessories.png', alt: 'Rotary table, dividing head with tailstock, boring head, edge finder and tilting vise shown separately, labelled', caption: 'Milling accessories' },
                 {
                   type: 'table',
                   headers: ['Accessory', 'Purpose', 'Setup point'],
@@ -3175,7 +3175,7 @@ export const machinistCourse = {
               title: 'Setting Up the Workpiece on a Conventional Milling Machine (14.06)',
               content: [
                 { type: 'text', text: 'Setting up the workpiece means mounting it securely, squaring it to the machine axes, and locating the datum so that the cutter will remove the right amount of material in the right places. Squaring and datum setting are done carefully because every dimension that follows depends on them.' },
-                { type: 'image', src: '/course-images/machinist/machinist-79-mill-setup.png', alt: 'Dial indicator tramming the mill head square to the table, a vise being aligned with an indicator and an edge finder locating a workpiece edge, labelled', caption: 'Setting up a milling machine' },
+                // { type: 'image', src: '/course-images/machinist/machinist-79-mill-setup.png', alt: 'Dial indicator tramming the mill head square to the table, a vise being aligned with an indicator and an edge finder locating a workpiece edge, labelled', caption: 'Setting up a milling machine' },
                 {
                   type: 'list',
                   items: [
@@ -3211,7 +3211,7 @@ export const machinistCourse = {
               title: 'Selecting Conventional Milling Machine Speeds and Feeds (14.07)',
               content: [
                 { type: 'text', text: 'Spindle speed is set in revolutions per minute (RPM) from the cutting speed for the material and cutter and from the cutter diameter. Feed on a mill is set as the table feed rate in inches per minute (or millimetres per minute). Feed per tooth (chip load) is the amount of material each cutting edge removes with each revolution. Depth of cut is how deep the cutter goes into the work, and width of cut (stepover) is how much of the cutter engages sideways.' },
-                { type: 'image', src: '/course-images/machinist/machinist-80-mill-speeds-feeds.png', alt: 'Diagram of a multi-tooth cutter with labels for RPM, number of teeth, chip load per tooth and table feed rate, and the feed rate formula with a worked example', caption: 'Milling speeds and feeds' },
+                // { type: 'image', src: '/course-images/machinist/machinist-80-mill-speeds-feeds.png', alt: 'Diagram of a multi-tooth cutter with labels for RPM, number of teeth, chip load per tooth and table feed rate, and the feed rate formula with a worked example', caption: 'Milling speeds and feeds' },
                 { type: 'text', text: 'The RPM formula in inch units is RPM equals cutting speed in feet per minute times 12, divided by pi times the cutter diameter in inches, or about 3.82 times cutting speed divided by diameter. In metric units, RPM equals cutting speed in metres per minute times 1000, divided by pi times the diameter in millimetres. Feed rate equals feed per tooth times the number of teeth times RPM. Time to cut equals the length of cut (including approach and overtravel) divided by the feed rate.' },
                 {
                   type: 'table',
@@ -3287,7 +3287,7 @@ export const machinistCourse = {
               title: 'Milling Surfaces (15.01)',
               content: [
                 { type: 'text', text: 'Surface milling produces flat surfaces that are parallel, square or at an angle to other surfaces. It is the first operation on most parts and sets the reference faces. The cutter can be a face mill, a shell mill, a fly cutter, an end mill or, on a horizontal mill, a slab mill. Surface quality depends on cutter condition, the squareness of the head, the rigidity of the setup and the feed per tooth.' },
-                { type: 'image', src: '/course-images/machinist/machinist-81-face-milling.png', alt: 'Face mill passing over a workpiece with cutter overlap, feed direction and the finished flat surface shown, with a fly cutter inset, labelled', caption: 'Milling a flat surface' },
+                // { type: 'image', src: '/course-images/machinist/machinist-81-face-milling.png', alt: 'Face mill passing over a workpiece with cutter overlap, feed direction and the finished flat surface shown, with a fly cutter inset, labelled', caption: 'Milling a flat surface' },
                 {
                   type: 'table',
                   headers: ['Surfacing method', 'Cutter', 'Best used for', 'Notes'],
@@ -3336,7 +3336,7 @@ export const machinistCourse = {
               title: 'Milling Profiles, Shoulders and Pockets (15.02)',
               content: [
                 { type: 'text', text: 'A profile is an outline or contour on the outside of a part, such as a curved or angled edge. A shoulder is a step in the work. A pocket is a recess machined into the surface. These features are usually produced with end mills. Cutter choice, the order of the cuts and the way the cutter enters the work have a big effect on accuracy and tool life.' },
-                { type: 'image', src: '/course-images/machinist/machinist-82-profile-pocket-milling.png', alt: 'Top view of an end mill cutting a pocket with roughing passes and a finishing pass, an outside profile and a shoulder, with corner radius, labelled', caption: 'Milling profiles, shoulders and pockets' },
+                // { type: 'image', src: '/course-images/machinist/machinist-82-profile-pocket-milling.png', alt: 'Top view of an end mill cutting a pocket with roughing passes and a finishing pass, an outside profile and a shoulder, with corner radius, labelled', caption: 'Milling profiles, shoulders and pockets' },
                 {
                   type: 'list',
                   items: [
@@ -3397,7 +3397,7 @@ export const machinistCourse = {
               title: 'Milling Slots, Grooves and Keyways (15.03)',
               content: [
                 { type: 'text', text: 'A slot is a narrow channel with straight sides. A groove can be cut with a form cutter. A keyway or keyseat is a slot cut in a shaft or hub to hold a key. A slot can be cut with an end mill, a side and face cutter, a slitting saw, a T-slot cutter, a dovetail cutter or a Woodruff keyseat cutter, depending on the shape needed.' },
-                { type: 'image', src: '/course-images/machinist/machinist-83-slots-keyways.png', alt: 'Cross-sections of a straight slot, a Woodruff keyseat and a keyway in a shaft with a key installed, with a mill cutter for each, labelled', caption: 'Slots, grooves and keyways' },
+                // { type: 'image', src: '/course-images/machinist/machinist-83-slots-keyways.png', alt: 'Cross-sections of a straight slot, a Woodruff keyseat and a keyway in a shaft with a key installed, with a mill cutter for each, labelled', caption: 'Slots, grooves and keyways' },
                 {
                   type: 'table',
                   headers: ['Slot or groove', 'Cutter', 'Method', 'Note'],
@@ -3443,7 +3443,7 @@ export const machinistCourse = {
               title: 'Indexing and Dividing Head Calculations',
               content: [
                 { type: 'text', text: 'Indexing divides a circle into equal parts, such as the teeth of a gear, the splines on a shaft or the flats on a bolt head. A dividing head holds the work and turns it a precise amount between cuts. A standard dividing head has a 40:1 worm gear ratio, so 40 turns of the crank turn the work once, and each turn of the crank turns the work 9 degrees. An index plate with rings of holes, and sector arms that mark off a fraction of a turn, are used to index fractions of a turn.' },
-                { type: 'image', src: '/course-images/machinist/machinist-84-indexing-head.png', alt: 'Dividing head with an index plate, crank and sector arms, and the simple indexing formula for 40 turns of the crank per spindle revolution, with a worked example, labelled', caption: 'Indexing with a dividing head' },
+                // { type: 'image', src: '/course-images/machinist/machinist-84-indexing-head.png', alt: 'Dividing head with an index plate, crank and sector arms, and the simple indexing formula for 40 turns of the crank per spindle revolution, with a worked example, labelled', caption: 'Indexing with a dividing head' },
                 {
                   type: 'table',
                   headers: ['Indexing method', 'Formula', 'Example'],
@@ -3464,7 +3464,7 @@ export const machinistCourse = {
               title: 'Cutting Gears and Splines (15.04)',
               content: [
                 { type: 'text', text: 'Gears and splines are cut on a mill with a dividing head. A spur gear is cut with a form milling cutter (an involute gear cutter) whose profile matches the tooth space. The blank is mounted on an arbor between the dividing head and the tailstock, and each tooth space is cut in turn. The cutter is chosen by the diametral pitch, the pressure angle and the number of teeth.' },
-                { type: 'image', src: '/course-images/machinist/machinist-85-gear-cutting.png', alt: 'Spur gear blank held on a dividing head with an involute gear cutter on an arbor, and a gear tooth with addendum, dedendum and pitch circle labelled', caption: 'Cutting gears and splines' },
+                // { type: 'image', src: '/course-images/machinist/machinist-85-gear-cutting.png', alt: 'Spur gear blank held on a dividing head with an involute gear cutter on an arbor, and a gear tooth with addendum, dedendum and pitch circle labelled', caption: 'Cutting gears and splines' },
                 {
                   type: 'table',
                   headers: ['Gear term', 'Meaning', 'Formula (diametral pitch P, number of teeth N)'],
@@ -3530,7 +3530,7 @@ export const machinistCourse = {
               title: 'Locating and Drilling Holes (15.05)',
               content: [
                 { type: 'text', text: 'A milling machine drills holes more accurately than a drill press, because the table moves to precise positions and the spindle is rigid. Holes are located by coordinates measured from a datum, using the dials or DRO, and the tool is positioned over each hole location. The usual sequence is spot drill, drill and then finish.' },
-                { type: 'image', src: '/course-images/machinist/machinist-86-mill-hole-location.png', alt: 'Hole pattern layout on a plate with coordinate dimensions from a datum edge, a centre drill, and a digital readout showing X and Y positions, labelled', caption: 'Locating and drilling holes on a mill' },
+                // { type: 'image', src: '/course-images/machinist/machinist-86-mill-hole-location.png', alt: 'Hole pattern layout on a plate with coordinate dimensions from a datum edge, a centre drill, and a digital readout showing X and Y positions, labelled', caption: 'Locating and drilling holes on a mill' },
                 {
                   type: 'list',
                   items: [
@@ -3564,7 +3564,7 @@ export const machinistCourse = {
               title: 'Reaming, Countersinks, Counterbores, Chamfers and Spot Faces (15.06 and 15.07)',
               content: [
                 { type: 'text', text: 'Reaming finishes a hole to size and gives a good surface finish. Countersinks, counterbores, chamfers and spot faces shape the end of the hole. The same rules apply as on the drill press and the lathe: leave a small allowance for reaming, run reamers at about half the drilling speed with a heavier feed, run countersinks and counterbores at a much slower speed than drills, and use plenty of cutting fluid.' },
-                { type: 'image', src: '/course-images/machinist/machinist-87-mill-hole-finishing.png', alt: 'Cross-section sequence on a mill: spot drill, drill, ream and chamfer with a countersink, labelled', caption: 'Hole finishing sequence on a milling machine' },
+                // { type: 'image', src: '/course-images/machinist/machinist-87-mill-hole-finishing.png', alt: 'Cross-section sequence on a mill: spot drill, drill, ream and chamfer with a countersink, labelled', caption: 'Hole finishing sequence on a milling machine' },
                 {
                   type: 'table',
                   headers: ['Operation', 'Tool', 'Setup point'],
@@ -3585,7 +3585,7 @@ export const machinistCourse = {
               title: 'Tapping on a Milling Machine (15.08)',
               content: [
                 { type: 'text', text: 'Tapping cuts an internal thread in a drilled hole. On a mill, the hole is drilled and chamfered in the same setup, so the tap can be started square and in line with the hole. Tapping is done by hand with the spindle used as a guide, or with a tapping head that reverses the tap automatically, or on a CNC machine using a program. The tap drill size is the major diameter minus the pitch.' },
-                { type: 'image', src: '/course-images/machinist/machinist-88-mill-tapping.png', alt: 'Tap held in a tapping head on a mill spindle with a depth stop and tapping fluid, labelled with spindle, tapping head, tap and workpiece', caption: 'Tapping on a milling machine' },
+                // { type: 'image', src: '/course-images/machinist/machinist-88-mill-tapping.png', alt: 'Tap held in a tapping head on a mill spindle with a depth stop and tapping fluid, labelled with spindle, tapping head, tap and workpiece', caption: 'Tapping on a milling machine' },
                 {
                   type: 'list',
                   items: [
@@ -3615,7 +3615,7 @@ export const machinistCourse = {
               title: 'Boring Holes Using a Milling Machine (15.09)',
               content: [
                 { type: 'text', text: 'Boring enlarges a round hole using a single point cutting tool. On a mill, the tool is held in a boring head, which has an adjustable slide that sets the diameter. Boring corrects the position and straightness of a drilled hole and brings it to an accurate size. It is slower than reaming but gives better control of position.' },
-                { type: 'image', src: '/course-images/machinist/machinist-89-mill-boring-head.png', alt: 'Boring head with an offset adjustment dial and a single point boring bar enlarging a hole, with the note that dial graduations change the diameter by twice the radial move, labelled', caption: 'Boring with a boring head' },
+                // { type: 'image', src: '/course-images/machinist/machinist-89-mill-boring-head.png', alt: 'Boring head with an offset adjustment dial and a single point boring bar enlarging a hole, with the note that dial graduations change the diameter by twice the radial move, labelled', caption: 'Boring with a boring head' },
                 {
                   type: 'table',
                   headers: ['Boring item', 'Description', 'Point to note'],
@@ -3683,7 +3683,7 @@ export const machinistCourse = {
               title: 'Selecting Precision Grinding Machine Types (16.01)',
               content: [
                 { type: 'text', text: 'A grinder is a machine that removes material from workpieces using abrasives. Precision grinding produces very accurate sizes, flat and round surfaces and fine finishes, often on parts that have already been hardened. Grinding is normally a finishing operation: the stock left for grinding is small, typically a few thousandths of an inch, and the machine is chosen for the shape of the part and the accuracy needed.' },
-                { type: 'image', src: '/course-images/machinist/machinist-90-grinder-types.png', alt: 'Line-up of a surface grinder, cylindrical grinder, centreless grinder, tool and cutter grinder and internal grinder, each labelled', caption: 'Types of precision grinders' },
+                // { type: 'image', src: '/course-images/machinist/machinist-90-grinder-types.png', alt: 'Line-up of a surface grinder, cylindrical grinder, centreless grinder, tool and cutter grinder and internal grinder, each labelled', caption: 'Types of precision grinders' },
                 {
                   type: 'table',
                   headers: ['Grinder type', 'How it works', 'Typical use'],
@@ -3753,7 +3753,7 @@ export const machinistCourse = {
               title: 'Grinding Wheel Composition and Selection',
               content: [
                 { type: 'text', text: 'A grinding wheel is made of abrasive grains held together by a bond. Each grain is a tiny cutting tool. As the grains dull, they break away or are pulled out of the bond, exposing new sharp grains (self-sharpening). Wheel selection depends on the material, the finish, the amount of stock to remove and the type of grinder.' },
-                { type: 'image', src: '/course-images/machinist/machinist-91-wheel-marking.png', alt: 'Grinding wheel with a marking system strip showing abrasive type, grit size, grade, structure and bond type, and a magnified view of abrasive grains held by bond, labelled', caption: 'Grinding wheel composition and marking system' },
+                // { type: 'image', src: '/course-images/machinist/machinist-91-wheel-marking.png', alt: 'Grinding wheel with a marking system strip showing abrasive type, grit size, grade, structure and bond type, and a magnified view of abrasive grains held by bond, labelled', caption: 'Grinding wheel composition and marking system' },
                 {
                   type: 'table',
                   headers: ['Abrasive', 'Properties', 'Typical use'],
@@ -3796,7 +3796,7 @@ export const machinistCourse = {
               title: 'Mounting, Balancing and Dressing the Wheel (16.04)',
               content: [
                 { type: 'text', text: 'A grinding wheel can break at speed and throw fragments with great force, so mounting must be done carefully. The wheel must be inspected, tested, mounted with the correct flanges and blotters, balanced and trued before use. A blotter is a paper disk placed between the grinding wheel and the retaining flange, often marked with the wheel type and speed rating.' },
-                { type: 'image', src: '/course-images/machinist/machinist-92-wheel-mounting-dressing.png', alt: 'Grinding wheel on a spindle with blotters, flanges and a ring test, a balancing stand and a diamond dresser dressing the wheel face, labelled', caption: 'Mounting, balancing and dressing a grinding wheel' },
+                // { type: 'image', src: '/course-images/machinist/machinist-92-wheel-mounting-dressing.png', alt: 'Grinding wheel on a spindle with blotters, flanges and a ring test, a balancing stand and a diamond dresser dressing the wheel face, labelled', caption: 'Mounting, balancing and dressing a grinding wheel' },
                 {
                   type: 'list',
                   items: [
@@ -3854,7 +3854,7 @@ export const machinistCourse = {
               title: 'Setting Up Work Holding Devices for Precision Grinders (16.03)',
               content: [
                 { type: 'text', text: 'Work holding for grinding must be accurate and must not distort the part. Even a small force can bend a thin part, and when the force is released the surface springs back and the ground surface is no longer flat. The work holding device must also be clean, flat and in good condition.' },
-                { type: 'image', src: '/course-images/machinist/machinist-93-grinder-work-holding.png', alt: 'Magnetic chuck with a workpiece and parallels, sine plate, grinding centres and a mandrel shown separately, labelled', caption: 'Grinder work holding devices' },
+                // { type: 'image', src: '/course-images/machinist/machinist-93-grinder-work-holding.png', alt: 'Magnetic chuck with a workpiece and parallels, sine plate, grinding centres and a mandrel shown separately, labelled', caption: 'Grinder work holding devices' },
                 {
                   type: 'table',
                   headers: ['Device', 'Machine', 'Best used for', 'Key point'],
@@ -3892,7 +3892,7 @@ export const machinistCourse = {
               title: 'Setting Up Grinding Accessories (16.05)',
               content: [
                 { type: 'text', text: 'Accessories improve the accuracy and capability of a grinder. They must be mounted and adjusted correctly, since the ground surface can be no better than the setup.' },
-                { type: 'image', src: '/course-images/machinist/machinist-94-grinder-accessories.png', alt: 'Sine bar with gauge blocks, radius dresser, coolant nozzle and dust collector shown, labelled', caption: 'Grinding accessories' },
+                // { type: 'image', src: '/course-images/machinist/machinist-94-grinder-accessories.png', alt: 'Sine bar with gauge blocks, radius dresser, coolant nozzle and dust collector shown, labelled', caption: 'Grinding accessories' },
                 {
                   type: 'table',
                   headers: ['Accessory', 'Purpose', 'Setup point'],
@@ -3919,7 +3919,7 @@ export const machinistCourse = {
               title: 'Setting Up the Workpiece on Precision Grinding Machines (16.06)',
               content: [
                 { type: 'text', text: 'A good setup holds the work flat, clean and firmly, sets the table travel so that the wheel clears the work at each end, and establishes the first reference by touching the wheel to the work. The setup differs a little between surface and cylindrical grinding.' },
-                { type: 'image', src: '/course-images/machinist/machinist-95-grinder-setup.png', alt: 'Surface grinder magnetic chuck with a clean workpiece, parallels and stop blocks, with a demagnetizer and a wheel guard, labelled', caption: 'Setting up the workpiece on a surface grinder' },
+                // { type: 'image', src: '/course-images/machinist/machinist-95-grinder-setup.png', alt: 'Surface grinder magnetic chuck with a clean workpiece, parallels and stop blocks, with a demagnetizer and a wheel guard, labelled', caption: 'Setting up the workpiece on a surface grinder' },
                 {
                   type: 'list',
                   items: [
@@ -3953,7 +3953,7 @@ export const machinistCourse = {
               title: 'Selecting Precision Grinding Machine Speeds and Feeds (16.07)',
               content: [
                 { type: 'text', text: 'Grinding has several settings: the wheel surface speed, the work or table speed, the infeed (downfeed) per pass, and the crossfeed or traverse rate. Each affects the finish, the accuracy and the heat generated. The wheel speed is fixed at or below the wheel maximum, and the other settings are chosen for the amount of material to remove and the finish required.' },
-                { type: 'image', src: '/course-images/machinist/machinist-96-grinding-feeds.png', alt: 'Diagram showing wheel speed, table traverse speed, cross feed and down feed on a surface grinder, with typical light finishing infeed shown, labelled', caption: 'Grinding speeds and feeds' },
+                // { type: 'image', src: '/course-images/machinist/machinist-96-grinding-feeds.png', alt: 'Diagram showing wheel speed, table traverse speed, cross feed and down feed on a surface grinder, with typical light finishing infeed shown, labelled', caption: 'Grinding speeds and feeds' },
                 { type: 'text', text: 'Wheel speed is the surface speed at the rim of the wheel. For most vitrified wheels it is about 5,500 to 6,500 feet per minute. The RPM is surface speed in feet per minute times 12, divided by pi times the wheel diameter in inches. For work rotating in a cylindrical grinder, the work surface speed is much slower, typically 50 to 100 feet per minute for steel, and the RPM is calculated in the same way using the work diameter. Worked example: a 2 inch diameter shaft at 80 feet per minute turns at 80 times 12 divided by (3.1416 times 2), which is about 153 RPM.' },
                 {
                   type: 'table',
@@ -4004,7 +4004,7 @@ export const machinistCourse = {
               title: 'Grinding Flat Surfaces Using a Surface Grinder (17.01)',
               content: [
                 { type: 'text', text: 'Flat grinding produces a flat, parallel and square surface with a fine finish. The wheel cuts with its periphery, and the table moves the work under the wheel in a series of overlapping passes. Grinding removes only a small amount on each pass, so accuracy is controlled by the setup, the dressing and the number of passes.' },
-                { type: 'image', src: '/course-images/machinist/machinist-97-surface-grinding.png', alt: 'Surface grinder labelled with wheel head, column, table, saddle and magnetic chuck, plus a top-view diagram of the cross-feed grinding pattern', caption: 'Grinding a flat surface' },
+                // { type: 'image', src: '/course-images/machinist/machinist-97-surface-grinding.png', alt: 'Surface grinder labelled with wheel head, column, table, saddle and magnetic chuck, plus a top-view diagram of the cross-feed grinding pattern', caption: 'Grinding a flat surface' },
                 {
                   type: 'list',
                   items: [
@@ -4042,7 +4042,7 @@ export const machinistCourse = {
               title: 'Grinding Profiles, Steps, Angles and Radii (17.02)',
               content: [
                 { type: 'text', text: 'A profile is a shape such as a step, groove, angle or radius that is ground into the surface. Profile grinding is done in two main ways: by dressing the wheel to the shape (form grinding) and plunging it into the work, or by moving the work along a path with accessories such as a sine plate or a rotary table. The finished form is a mirror image of the shape dressed on the wheel.' },
-                { type: 'image', src: '/course-images/machinist/machinist-98-grinding-profiles.png', alt: 'Wheel dressed with a form to grind a step, an angle ground using a sine plate and a radius ground with a radius dresser, labelled', caption: 'Grinding profiles, steps, angles and radii' },
+                // { type: 'image', src: '/course-images/machinist/machinist-98-grinding-profiles.png', alt: 'Wheel dressed with a form to grind a step, an angle ground using a sine plate and a radius ground with a radius dresser, labelled', caption: 'Grinding profiles, steps, angles and radii' },
                 {
                   type: 'table',
                   headers: ['Profile', 'Method', 'Key point'],
@@ -4091,7 +4091,7 @@ export const machinistCourse = {
               title: 'Grinding Internal and External Cylindrical and Tapered Surfaces (17.03)',
               content: [
                 { type: 'text', text: 'Cylindrical grinding finishes round parts to very accurate diameters, roundness and finish. External grinding is done on a cylindrical grinder with the work between centres or in a chuck, rotating against a wheel that is fed in. Internal grinding is done on a universal cylindrical or an internal grinder with a small wheel on a high speed spindle. Tapers are ground by swivelling the table or the work head.' },
-                { type: 'image', src: '/course-images/machinist/machinist-99-cylindrical-grinding.png', alt: 'Cylindrical grinder showing external grinding between centres, internal grinding of a bore and a taper grind with table swivel, traverse and plunge feeds labelled', caption: 'Cylindrical grinding' },
+                // { type: 'image', src: '/course-images/machinist/machinist-99-cylindrical-grinding.png', alt: 'Cylindrical grinder showing external grinding between centres, internal grinding of a bore and a taper grind with table swivel, traverse and plunge feeds labelled', caption: 'Cylindrical grinding' },
                 {
                   type: 'table',
                   headers: ['Method', 'Description', 'Use'],
@@ -4149,7 +4149,7 @@ export const machinistCourse = {
               title: 'Grinding Tools and Cutters (17.04)',
               content: [
                 { type: 'text', text: 'Sharpening cutting tools restores their cutting edges, saves cost and improves performance. End mills, reamers, drills, milling cutters and lathe tool bits all need sharpening to the correct angles. A dull tool increases heat, forces and chatter. Cutters are sharpened on a tool and cutter grinder, a drill point grinder, or a bench or pedestal grinder for simple tools.' },
-                { type: 'image', src: '/course-images/machinist/machinist-100-tool-cutter-grinding.png', alt: 'Tool and cutter grinder sharpening an end mill with its primary relief, secondary relief and radial rake angles shown, labelled', caption: 'Grinding tools and cutters' },
+                // { type: 'image', src: '/course-images/machinist/machinist-100-tool-cutter-grinding.png', alt: 'Tool and cutter grinder sharpening an end mill with its primary relief, secondary relief and radial rake angles shown, labelled', caption: 'Grinding tools and cutters' },
                 {
                   type: 'table',
                   headers: ['Tool', 'What is sharpened', 'Key points'],
@@ -4192,7 +4192,7 @@ export const machinistCourse = {
               title: 'Finishing Holes Using a Honing Machine (17.05)',
               content: [
                 { type: 'text', text: 'Honing is a low-speed abrasive process that finishes a bore to a precise size, roundness and straightness, and leaves a controlled cross-hatch pattern. A honing tool has abrasive stones that expand against the bore wall. The tool rotates and reciprocates at the same time, so the stones cut a cross-hatch pattern at a set angle. Honing corrects small errors in size, taper and out of round left by boring or grinding, but it does not correct the position or the alignment of the bore.' },
-                { type: 'image', src: '/course-images/machinist/machinist-101-honing-bore.png', alt: 'Honing tool with stones expanding inside a cylinder bore, rotating and reciprocating, with the resulting cross-hatch pattern, labelled', caption: 'Honing a bore' },
+                // { type: 'image', src: '/course-images/machinist/machinist-101-honing-bore.png', alt: 'Honing tool with stones expanding inside a cylinder bore, rotating and reciprocating, with the resulting cross-hatch pattern, labelled', caption: 'Honing a bore' },
                 {
                   type: 'table',
                   headers: ['Honing element', 'Description', 'Notes'],
@@ -4260,7 +4260,7 @@ export const machinistCourse = {
               title: 'CNC Machines and How They Work',
               content: [
                 { type: 'text', text: 'Computer numerical control (CNC) is the control of a machine using coded instructions from a programmer or an operator. The control reads the program one block at a time, calculates the motion needed, and sends signals to servo motors that move the axes and turn the spindle. The machine moves the same way every time, so CNC gives accuracy, repeatability and the ability to cut complex shapes that are hard to machine by hand.' },
-                { type: 'image', src: '/course-images/machinist/machinist-102-cnc-machine.png', alt: 'Vertical machining centre labelled with spindle, tool changer, table, axis motors, enclosure, coolant system and control panel, with a small CNC lathe beside it', caption: 'CNC machine components' },
+                // { type: 'image', src: '/course-images/machinist/machinist-102-cnc-machine.png', alt: 'Vertical machining centre labelled with spindle, tool changer, table, axis motors, enclosure, coolant system and control panel, with a small CNC lathe beside it', caption: 'CNC machine components' },
                 {
                   type: 'table',
                   headers: ['CNC machine', 'Description', 'Typical use'],
@@ -4297,7 +4297,7 @@ export const machinistCourse = {
               title: 'Axes and Coordinate Systems',
               content: [
                 { type: 'text', text: 'CNC machines use the Cartesian coordinate system with the right-hand rule. The Z axis is always the axis of the spindle. On a vertical mill, X is the left and right table motion, Y is the in and out table motion and Z is the spindle up and down motion. A positive move of Z is away from the work. Programs are always written as though the tool moves around a stationary part, regardless of which machine member actually moves.' },
-                { type: 'image', src: '/course-images/machinist/machinist-103-cnc-axes.png', alt: 'Right-hand rule diagram showing X, Y and Z axes on a vertical mill and X and Z on a lathe, with work zero and machine zero marked, labelled', caption: 'CNC axes and coordinate systems' },
+                // { type: 'image', src: '/course-images/machinist/machinist-103-cnc-axes.png', alt: 'Right-hand rule diagram showing X, Y and Z axes on a vertical mill and X and Z on a lathe, with work zero and machine zero marked, labelled', caption: 'CNC axes and coordinate systems' },
                 {
                   type: 'table',
                   headers: ['Axis', 'Vertical mill', 'CNC lathe'],
@@ -4329,7 +4329,7 @@ export const machinistCourse = {
               title: 'Creating Process Documentation (18.01)',
               content: [
                 { type: 'text', text: 'Process documentation records how a part will be made so that the program, the setup and the inspection are the same every time. It is used by the operator, the programmer and the quality department, and it allows another person to run the job. Good documentation reduces setup errors and scrap.' },
-                { type: 'image', src: '/course-images/machinist/machinist-104-process-documentation.png', alt: 'Mock-up of a setup sheet, tool list and operation sheet laid side by side, with fields for work offset, tool number, speed, feed and notes, labelled', caption: 'Process documentation for CNC work' },
+                // { type: 'image', src: '/course-images/machinist/machinist-104-process-documentation.png', alt: 'Mock-up of a setup sheet, tool list and operation sheet laid side by side, with fields for work offset, tool number, speed, feed and notes, labelled', caption: 'Process documentation for CNC work' },
                 {
                   type: 'table',
                   headers: ['Document', 'Contents', 'Purpose'],
@@ -4378,7 +4378,7 @@ export const machinistCourse = {
               title: 'Program Structure and Words',
               content: [
                 { type: 'text', text: 'A manual input (conversational or G-code) program is a list of lines called blocks. Each block is made up of words, and each word is a letter (the address) followed by a number. The program starts with a program number or name and ends with an end of program code. Different controls (Fanuc, Haas, Mazak, Siemens and others) use slightly different codes, so the programmer must follow the machine manual. The codes used in this course follow the common ISO format used by most controls.' },
-                { type: 'image', src: '/course-images/machinist/machinist-105-program-structure.png', alt: 'Annotated sample program with program number, sequence numbers, G-codes, coordinate words, feed, speed, tool and M-codes, ending with program end, each word type labelled', caption: 'CNC program structure' },
+                // { type: 'image', src: '/course-images/machinist/machinist-105-program-structure.png', alt: 'Annotated sample program with program number, sequence numbers, G-codes, coordinate words, feed, speed, tool and M-codes, ending with program end, each word type labelled', caption: 'CNC program structure' },
                 {
                   type: 'table',
                   headers: ['Address letter', 'Meaning', 'Example'],
@@ -4431,7 +4431,7 @@ export const machinistCourse = {
                     ['G98, G99', 'Return to the initial point or to the R plane after a canned cycle', 'Choose the plane that clears clamps']
                   ]
                 },
-                { type: 'image', src: '/course-images/machinist/machinist-106-g-m-codes.png', alt: 'Two-column reference chart of common G-codes (rapid, linear, arcs, units, work offsets) and M-codes (spindle, coolant, tool change, program stop and end), labelled', caption: 'Common G-codes and M-codes' },
+                // { type: 'image', src: '/course-images/machinist/machinist-106-g-m-codes.png', alt: 'Two-column reference chart of common G-codes (rapid, linear, arcs, units, work offsets) and M-codes (spindle, coolant, tool change, program stop and end), labelled', caption: 'Common G-codes and M-codes' },
                 {
                   type: 'table',
                   headers: ['M-code', 'Function'],
@@ -4458,7 +4458,7 @@ export const machinistCourse = {
               title: 'Linear and Circular Moves, and Example Programs',
               content: [
                 { type: 'text', text: 'Circular moves are programmed with G02 (clockwise) or G03 (counterclockwise) and the end point. The centre is given by I, J and K, which are the distances from the start point to the arc centre in the X, Y and Z directions, with sign. Alternatively, a radius value R can be used; R is positive for an arc less than or equal to 180 degrees and negative for an arc larger than 180 degrees on most controls.' },
-                { type: 'image', src: '/course-images/machinist/machinist-107-arc-interpolation.png', alt: 'Top view diagram showing a straight G01 move and clockwise and counterclockwise arcs with start point, end point and I J centre offsets, labelled', caption: 'Linear and circular interpolation' },
+                // { type: 'image', src: '/course-images/machinist/machinist-107-arc-interpolation.png', alt: 'Top view diagram showing a straight G01 move and clockwise and counterclockwise arcs with start point, end point and I J centre offsets, labelled', caption: 'Linear and circular interpolation' },
                 { type: 'text', text: 'Worked example: a quarter circle arc from X1.0 Y0 to X0 Y1.0 around the origin, counterclockwise. The centre is the origin (0, 0), and the start point is (1.0, 0), so I equals 0 minus 1.0, or negative 1.0, and J equals 0. The block is G03 X0 Y1.0 I-1.0 J0 F10.0. The same arc with a radius is G03 X0 Y1.0 R1.0 F10.0.' },
                 {
                   type: 'table',
@@ -4519,7 +4519,7 @@ export const machinistCourse = {
               title: 'Transferring Programs To and From Control Memory (18.03)',
               content: [
                 { type: 'text', text: 'Programs are written at the control, at a computer, or by a CAM system, and must be moved into the control memory before they can run. Programs that have been proven or changed at the machine must also be sent back to the computer so that the master copy is up to date. Transfer must be done carefully to avoid loading the wrong program or a damaged file.' },
-                { type: 'image', src: '/course-images/machinist/machinist-108-program-transfer.png', alt: 'Diagram of a computer connected to a CNC control by network cable and USB drive, with a control memory screen listing programs, labelled', caption: 'Transferring programs to the control' },
+                // { type: 'image', src: '/course-images/machinist/machinist-108-program-transfer.png', alt: 'Diagram of a computer connected to a CNC control by network cable and USB drive, with a control memory screen listing programs, labelled', caption: 'Transferring programs to the control' },
                 {
                   type: 'table',
                   headers: ['Transfer method', 'Description', 'Notes'],
@@ -4552,7 +4552,7 @@ export const machinistCourse = {
               title: 'Tool Length Compensation and Cutter Radius Compensation',
               content: [
                 { type: 'text', text: 'Tool length compensation (G43 with an H number) lets the program use the same Z coordinates for every tool, even though the tools differ in length. The control adds the stored offset to the programmed Z position. Cutter radius compensation (CRC, with G41 and G42) lets the control shift the tool path by the cutter radius, so the programmer can write the program for the part outline and the operator can adjust for the actual cutter size and wear.' },
-                { type: 'image', src: '/course-images/machinist/machinist-109-tool-compensation.png', alt: 'Left: tool length offset measured from the spindle gauge line to the tool tip. Right: top view of cutter radius compensation to the left and right of a programmed path, labelled', caption: 'Tool length and cutter radius compensation' },
+                // { type: 'image', src: '/course-images/machinist/machinist-109-tool-compensation.png', alt: 'Left: tool length offset measured from the spindle gauge line to the tool tip. Right: top view of cutter radius compensation to the left and right of a programmed path, labelled', caption: 'Tool length and cutter radius compensation' },
                 {
                   type: 'table',
                   headers: ['Code', 'Meaning', 'Notes'],
@@ -4582,7 +4582,7 @@ export const machinistCourse = {
               title: 'Canned Cycles, Subprograms and Optimizing the Program (18.04)',
               content: [
                 { type: 'text', text: 'A canned cycle is a short set of instructions that makes the control repeat a series of moves, such as drilling, peck drilling, tapping or boring, from a single block. It shortens the program, reduces errors and keeps cycle time down. A subprogram is a section of code that is called by the main program (M98) and returns (M99). It is used for repeated shapes and patterns.' },
-                { type: 'image', src: '/course-images/machinist/machinist-110-canned-cycles.png', alt: 'Cross-section of a hole showing initial plane, R plane, Z depth and rapid, feed and retract moves for a drilling cycle and a peck drilling cycle, labelled', caption: 'Canned cycles' },
+                // { type: 'image', src: '/course-images/machinist/machinist-110-canned-cycles.png', alt: 'Cross-section of a hole showing initial plane, R plane, Z depth and rapid, feed and retract moves for a drilling cycle and a peck drilling cycle, labelled', caption: 'Canned cycles' },
                 {
                   type: 'table',
                   headers: ['Canned cycle parameter', 'Meaning'],
@@ -4645,7 +4645,7 @@ export const machinistCourse = {
               title: 'The CAD/CAM Workflow (18.05)',
               content: [
                 { type: 'text', text: 'Computer-aided design (CAD) is the creation of the part model or drawing in software. Computer-aided manufacturing (CAM) uses that model to plan the machining, choose tools, create tool paths and produce the G-code. CAD/CAM is used for complex shapes, 3D surfaces and multi-axis work that would be very slow or impractical to write by hand. A machinist working with CAD/CAM still needs to understand G-code, because the output must be checked, edited and proven at the machine.' },
-                { type: 'image', src: '/course-images/machinist/machinist-111-cadcam-workflow.png', alt: 'Horizontal flowchart: CAD model, CAM toolpath strategy, simulation, post-processor, G-code file, machine control, each step in a box with a small icon', caption: 'The CAD/CAM workflow' },
+                // { type: 'image', src: '/course-images/machinist/machinist-111-cadcam-workflow.png', alt: 'Horizontal flowchart: CAD model, CAM toolpath strategy, simulation, post-processor, G-code file, machine control, each step in a box with a small icon', caption: 'The CAD/CAM workflow' },
                 {
                   type: 'table',
                   headers: ['Step', 'Action', 'What to check'],
@@ -4680,7 +4680,7 @@ export const machinistCourse = {
               title: 'Post-Processors and Verifying the Program (18.06)',
               content: [
                 { type: 'text', text: 'A post-processor is the software that translates neutral CAM tool paths into the specific G-code and M-code format of a particular machine and control. A wrong post-processor can output unsupported codes, wrong arc formats, wrong units, an incorrect tool change sequence or unsafe retract moves. Each machine has its own post-processor, and it should be changed only by a qualified person.' },
-                { type: 'image', src: '/course-images/machinist/machinist-112-post-simulation.png', alt: 'Screen mock-up of a CAM simulation showing a toolpath on a stock, a gouge warning, and a post-processor box converting toolpath to G-code, labelled', caption: 'Post-processing and verifying the program' },
+                // { type: 'image', src: '/course-images/machinist/machinist-112-post-simulation.png', alt: 'Screen mock-up of a CAM simulation showing a toolpath on a stock, a gouge warning, and a post-processor box converting toolpath to G-code, labelled', caption: 'Post-processing and verifying the program' },
                 {
                   type: 'table',
                   headers: ['Verification method', 'What it shows', 'Limitations'],
@@ -4729,7 +4729,7 @@ export const machinistCourse = {
               title: 'Planning the Setup and Preparing the Machine (19.01, 19.02)',
               content: [
                 { type: 'text', text: 'Setup is the work done before production starts, and it has a large effect on safety, accuracy and cost. A good setup starts with the documentation: the drawing, the setup sheet, the tool list and the program. The machine should be checked, cleaned and ready before anything is loaded.' },
-                { type: 'image', src: '/course-images/machinist/machinist-113-cnc-setup-planning.png', alt: 'Checklist-style diagram of a CNC setup: work holding, tools and holders, offsets, program, machine warm-up, around a vise on a machine table, labelled', caption: 'Planning a CNC setup' },
+                // { type: 'image', src: '/course-images/machinist/machinist-113-cnc-setup-planning.png', alt: 'Checklist-style diagram of a CNC setup: work holding, tools and holders, offsets, program, machine warm-up, around a vise on a machine table, labelled', caption: 'Planning a CNC setup' },
                 {
                   type: 'list',
                   items: [
@@ -4763,7 +4763,7 @@ export const machinistCourse = {
               title: 'Tools, Holders and Tool Offsets (19.03)',
               content: [
                 { type: 'text', text: 'Each tool must be assembled correctly, measured, and loaded in the pocket or turret position given in the tool list. The control must know the length and the diameter or nose radius of each tool, and it stores this data in the offset tables.' },
-                { type: 'image', src: '/course-images/machinist/machinist-114-tool-offsets.png', alt: 'Tool in a holder touched off to a height setter or tool presetter, with an offset table screen showing tool number, length and diameter values, labelled', caption: 'Tools, holders and tool offsets' },
+                // { type: 'image', src: '/course-images/machinist/machinist-114-tool-offsets.png', alt: 'Tool in a holder touched off to a height setter or tool presetter, with an offset table screen showing tool number, length and diameter values, labelled', caption: 'Tools, holders and tool offsets' },
                 {
                   type: 'table',
                   headers: ['Item', 'What is set', 'How it is measured'],
@@ -4795,7 +4795,7 @@ export const machinistCourse = {
               title: 'Work Offsets, Loading the Program and Proving the Setup (19.04, 19.05)',
               content: [
                 { type: 'text', text: 'The work offset tells the control where the program zero is located on the machine. It is stored in G54 to G59 (or the control equivalent) and is found by touching off on the work with an edge finder, a dial indicator, a probe or a tool.' },
-                { type: 'image', src: '/course-images/machinist/machinist-115-work-offsets.png', alt: 'Edge finder or probe locating the part corner to set a G54 work offset, with the control screen offset page and a single block and feed override dial, labelled', caption: 'Work offsets and proving the setup' },
+                // { type: 'image', src: '/course-images/machinist/machinist-115-work-offsets.png', alt: 'Edge finder or probe locating the part corner to set a G54 work offset, with the control screen offset page and a single block and feed override dial, labelled', caption: 'Work offsets and proving the setup' },
                 {
                   type: 'table',
                   headers: ['Method of finding the work zero', 'Description'],
@@ -4853,7 +4853,7 @@ export const machinistCourse = {
               title: 'Running and Monitoring the Machine (20.01, 20.02)',
               content: [
                 { type: 'text', text: 'During production, the operator loads the work, starts the cycle, monitors the machine, measures the parts and adjusts the offsets. Good monitoring catches a problem before it turns into a crash or a pile of scrap. The operator uses sight, sound, smell and the control display together.' },
-                { type: 'image', src: '/course-images/machinist/machinist-116-cnc-monitoring.png', alt: 'CNC control screen and machine door window with indicators for feed override, spindle load, coolant flow and chip evacuation, plus a first-article inspection check, labelled', caption: 'Monitoring the machine in production' },
+                // { type: 'image', src: '/course-images/machinist/machinist-116-cnc-monitoring.png', alt: 'CNC control screen and machine door window with indicators for feed override, spindle load, coolant flow and chip evacuation, plus a first-article inspection check, labelled', caption: 'Monitoring the machine in production' },
                 {
                   type: 'table',
                   headers: ['Machine controls and displays', 'Function'],
@@ -4889,7 +4889,7 @@ export const machinistCourse = {
               title: 'Adjusting Offsets and Optimizing During Production (20.03)',
               content: [
                 { type: 'text', text: 'Parts are measured during production so that tool wear, heat and tool deflection can be corrected. The operator adjusts the tool wear offsets rather than editing the program, because the program has been proven. Changes are small, and each one is recorded.' },
-                { type: 'image', src: '/course-images/machinist/machinist-117-wear-offsets.png', alt: 'Diagram of a measured part dimension versus the target dimension with an arrow to the wear offset adjustment on the control screen, labelled', caption: 'Adjusting wear offsets' },
+                // { type: 'image', src: '/course-images/machinist/machinist-117-wear-offsets.png', alt: 'Diagram of a measured part dimension versus the target dimension with an arrow to the wear offset adjustment on the control screen, labelled', caption: 'Adjusting wear offsets' },
                 {
                   type: 'table',
                   headers: ['Measured result', 'Cause', 'Adjustment'],
@@ -4912,7 +4912,7 @@ export const machinistCourse = {
               title: 'Troubleshooting, Alarms and Finishing the Job (20.04)',
               content: [
                 { type: 'text', text: 'When a machine stops with an alarm or produces a bad part, the operator must find whether the cause is in the program, the setup, the tooling or the machine. The alarm number and message are the first clue. If the problem is a machine fault (for example servo, spindle or hydraulic faults), the operator reports it to maintenance and does not attempt repairs outside the scope of the job.' },
-                { type: 'image', src: '/course-images/machinist/machinist-118-cnc-troubleshooting.png', alt: 'Flowchart starting from an alarm or defect (chatter, dimension drift, tool breakage) through checks of offsets, tool condition, speeds and work holding to a corrective action, labelled', caption: 'CNC troubleshooting' },
+                // { type: 'image', src: '/course-images/machinist/machinist-118-cnc-troubleshooting.png', alt: 'Flowchart starting from an alarm or defect (chatter, dimension drift, tool breakage) through checks of offsets, tool condition, speeds and work holding to a corrective action, labelled', caption: 'CNC troubleshooting' },
                 {
                   type: 'table',
                   headers: ['Symptom or alarm', 'Possible cause', 'Action'],
