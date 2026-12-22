@@ -1,7 +1,7 @@
 // =============================================================================
 // hairstylistCourse.js  —  CertReady
 // Hairstylist Certification Exam Prep — Skilled Trades Ontario Trade 332A
-// EXPANDED EDITION — All 15 Chapters with full depth
+// EXPANDED EDITION — 18 Chapters
 // =============================================================================
 
 export const hairstylistCourse = {
@@ -18,19 +18,19 @@ export const hairstylistCourse = {
     ogImage: '/course-images/og/hairstylist.png',
     price: 4999,
     currency: 'CAD',
-    totalChapters: 15,
+    totalChapters: 18,
     totalQuestions: 328, // 328 questions in question bank (displayed as 320+)
     passingMark: 70,
-    examFormat: 'Multiple-choice, computer-based (Prometric Canada Testing Services)',
+    examFormat: 'Multiple-choice, 120 questions, 4 hours',
     features: [
-        '15 comprehensive chapters covering ALL 17 official exam subjects',
-        '320+ practice questions with full explanations',
-        'Full 50-question timed mock exam (Chapter 13)',
-        '70+ term glossary (Chapter 14)',
-        'Exam strategy and study tips (Chapter 15)',
+        '18 chapters including exam strategy and a mock exam',
+        'Study material organized around the Red Seal Hairstylist tasks',
+        'Full 120-question timed mock exam (Chapter 17)',
+        'Glossary of key terms (Chapter 1)',
+        'Colour correction, razor shaving and face services chapters',
+        'Exam strategy and study tips (Chapter 18)',
         'Covers both Level 1 and Level 2 curriculum (480 hrs total)',
         '5-year access — study at your own pace',
-        'Based on official Skilled Trades Ontario 332A standard',
     ],
 
     parts: [
@@ -41,14 +41,14 @@ export const hairstylistCourse = {
             id: 'part-1',
             title: 'Part 1: Professional Foundations',
             color: '#1F4E79',
-            description: 'Chapters 1–4 cover the legal, ethical, health, safety, and business frameworks every licensed hairstylist in Ontario must master.',
+            description: 'The legal, ethical, health, safety and business frameworks every licensed hairstylist in Ontario must master.',
             chapters: [
-                // ─── CHAPTER 0 — KEY TERMS AND GLOSSARY ───────────────────────────────────────────────────────
+                // ─── CHAPTER ───────────────────────────────────────────────────────
                 {
                     id: 'ch-1',
                     number: 1,
                     title: 'Key Terms and Glossary',
-                    subtitle: 'Definitions of all key terms from Chapters 1–12',
+                    subtitle: 'Definitions of key terms used across the course',
                     isFree: true,
                     estimatedMinutes: 25,
                     sections: [
@@ -130,7 +130,7 @@ export const hairstylistCourse = {
                     practiceQuestions: [],
                 },
 
-                // ─── CHAPTER 1 ────────────────────────────────────────────────────────
+                // ─── CHAPTER ────────────────────────────────────────────────────────
                 {
                     id: 'ch-2',
                     number: 2,
@@ -299,7 +299,7 @@ export const hairstylistCourse = {
                     practiceQuestions: [],
                 },
 
-                // ─── CHAPTER 2 ────────────────────────────────────────────────────────
+                // ─── CHAPTER ────────────────────────────────────────────────────────
                 {
                     id: 'ch-3',
                     number: 3,
@@ -496,7 +496,7 @@ export const hairstylistCourse = {
                     practiceQuestions: [],
                 },
 
-                // ─── CHAPTER 3 ────────────────────────────────────────────────────────
+                // ─── CHAPTER ────────────────────────────────────────────────────────
                 {
                     id: 'ch-4',
                     number: 4,
@@ -510,12 +510,12 @@ export const hairstylistCourse = {
                             title: '4.1 The Hairstylist\'s Roles and Responsibilities',
                             content: [
                                 { type: 'paragraph', text: 'Understanding the legal framework that governs employment and apprenticeship in Ontario is essential for all hairstylists.' },
-                                { type: 'keyTerm', term: 'Apprenticeship training agreement', definition: 'A legal document between an apprentice and their employer/sponsor, registered with the Ontario College of Trades, outlining training obligations, wages, and duration' },
+                                { type: 'keyTerm', term: 'Apprenticeship training agreement', definition: 'A legal document between an apprentice and their employer/sponsor, registered with Skilled Trades Ontario and the Ministry, outlining training obligations, wages, and duration' },
                                 { type: 'keyTerm', term: 'Training Standard', definition: 'The official document published by Skilled Trades Ontario that defines all the competencies (knowledge and skills) required to achieve certification in a trade' },
-                                { type: 'keyTerm', term: 'National Occupational Analysis (NOA)', definition: 'A national document produced by the Canadian Council of Directors of Apprenticeship (CCDA) that identifies and standardizes the skills, knowledge, and competencies of a trade across Canada — used as the basis for Red Seal examinations' },
+                                { type: 'keyTerm', term: 'Red Seal Occupational Standard (RSOS)', definition: 'The national standard that describes the tasks, sub-tasks, skills and knowledge of a Red Seal trade — the basis for Red Seal examinations. It replaced the National Occupational Analysis (NOA).' },
                                 {
                                     type: 'table', headers: ['Legislation / Body', 'What It Governs'], rows: [
-                                        ['Ontario College of Trades and Apprenticeship Act', 'Establishes the College of Trades; governs trade regulation and apprenticeship in Ontario'],
+                                        ['Building Opportunities in the Skilled Trades Act, 2021 (BOSTA)', 'Establishes Skilled Trades Ontario; governs apprenticeship and trade certification in Ontario'],
                                         ['Employment Standards Act (ESA)', 'Minimum wage, hours of work, overtime, vacation pay, public holidays, termination notice, parental leave'],
                                         ['Occupational Health and Safety Act (OHSA)', 'Workplace safety obligations for employers and employees'],
                                         ['Human Rights Code (Ontario)', 'Prohibits discrimination in employment and services'],
@@ -628,7 +628,7 @@ export const hairstylistCourse = {
                     practiceQuestions: [],
                 },
 
-                // ─── CHAPTER 4 ────────────────────────────────────────────────────────
+                // ─── CHAPTER ────────────────────────────────────────────────────────
                 {
                     id: 'ch-5',
                     number: 5,
@@ -720,10 +720,10 @@ export const hairstylistCourse = {
             id: 'part-2',
             title: 'Part 2: Hair & Scalp Science',
             color: '#17A589',
-            description: 'Chapters 5–6 build the scientific foundation for understanding hair structure, chemistry, and scalp health — essential context for every technical service.',
+            description: 'Builds the scientific foundation for understanding hair structure, chemistry, and scalp health — essential context for every technical service.',
             chapters: [
 
-                // ─── CHAPTER 5 ────────────────────────────────────────────────────────
+                // ─── CHAPTER ────────────────────────────────────────────────────────
                 {
                     id: 'ch-6',
                     number: 6,
@@ -889,7 +889,7 @@ export const hairstylistCourse = {
                                         ['Density', 'Number of strands per square inch of scalp — sparse, medium, or dense', 'Part the hair and observe how much scalp shows through', 'Dense hair requires more product; sparse hair requires careful product placement to avoid scalp contact'],
                                         ['Porosity', "The hair's ability to absorb and retain moisture — determined by the condition of the cuticle", 'Slide fingers from tip to root along a strand: rough = high porosity; smooth = low', 'Low porosity: resistant to chemical penetration; requires extra processing time. High porosity: absorbs chemicals rapidly but unevenly; may need filler before colour'],
                                         ['Elasticity', 'The ability to stretch when wet and return to original length without breaking', 'Wet a strand; gently stretch; healthy hair stretches ~50% and returns; poor elasticity = breaks or stays stretched', 'Hair with poor elasticity should not receive additional chemical services; damaged cortex cannot support further processing'],
-                                        ['Wave/curl pattern', 'Straight (1), wavy (2a/b/c), curly (3a/b/c), coily (4a/b/c)', 'Visual assessment; determined by follicle shape (round = straight; oval to flat = wavy to coily)', 'Curly/coily patterns have more disulfide bonds, making them more responsive to perms and relaxers'],
+                                        ['Wave/curl pattern', 'Straight (1), wavy (2a/b/c), curly (3a/b/c), coily (4a/b/c)', 'Visual assessment; influenced by follicle shape (round = straighter; oval or flat = wavier to coily)', 'Curly and coily hair is often drier and more fragile at the bends; assess porosity and elasticity and strand test before chemical services'],
                                     ]
                                 },
                                 {
@@ -906,7 +906,7 @@ export const hairstylistCourse = {
                     practiceQuestions: [],
                 },
 
-                // ─── CHAPTER 6 ────────────────────────────────────────────────────────
+                // ─── CHAPTER ────────────────────────────────────────────────────────
                 {
                     id: 'ch-7',
                     number: 7,
@@ -922,11 +922,11 @@ export const hairstylistCourse = {
                                 { type: 'keyTerm', term: 'pH (Potential of Hydrogen)', definition: 'A scale from 0–14 that measures the concentration of hydrogen ions in a solution. Below 7 = acidic; 7 = neutral; above 7 = alkaline (basic).' },
                                 {
                                     type: 'table', headers: ['pH Range', 'Classification', 'Effect on Hair Cuticle', 'Salon Product Examples'], rows: [
-                                        ['0–3', 'Strongly acidic', 'Hardens, contracts, and tightens cuticle dramatically', 'Acid perms (pH 4.5–7 by comparison); strong acidic rinses'],
-                                        ['3–6.9', 'Mildly to moderately acidic', 'Closes and smooths the cuticle; improves shine', 'Conditioners (pH 3–4.5), colour-safe shampoos, rinses, clarifying shampoos'],
+                                        ['0–3', 'Strongly acidic', 'Contracts and hardens the cuticle; very low pH can damage hair', 'Not typical of products applied to hair'],
+                                        ['3–6.9', 'Mildly to moderately acidic', 'Closes and smooths the cuticle; improves shine', 'Conditioners, acid-balanced and colour-safe shampoos, acid rinses, acid perms (about 4.5–6.5)'],
                                         ['4.5–5.5', 'Slightly acidic', 'Normal healthy hair and scalp — cuticle is closed and smooth', 'Healthy hair and scalp pH'],
                                         ['7', 'Neutral', 'Minimal direct effect on cuticle', 'Pure distilled water'],
-                                        ['7.1–9.5', 'Mildly to moderately alkaline', 'Opens and swells the cuticle; allows chemical penetration', 'Regular shampoos (pH 7–8), alkaline perms (pH 8–9.5), semi-permanent colour'],
+                                        ['7.1–9.5', 'Mildly to moderately alkaline', 'Opens and swells the cuticle; allows chemical penetration', 'Clarifying and some regular shampoos, alkaline perms (pH 8–9.5), semi-permanent colour'],
                                         ['9.5–14', 'Strongly alkaline', 'Severely opens and softens cuticle; penetrates to cortex rapidly', 'Sodium hydroxide relaxers (pH 12–14), bleaches'],
                                     ]
                                 },
@@ -1057,10 +1057,10 @@ export const hairstylistCourse = {
             id: 'part-3',
             title: 'Part 3: Cutting and Styling',
             color: '#6C3483',
-            description: 'Chapters 8-9 cover all aspects of haircutting technique, thermal and wet styling, braiding, and the products used to achieve professional results.',
+            description: 'Covers all aspects of haircutting technique, thermal and wet styling, braiding, and the products used to achieve professional results.',
             chapters: [
 
-                // ─── CHAPTER 7 ────────────────────────────────────────────────────────
+                // ─── CHAPTER ────────────────────────────────────────────────────────
                 {
                     id: 'ch-8',
                     number: 8,
@@ -1125,8 +1125,8 @@ export const hairstylistCourse = {
                                     type: 'table', headers: ['Cutting Line', 'Direction of Cut', 'Effect', 'Example'], rows: [
                                         ['Horizontal', 'Parallel to the floor', 'Creates maximum weight and a strong perimeter line', 'Classic blunt bob perimeter; one-length cut'],
                                         ['Vertical', 'Perpendicular to the floor (up and down)', 'Removes weight and adds length graduation throughout', 'Point-cut texture; internal layers; disconnected cuts'],
-                                        ['Diagonal forward (toward face)', 'Angled from higher in the back to lower in the front', 'Creates length toward the face; builds a shorter back, longer front', 'Asymmetric bob; forward graduation; long-to-short front design'],
-                                        ['Diagonal back (away from face)', 'Angled from lower in the back to higher in the front', 'Creates length toward the back; shorter front, longer back', 'Classic "A-line" shape; inverted bob'],
+                                        ['Diagonal forward (toward face)', 'Angled from higher in the back to lower in the front', 'Creates length toward the face; shorter back, longer front', 'A-line bob; inverted bob'],
+                                        ['Diagonal back (away from face)', 'Angled from lower in the back to higher in the front', 'Creates length toward the back; shorter front, longer back', 'Layers that move away from the face'],
                                     ]
                                 },
                                 { type: 'keyTerm', term: 'Stationary guide', definition: 'A fixed guide that does not move — all subsequent sections are brought to it for cutting. Used in one-length and graduated cuts.' },
@@ -1148,7 +1148,7 @@ export const hairstylistCourse = {
                                 {
                                     type: 'table', headers: ['Haircut Form', 'Key Technique', 'Elevation', 'Weight', 'Cutting Line', 'Classic Example'], rows: [
                                         ['One-Length / Blunt', 'All hair cut to the same perimeter length', '0°', 'Maximum weight at perimeter; none interior', 'Horizontal', 'Classic blunt bob; one-length long hair'],
-                                        ['Graduated', 'Hair stacked above the perimeter; shorter above longer', '1° to 89°', 'Weight accumulated above the perimeter (weight line)', 'Diagonal back or horizontal', 'Stacked/graduated bob; A-line bob'],
+                                        ['Graduated', 'Hair stacked above the perimeter; shorter above longer', '1° to 89°', 'Weight accumulated above the perimeter (weight line)', 'Diagonal or horizontal', 'Stacked/graduated bob; A-line bob'],
                                         ['Uniform Layers', 'All hair cut to same length from the head', '90°', 'Evenly distributed throughout; no perimeter concentration', 'Horizontal to the curve of head', 'Round layer cut; classic long layers'],
                                         ['Long Layers (Increasing Layers)', 'Interior shorter than exterior — layers increase in length from interior to perimeter', 'Over 90°', 'Retained at the perimeter; removed from interior', 'Horizontal or diagonal', 'Long, flowing layers; shag; wolf cut'],
                                     ]
@@ -1223,11 +1223,166 @@ export const hairstylistCourse = {
                     ],
                     practiceQuestions: [],
                 },
+                {
+                    id: 'ch-17',
+                    number: 9,
+                    title: 'Facial and Nape Hair: Trimming and Razor Shaving',
+                    subtitle: 'Red Seal Task C-8 (5 exam questions): consultation, design, trimming and straight razor removal',
+                    isFree: false,
+                    estimatedMinutes: 30,
+                    sections: [
+                        {
+                            id: 's17-1',
+                            title: '9.1 Consultation and Design',
+                            content: [
+                                {
+                                    type: 'paragraph',
+                                    text: 'Facial and nape work starts with analysis. The design has to suit the face shape and body proportions, and it has to work with the way the hair actually grows.',
+                                },
+                                {
+                                    type: 'image',
+                                    src: '/course-images/hairstylist/hairstylist-01-beard-design-face-shape.png',
+                                    alt: 'Diagram showing beard outlines suited to four face shapes.',
+                                    caption: 'Beard shape is used to balance the face.',
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['What to analyze', 'Why it matters'],
+                                    rows: [
+                                        ['Growth patterns (grain)', 'Sets the direction of each razor stroke and where swirls need care'],
+                                        ['Density', 'Sparse areas limit how short or sharp a design can be'],
+                                        [
+                                            'Skin condition and characteristics',
+                                            'Finds moles, scars, ingrown hairs and irritation before a tool touches the skin',
+                                        ],
+                                        ['Face and nape shape', 'Guides where the outline sits'],
+                                        ['Desired beard, moustache and sideburn style', 'Sets length, outline and the tools needed'],
+                                    ],
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Face shape', 'Design approach'],
+                                    rows: [
+                                        ['Round', 'Keep the sides short and leave more length at the chin to lengthen the face'],
+                                        ['Square', 'Round the corners and keep moderate length at the chin'],
+                                        ['Oblong', 'Keep more fullness at the sides and avoid extra length at the chin'],
+                                        ['Oval', 'Most styles suit; follow the client preference'],
+                                    ],
+                                },
+                            ],
+                        },
+                        {
+                            id: 's17-2',
+                            title: '9.2 Trimming Facial and Nape Hair',
+                            content: [
+                                {
+                                    type: 'numbered',
+                                    items: [
+                                        'Consult and agree on the style and finished length',
+                                        'Drape the client and comb the hair in its natural direction',
+                                        'Establish the outline (cheek line, neckline, moustache line)',
+                                        'Remove bulk with a longer guard or scissors-over-comb, then work shorter as needed',
+                                        'Move the clipper or trimmer against the direction of growth to cut evenly',
+                                        'Remove weight lines by blending between lengths',
+                                        'Check evenness and balance from the front and both sides',
+                                        'Detail the perimeter',
+                                    ],
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Problem', 'Likely cause', 'Correction'],
+                                    rows: [
+                                        [
+                                            'One side looks shorter',
+                                            'Head tilted or sides not compared',
+                                            'Face the client to the mirror and match both sides to a fixed landmark',
+                                        ],
+                                        ['Visible weight line', 'Guard sizes not blended', 'Blend with an intermediate length or clipper-over-comb'],
+                                        [
+                                            'Patchy areas',
+                                            'Cut too short over sparse growth',
+                                            'Stop, blend the surrounding hair and keep more length next time',
+                                        ],
+                                    ],
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Exam tip',
+                                    items: [
+                                        'When in doubt on length, start longer. Hair can be taken shorter but cannot be put back.',
+                                        'Measure sideburn length against the same point on both sides of the face.',
+                                    ],
+                                },
+                            ],
+                        },
+                        {
+                            id: 's17-3',
+                            title: '9.3 Straight Razor Removal',
+                            content: [
+                                {
+                                    type: 'image',
+                                    src: '/course-images/hairstylist/hairstylist-02-razor-shave-steps.png',
+                                    alt: 'Sequence showing hot towel, lather, skin stretching and razor stroke.',
+                                    caption: 'Preparation comes before the first stroke.',
+                                },
+                                {
+                                    type: 'numbered',
+                                    items: [
+                                        'Analyze the face and nape for skin condition and contour',
+                                        'Apply a hot towel to soften the hair (skip on irritated or sensitive skin)',
+                                        'Apply shaving cream or gel so the razor glides',
+                                        'Stretch the skin taut with the free hand',
+                                        'Hold the razor at a low angle, about 30 degrees, and use short, controlled strokes with the grain',
+                                        'Detail the perimeter for clean, sharp lines',
+                                        'Remove remaining cream with a warm damp towel',
+                                        'Apply aftershave and moisturizer',
+                                    ],
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Razor position', 'Typical use'],
+                                    rows: [
+                                        ['Freehand', 'Most common; strokes moving downward and toward you'],
+                                        ['Backhand', 'Strokes where the wrist is turned, often on the opposite side of the face'],
+                                        ['Reverse freehand', 'Upward strokes, for example on parts of the neck where growth runs upward'],
+                                    ],
+                                },
+                                {
+                                    type: 'keyTerm',
+                                    term: 'Pseudofolliculitis barbae',
+                                    definition: 'Razor bumps caused by shaved hairs curling back into the skin, common with curly hair. It is not an infection. Avoid close shaving on affected areas and suggest trimming instead.',
+                                },
+                                {
+                                    type: 'keyTerm',
+                                    term: 'Sycosis barbae',
+                                    definition: 'A bacterial infection of the beard follicles. Do not shave; refer the client to a physician.',
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Warning',
+                                    items: [
+                                        'Use a new single-use blade for every client and discard it in a sharps container.',
+                                        'Do not shave over broken, inflamed or infected skin.',
+                                        'For a small nick: put on gloves, apply pressure, use single-use styptic powder or liquid, and disinfect or discard anything that touched blood.',
+                                    ],
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Exam tip',
+                                    items: [
+                                        'Order matters: analyze, soften, lather, stretch, shave, rinse, soothe.',
+                                        'A question about pulling or irritation usually points to poor softening, a dull blade, loose skin or too steep an angle.',
+                                    ],
+                                },
+                            ],
+                        },
+                    ],
+                },
 
-                // ─── CHAPTER 8 ────────────────────────────────────────────────────────
+                // ─── CHAPTER ────────────────────────────────────────────────────────
                 {
                     id: 'ch-9',
-                    number: 9,
+                    number: 10,
                     title: 'Styling, Braiding, and Product Knowledge',
                     subtitle: 'S1738 & S1744 — Wet sets, thermal tools, blow-drying, braiding, pressing, and styling products',
                     isFree: false,
@@ -1235,7 +1390,7 @@ export const hairstylistCourse = {
                     sections: [
                         {
                             id: 's9-1',
-                            title: '9.1 Wet Styling: Foundations and Setting Techniques',
+                            title: '10.1 Wet Styling: Foundations and Setting Techniques',
                             content: [
                                 { type: 'paragraph', text: 'Wet styling exploits the hair\'s temporary plasticity when wet and the reforming of hydrogen bonds as the hair dries. When wet hair is wrapped, rolled, or molded into a new shape and then dried in that position, the hydrogen bonds re-form around the new shape — holding the style until the next time the hair is wet.' },
                                 { type: 'keyTerm', term: 'Hydrogen bond (temporary)', definition: 'A weak but numerous bond in the hair cortex, broken by water and heat and re-formed when the hair dries or cools — the chemical basis for all wet and thermal styling' },
@@ -1245,7 +1400,7 @@ export const hairstylistCourse = {
                                         ['Pin curls', 'Small sections of hair wound into flat circles against the scalp and pinned; dried and released', 'Pintail comb, duckbill clips or bobby pins, hood dryer', 'Soft waves, classic finger wave undulations, finger curl effects'],
                                         ['Finger waves', 'Damp hair molded into S-shaped wave pattern using fingers and a comb; held with clips while drying', 'Comb, rat-tail comb, duckbill clips or hair pins', 'Classic sculpted S-wave pattern; retro and editorial'],
                                         ['Molding / Sculpting', 'Damp hair smoothed or shaped into a specific form and allowed to dry in that shape', 'Tail comb, smoothing brush, hard-hold gel', 'Sleek ponytails, slicked edges, formed updos'],
-                                        ['Braiding / Weaving', 'Interlacing strands of hair in structured patterns while damp or dry', 'Hands, tail comb, elastic bands', 'Various braid styles; see Section 8.5'],
+                                        ['Braiding / Weaving', 'Interlacing strands of hair in structured patterns while damp or dry', 'Hands, tail comb, elastic bands', 'Various braid styles; see Section 9.5'],
                                     ]
                                 },
                                 {
@@ -1260,7 +1415,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's9-2',
-                            title: '9.2 Blow-Drying Techniques',
+                            title: '10.2 Blow-Drying Techniques',
                             content: [
                                 { type: 'paragraph', text: 'Blow-drying uses a combination of heat and moving air to dry and reshape the hair. Different attachments and techniques produce dramatically different results.' },
                                 {
@@ -1292,7 +1447,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's9-3',
-                            title: '9.3 Thermal Styling Tools',
+                            title: '10.3 Thermal Styling Tools',
                             content: [
                                 {
                                     type: 'table', headers: ['Tool', 'Temperature Range', 'Best For', 'Hair Type Considerations'], rows: [
@@ -1318,7 +1473,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's9-4',
-                            title: '9.4 Styling Products — Chemistry and Application',
+                            title: '10.4 Styling Products — Chemistry and Application',
                             content: [
                                 {
                                     type: 'table', headers: ['Product', 'Hold Level', 'Finish', 'Best Applied To', 'Key Ingredient/Action'], rows: [
@@ -1345,7 +1500,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's9-5',
-                            title: '9.5 Braiding and Natural Hair Techniques',
+                            title: '10.5 Braiding and Natural Hair Techniques',
                             content: [
                                 {
                                     type: 'table', headers: ['Technique', 'Description', 'Variation'], rows: [
@@ -1384,13 +1539,13 @@ export const hairstylistCourse = {
             id: 'part-4',
             title: 'Part 4: Chemical Services',
             color: '#1B4F72',
-            description: 'Chapters 10–13 cover the chemistry and application of perming, relaxing, colouring, lightening, and hair extension services.',
+            description: 'Covers the chemistry and application of perming, relaxing, colouring, lightening, and hair extension services.',
             chapters: [
 
-                // ─── CHAPTER 9 ────────────────────────────────────────────────────────
+                // ─── CHAPTER ────────────────────────────────────────────────────────
                 {
                     id: 'ch-10',
-                    number: 10,
+                    number: 11,
                     title: 'Perming and Waving',
                     subtitle: 'S1739 & S1745 — Perm chemistry, rod types, wrapping patterns, processing, and neutralization',
                     isFree: false,
@@ -1398,7 +1553,7 @@ export const hairstylistCourse = {
                     sections: [
                         {
                             id: 's10-1',
-                            title: '10.1 Perm Chemistry: How Perms Work',
+                            title: '11.1 Perm Chemistry: How Perms Work',
                             content: [
                                 { type: 'paragraph', text: 'A permanent wave (perm) uses chemistry to permanently rearrange the internal structure of the hair shaft, creating a new wave or curl pattern. The process involves breaking disulfide bonds with a reducing agent, physically wrapping the hair into a new shape on perm rods, and re-forming the bonds in the new position with an oxidizing neutralizer.' },
                                 {
@@ -1428,12 +1583,12 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's10-2',
-                            title: '10.2 Perm Rods — Types, Sizes, and Curl Effect',
+                            title: '11.2 Perm Rods — Types, Sizes, and Curl Effect',
                             content: [
                                 {
                                     type: 'table', headers: ['Rod Type', 'Shape', 'Curl Effect', 'Best For'], rows: [
                                         ['Straight/cylindrical', 'Uniform diameter throughout', 'Even, consistent curl from root to tip', 'Classic perms; uniform curl pattern throughout'],
-                                        ['Concave (hourglass)', 'Smaller diameter at center, larger at ends', 'Tighter curl at mid-strand, softer at roots and ends — reduces root kinking', 'Most popular for a natural look; reduces the common "root kink" issue'],
+                                        ['Concave', 'Smaller diameter in the centre, larger at both ends', 'Tighter curl in the centre of the subsection (across its width), looser toward the sides', 'Most common rod for standard wraps'],
                                         ['Spiral rod (flexi-rod)', 'Long, cylindrical; hair wound diagonally from root to tip', 'Elongated, springy spiral curls with uniform definition from root to tip', 'Long hair; spiral and ringlet effects; specialty perms'],
                                         ['Bender rod (soft rod)', 'Flexible foam-covered wire; can be bent into shapes', 'Soft, loose wave or defined spiral depending on technique', 'Long hair; body waves; creative waving patterns'],
                                         ['Pin-curl clip', 'Small clip or pin; hair is formed into a flat curl against scalp', 'Flat, smooth curl movement (less lift) — beach wave effect', 'Soft texture; gentle; vintage wave patterns'],
@@ -1458,7 +1613,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's10-3',
-                            title: '10.3 Wrapping Patterns and Techniques',
+                            title: '11.3 Wrapping Patterns and Techniques',
                             content: [
                                 {
                                     type: 'table', headers: ['Wrapping Pattern', 'Description', 'Effect / Best For'], rows: [
@@ -1482,7 +1637,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's10-4',
-                            title: '10.4 Perm Application Process',
+                            title: '11.4 Perm Application Process',
                             content: [
                                 {
                                     type: 'numbered', items: [
@@ -1505,7 +1660,7 @@ export const hairstylistCourse = {
                                         ['Under-processing (insufficient curl)', 'Too short processing time; resistant/low-porosity hair; product not saturated', 'Re-apply waving lotion; re-test; extend time. Prevention: use appropriate strength product; ensure full saturation.'],
                                         ['Over-processing (weak, mushy, no curl, or breakage)', 'Too long processing time; high-porosity or damaged hair; product too strong', 'Immediately rinse and neutralize. Cannot be reversed. Prevention: strand test; use gentler formula on damaged hair; monitor closely.'],
                                         ['Straight ends (fishhooks)', 'Hair was not wound smoothly over the end paper; ends were bent instead of lying flat', 'Prevention only — trim affected ends after service. Ensure end papers are used correctly.'],
-                                        ['Root kinking / scalp burn', 'Waving lotion applied too close to scalp on straight rod; excessive tension at roots; scalp abrasion before service', 'Prevention: use concave rods; apply barrier cream; never stretch or pull at scalp; do not perm irritated scalp'],
+                                        ['Root marks / scalp burn', 'Bands or tension too tight at the base; lotion left on the scalp', 'Prevention: place rods without tension on the base; use barrier cream and cotton, changing cotton when saturated; do not perm an irritated scalp'],
                                     ]
                                 },
                             ],
@@ -1514,10 +1669,10 @@ export const hairstylistCourse = {
                     practiceQuestions: [],
                 },
 
-                // ─── CHAPTER 10 ───────────────────────────────────────────────────────
+                // ─── CHAPTER ───────────────────────────────────────────────────────
                 {
                     id: 'ch-11',
-                    number: 11,
+                    number: 12,
                     title: 'Hair Relaxing',
                     subtitle: 'S1739 & S1745 — Relaxer chemistry, types, application, neutralizing, and retouch procedures',
                     isFree: false,
@@ -1525,13 +1680,13 @@ export const hairstylistCourse = {
                     sections: [
                         {
                             id: 's11-1',
-                            title: '11.1 Relaxer Chemistry and Types',
+                            title: '12.1 Relaxer Chemistry and Types',
                             content: [
                                 { type: 'paragraph', text: 'Chemical relaxers permanently straighten curly and coily hair by breaking and permanently rearranging the hair\'s disulfide bonds. Unlike perms (which re-form bonds in a new shape using neutralization), hydroxide relaxers cause a permanent, irreversible change called lanthionization.' },
                                 {
                                     type: 'table', headers: ['Relaxer Type', 'Active Ingredient', 'pH', 'Processing', 'Key Characteristics'], rows: [
                                         ['Sodium hydroxide (NaOH) / Lye', 'Sodium hydroxide (lye)', '12–14', 'Fast; 10–20 minutes', 'Strongest; most effective on very resistant coily hair; can cause severe chemical burns if misused; requires careful application; must use protective base'],
-                                        ['No-lye relaxer (guanidine carbonate)', 'Guanidine hydroxide (formed by mixing)', '9–11', 'Moderate; 15–25 minutes', 'Less irritating to scalp than lye; marketed as "no-base" but still requires protection at hairline; calcium deposits can leave hair dry over time — use chelating shampoo and moisturizing treatments regularly'],
+                                        ['No-lye relaxer (guanidine carbonate)', 'Guanidine hydroxide (formed by mixing)', '12–14', 'Moderate; 15–25 minutes', 'Less scalp irritation than lye for many clients but still a strong hydroxide relaxer; protect the scalp and hairline as directed; calcium deposits can dry the hair — use chelating shampoo and moisturizing treatments'],
                                         ['Ammonium thioglycolate (thio relaxer)', 'ATG (same as perm lotion)', '7–9.5', 'Moderate; must be neutralized like a perm', 'Weaker; used for mild to moderate curl reduction; requires neutralization; not as effective on tightly coiled hair'],
                                         ['Lithium hydroxide / Potassium hydroxide', 'LiOH or KOH', '12–14', 'Similar to NaOH', 'Alternative lye relaxers with similar action; found in some kid-friendly formulations'],
                                     ]
@@ -1550,18 +1705,18 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's11-2',
-                            title: '11.2 Relaxer Application: Virgin vs. Retouch',
+                            title: '12.2 Relaxer Application: Virgin vs. Retouch',
                             content: [
                                 {
                                     type: 'table', headers: ['Service Type', 'Application Method', 'Key Considerations'], rows: [
-                                        ['Virgin relaxer (first-time)', 'Apply relaxer from mid-lengths first, then ends, then new growth — working away from the scalp initially, finishing at the scalp last; OR apply to the most resistant area first per manufacturer', 'Entire head being processed; mid-lengths and ends typically process faster; protect scalp and previously processed hair from overprocessing'],
+                                        ['Virgin relaxer (first-time)', 'Apply first to the most resistant new growth, about 0.5–1.5 cm from the scalp, through the mid-lengths; apply near the scalp and to porous ends last, following manufacturer directions', 'Entire head is processed; scalp heat and porous ends process faster; protect the scalp and watch the timing'],
                                         ['Retouch relaxer', 'Apply relaxer to new growth ONLY — never overlap onto previously relaxed hair', 'Overlapping onto previously relaxed hair causes extreme overprocessing and breakage; use protective base on scalp; use barrier to separate new growth from processed hair'],
                                     ]
                                 },
                                 {
                                     type: 'numbered', items: [
                                         'CONSULTATION: Assess chemical history; determine curl pattern and resistance; check scalp for abrasions, open wounds, or irritation (CONTRAINDICATION if present)',
-                                        'PREPARE CLIENT: Shampoo with a mild shampoo (or do not shampoo — many stylists avoid shampooing 24–48h before to preserve scalp\'s natural protective oils); drape properly',
+                                        'PREPARE CLIENT: Do not shampoo before a hydroxide relaxer — shampooing and scalp brushing remove protective oils and increase the risk of irritation and burns; drape properly',
                                         'BASE APPLICATION (for lye relaxers): Apply protective cream (petroleum base) to scalp, hairline, ears, and neck to protect skin from the highly alkaline relaxer',
                                         'SECTION HAIR: Divide into 4 sections (front right, front left, back right, back left)',
                                         'APPLY RELAXER: Use gloves and a bowl-and-brush; apply quickly and methodically; smooth gently — do NOT rub vigorously',
@@ -1577,7 +1732,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's11-3',
-                            title: '11.3 Relaxer Contraindications and Safety Protocols',
+                            title: '12.3 Relaxer Contraindications and Safety Protocols',
                             content: [
                                 {
                                     type: 'table', headers: ['Contraindication', 'Reason'], rows: [
@@ -1605,10 +1760,10 @@ export const hairstylistCourse = {
                     practiceQuestions: [],
                 },
 
-                // ─── CHAPTER 11 ───────────────────────────────────────────────────────
+                // ─── CHAPTER ───────────────────────────────────────────────────────
                 {
                     id: 'ch-12',
-                    number: 12,
+                    number: 13,
                     title: 'Hair Colouring and Lightening',
                     subtitle: 'S1740 & S1746 — Colour theory, melanin, product types, formulation, correction, and application',
                     isFree: false,
@@ -1616,7 +1771,7 @@ export const hairstylistCourse = {
                     sections: [
                         {
                             id: 's12-1',
-                            title: '12.1 Colour Theory and the Level System',
+                            title: '13.1 Colour Theory and the Level System',
                             content: [
                                 { type: 'keyTerm', term: 'Level', definition: 'The degree of lightness or darkness of a hair colour, on a scale of 1 (black) to 10 (lightest blonde) — or up to 12 in some systems. Level describes ONLY the lightness/darkness dimension, NOT the tone.' },
                                 { type: 'keyTerm', term: 'Tone (hue)', definition: 'The visible colour or warmth/coolness of hair — described as warm (gold, red, copper, orange), cool (ash, blue-based, pearl), or neutral. Tone is separate from level.' },
@@ -1660,7 +1815,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's12-2',
-                            title: '12.2 Natural Melanin and the Chemistry of Hair Colour',
+                            title: '13.2 Natural Melanin and the Chemistry of Hair Colour',
                             content: [
                                 {
                                     type: 'table', headers: ['Melanin Type', 'Colour Produced', 'Location', 'Effect of Age/Genetics'], rows: [
@@ -1682,7 +1837,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's12-3',
-                            title: '12.3 Types of Hair Colour — Depth, Durability, and Chemistry',
+                            title: '13.3 Types of Hair Colour — Depth, Durability, and Chemistry',
                             content: [
                                 {
                                     type: 'table', headers: ['Type', 'How It Works', 'Durability', 'Lift Capability', 'Developer Needed?', 'Best For'], rows: [
@@ -1698,7 +1853,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's12-4',
-                            title: '12.4 Developer (Hydrogen Peroxide) — Volumes and Effects',
+                            title: '13.4 Developer (Hydrogen Peroxide) — Volumes and Effects',
                             content: [
                                 {
                                     type: 'table', headers: ['Volume', 'Hydrogen Peroxide %', 'Lift Effect', 'Best Used For'], rows: [
@@ -1711,7 +1866,7 @@ export const hairstylistCourse = {
                                 },
                                 {
                                     type: 'infoBox', title: 'Developer Safety Rules', items: [
-                                        'Never use 40 vol. developer on the scalp for more than 30 minutes — heat damage and irritation risk',
+                                        'Keep 40 vol. developer off the scalp — heat damage and irritation risk',
                                         'Never use 40 vol. developer with bleach directly on the scalp — use 20–30 vol. only for on-scalp lightening',
                                         'Always mix colour immediately before use — developer begins oxidizing once mixed',
                                         'Never store mixed colour — discard any unused mixture',
@@ -1722,7 +1877,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's12-5',
-                            title: '12.5 Formulation and the Law of Colour',
+                            title: '13.5 Formulation and the Law of Colour',
                             content: [
                                 { type: 'keyTerm', term: 'Law of Colour', definition: 'The three primary colours in pigment theory — red, yellow, and blue — combine to produce all other colours. Mixing complementary colours (opposites on the colour wheel) produces brown or grey (neutralization). This principle governs all colour formulation decisions.' },
                                 {
@@ -1762,7 +1917,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's12-6',
-                            title: '12.6 Highlights, Balayage, and Techniques',
+                            title: '13.6 Highlights, Balayage, and Techniques',
                             content: [
                                 {
                                     type: 'table', headers: ['Technique', 'Method', 'Result', 'Client Profile'], rows: [
@@ -1787,11 +1942,183 @@ export const hairstylistCourse = {
                     ],
                     practiceQuestions: [],
                 },
+                {
+                    id: 'ch-18',
+                    number: 14,
+                    title: 'Colour Correction',
+                    subtitle: 'Red Seal Task F-15 (9 exam questions): determine the process, remove unwanted colour, complete the correction',
+                    isFree: false,
+                    estimatedMinutes: 45,
+                    sections: [
+                        {
+                            id: 's18-1',
+                            title: '14.1 Determining the Process',
+                            content: [
+                                {
+                                    type: 'paragraph',
+                                    text: 'Colour correction begins with finding out what is on the hair and why the result is wrong. The formula comes after the analysis.',
+                                },
+                                {
+                                    type: 'image',
+                                    src: '/course-images/hairstylist/hairstylist-03-correction-decision-flow.png',
+                                    alt: 'Flowchart from analysis to strand test to removal or deposit.',
+                                    caption: 'Decide whether the hair needs pigment removed or added.',
+                                },
+                                {
+                                    type: 'numbered',
+                                    items: [
+                                        'Take a full history: box colour, henna, metallic dyes, lightener, relaxer, perm and dates',
+                                        'Analyze porosity, elasticity, texture and scalp condition',
+                                        'Identify the existing level and tone at roots, mid-lengths and ends separately',
+                                        'Agree on a realistic target; it may take more than one visit',
+                                        'Work out whether pigment must be removed, added or neutralized',
+                                        'Choose formula, developer, timing and application order',
+                                        'Strand test and record the result',
+                                    ],
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Warning',
+                                    items: [
+                                        'Metallic dyes can react violently with peroxide. If history is unknown or suspicious, test a cut strand with peroxide first. Heat, fizzing, smoke or odd discolouration means do not proceed.',
+                                        'Poor elasticity means postpone lifting and recondition first.',
+                                    ],
+                                },
+                            ],
+                        },
+                        {
+                            id: 's18-2',
+                            title: '14.2 Removing Unwanted Colour',
+                            content: [
+                                {
+                                    type: 'keyTerm',
+                                    term: 'Colour remover (dye solvent)',
+                                    definition: 'A product that shrinks or breaks down artificial pigment so it can be rinsed out. It targets artificial colour and is not designed to lift natural melanin.',
+                                },
+                                {
+                                    type: 'keyTerm',
+                                    term: 'Lightener',
+                                    definition: 'An oxidative product that breaks down both natural melanin and artificial pigment.',
+                                },
+                                {
+                                    type: 'keyTerm',
+                                    term: 'Soap cap',
+                                    definition: 'A mild mixture, commonly shampoo with lightener and developer or leftover tint, worked through the hair for a short time to make a gentle adjustment.',
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Situation', 'Option', 'Watch for'],
+                                    rows: [
+                                        ['Artificial colour slightly too dark', 'Clarifying shampoo or soap cap', 'Short timing; check often'],
+                                        [
+                                            'Heavy artificial colour build-up',
+                                            'Colour remover',
+                                            'Warm underlying pigment will show; a toner or recolour follows',
+                                        ],
+                                        ['Natural plus artificial pigment must lift', 'Lightener with low developer', 'Integrity and uneven lifting'],
+                                        ['Dark bands', 'Apply remover or lightener to the bands only', 'Overlap onto lighter hair'],
+                                    ],
+                                },
+                                {
+                                    type: 'numbered',
+                                    items: [
+                                        'Mix the remover exactly as directed',
+                                        'Apply to the darkest or most resistant areas first',
+                                        'Start timing and watch for scalp or hair reactions',
+                                        'Strand check often',
+                                        'Rinse completely to stop the action',
+                                        'Reassess level, tone and porosity before choosing the next formula',
+                                    ],
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Exam tip',
+                                    items: [
+                                        'Colour does not lift artificial colour. A lighter tint over previously tinted hair will not lighten it.',
+                                        'After removal, expect warmth. Plan the next step for the pigment you now see.',
+                                    ],
+                                },
+                            ],
+                        },
+                        {
+                            id: 's18-3',
+                            title: '14.3 Completing the Correction',
+                            content: [
+                                {
+                                    type: 'image',
+                                    src: '/course-images/hairstylist/hairstylist-04-filler-before-tint-back.png',
+                                    alt: 'Two strands comparing tint back with and without filler.',
+                                    caption: 'Filling replaces missing warm pigment before going darker.',
+                                },
+                                {
+                                    type: 'keyTerm',
+                                    term: 'Tint back',
+                                    definition: 'Returning lightened hair to a darker or natural-looking shade.',
+                                },
+                                {
+                                    type: 'keyTerm',
+                                    term: 'Filler',
+                                    definition: 'A product applied to even out porosity (conditioner filler) or to replace missing warm pigment (colour filler) before the final colour.',
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Target level', 'Typical filler tone'],
+                                    rows: [
+                                        ['8 to 9', 'Yellow to gold'],
+                                        ['6 to 7', 'Gold to orange'],
+                                        ['4 to 5', 'Red-orange to red'],
+                                        ['1 to 3', 'Red'],
+                                    ],
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Problem', 'Likely cause', 'Correction'],
+                                    rows: [
+                                        ['Green cast', 'Ash over pale or porous hair, or missing warmth', 'Add red-based warmth to counteract green'],
+                                        ['Orange bands or brass', 'Not enough lift or toning', 'Blue-based tone, or lift further if the hair allows'],
+                                        ['Yellow cast', 'Underlying pigment at a high level', 'Violet-based toner'],
+                                        ['Unwanted red', 'Exposed or added red pigment', 'Green-based or cool formula'],
+                                        [
+                                            'Muddy or flat result',
+                                            'Too much cool or complementary pigment',
+                                            'Remove excess gently, then rebalance warmth',
+                                        ],
+                                        ['Hot roots', 'Scalp heat lifted the regrowth faster and warmer', 'Tone or darken the root only to match'],
+                                        [
+                                            'Ends too dark',
+                                            'Porous ends grabbed colour or were overlapped',
+                                            'Gentle removal on ends; apply to ends last next time',
+                                        ],
+                                    ],
+                                },
+                                {
+                                    type: 'numbered',
+                                    items: [
+                                        'Select the colour, toner and filler formulas',
+                                        'Plan the sequence: which zone is treated first and for how long',
+                                        'Apply only where tone needs neutralizing or enhancing',
+                                        'Monitor and strand test',
+                                        'Remove when the target level and tone are reached',
+                                        'Condition, record the formula and give home care advice',
+                                    ],
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Scenario',
+                                    items: [
+                                        'A client with level 9 highlights wants an even level 6 brown today.',
+                                        'Fill first with a gold to orange filler, then apply the level 6 formula. Applying level 6 straight over level 9 would likely look flat, ashy or greenish and fade quickly.',
+                                    ],
+                                },
+                            ],
+                        },
+                    ],
+                },
 
-                // ─── CHAPTER 12 ───────────────────────────────────────────────────────
+                // ─── CHAPTER ───────────────────────────────────────────────────────
                 {
                     id: 'ch-13',
-                    number: 13,
+                    number: 15,
                     title: 'Hair Extensions',
                     subtitle: 'S1746 — Extension types, application methods, maintenance, and removal',
                     isFree: false,
@@ -1799,7 +2126,7 @@ export const hairstylistCourse = {
                     sections: [
                         {
                             id: 's13-1',
-                            title: '13.1 Extension Hair Types and Selection',
+                            title: '15.1 Extension Hair Types and Selection',
                             content: [
                                 {
                                     type: 'table', headers: ['Hair Type', 'Characteristics', 'Advantages', 'Limitations'], rows: [
@@ -1821,7 +2148,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's13-2',
-                            title: '13.2 Application Methods Comparison',
+                            title: '15.2 Application Methods Comparison',
                             content: [
                                 {
                                     type: 'table', headers: ['Method', 'How Applied', 'Duration', 'Maintenance / Removal', 'Hair Type Suitability', 'Key Precaution'], rows: [
@@ -1837,7 +2164,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's13-3',
-                            title: '13.3 Extension Maintenance and Contraindications',
+                            title: '15.3 Extension Maintenance and Contraindications',
                             content: [
                                 { type: 'paragraph', text: 'Client homecare instructions for extensions:' },
                                 {
@@ -1863,6 +2190,108 @@ export const hairstylistCourse = {
                     ],
                     practiceQuestions: [],
                 },
+                {
+                    id: 'ch-19',
+                    number: 16,
+                    title: 'Face and Nape Services: Hair Removal and Facial Hair Colour',
+                    subtitle: 'Red Seal Task G-17 (2 exam questions): depilatory services and colouring facial hair',
+                    isFree: false,
+                    estimatedMinutes: 20,
+                    sections: [
+                        {
+                            id: 's19-1',
+                            title: '16.1 Depilatory Services',
+                            content: [
+                                {
+                                    type: 'paragraph',
+                                    text: 'Depilation removes unwanted hair from the face and nape. Unlike shaving, waxing, sugaring, tweezing and threading pull the hair from the follicle, so regrowth takes longer.',
+                                },
+                                {
+                                    type: 'image',
+                                    src: '/course-images/hairstylist/hairstylist-05-wax-direction.png',
+                                    alt: 'Diagram showing wax applied with growth and removed against growth.',
+                                    caption: 'Direction of application and removal.',
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Method', 'How it works', 'Note'],
+                                    rows: [
+                                        [
+                                            'Soft (strip) wax',
+                                            'Applied with growth, removed with a strip against growth',
+                                            'Do not re-wax the same spot repeatedly',
+                                        ],
+                                        [
+                                            'Hard wax',
+                                            'Applied, allowed to set, removed against growth without a strip',
+                                            'Suits smaller, sensitive areas',
+                                        ],
+                                        ['Sugaring', 'Sugar paste usually applied against growth and removed with growth', 'Water soluble'],
+                                        ['Tweezing', 'Single hairs pulled in the direction of growth', 'Precise brow shaping'],
+                                        ['Threading', 'Twisted cotton thread catches and pulls rows of hair', 'No product on the skin'],
+                                    ],
+                                },
+                                {
+                                    type: 'numbered',
+                                    items: [
+                                        'Consult and check contraindications',
+                                        'Agree on the service area and design line',
+                                        'Cleanse and dry the area',
+                                        'Test product temperature on your inner wrist',
+                                        'Apply and remove according to the method',
+                                        'Apply a soothing finishing product and give aftercare',
+                                    ],
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Warning',
+                                    items: [
+                                        'Do not wax broken, sunburned or inflamed skin.',
+                                        'Do not wax clients using isotretinoin or retinoid skin products, or after a recent chemical peel, without medical clearance; skin can lift.',
+                                        'Never double-dip an applicator.',
+                                    ],
+                                },
+                            ],
+                        },
+                        {
+                            id: 's19-2',
+                            title: '16.2 Colouring Facial Hair',
+                            content: [
+                                {
+                                    type: 'paragraph',
+                                    text: 'Eyebrows, beards, moustaches and sideburns can be coloured with products made for that purpose. Facial skin is more reactive than the scalp and the hair is often coarse.',
+                                },
+                                {
+                                    type: 'numbered',
+                                    items: [
+                                        'Analyze the hair and skin and agree on the shade',
+                                        'Perform a patch test as the manufacturer directs',
+                                        'Define the service area and protect the surrounding skin',
+                                        'Prepare the area so it is clean and oil free',
+                                        'Mix the product; developers are typically low volume (5 or 10)',
+                                        'Apply, time and monitor the client',
+                                        'Strand check, then remove completely',
+                                    ],
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Warning',
+                                    items: [
+                                        'Never use scalp hair colour on eyebrows or eyelashes. Use only products labelled and permitted for that use in Canada; eye injury can result.',
+                                        'Stop and rinse at once if there is burning or swelling.',
+                                    ],
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Exam tip',
+                                    items: [
+                                        'For facial colour, the safety answer usually comes first: patch test, correct product, protect the skin.',
+                                    ],
+                                },
+                            ],
+                        },
+                    ],
+                },
             ],
         },
 
@@ -1873,27 +2302,27 @@ export const hairstylistCourse = {
             id: 'part-5',
             title: 'Part 5: Exam Preparation',
             color: '#922B21',
-            description: 'Chapters 14–16 provide a full 50-question timed mock exam, a comprehensive 80-term glossary, and proven test-taking strategies.',
+            description: 'A full 120-question timed mock exam and practical exam strategies.',
             chapters: [
 
-                // ─── CHAPTER 13 ───────────────────────────────────────────────────────
+                // ─── CHAPTER ───────────────────────────────────────────────────────
                 {
                     id: 'ch-14',
-                    number: 14,
+                    number: 17,
                     title: 'Full Mock Exam',
-                    subtitle: 'Timed 120-question practice exam (3 hours), covering all 8 Major Work Activities',
+                    subtitle: 'Timed 120-question practice exam (4 hours), covering all 8 Major Work Activities',
                     isFree: false,
                     estimatedMinutes: 60,
                     isMockExam: true,
                     sections: [
                         {
                             id: 's14-1',
-                            title: '14.1 Mock Exam Instructions',
+                            title: '17.1 Mock Exam Instructions',
                             content: [
-                                { type: 'paragraph', text: 'This full mock exam contains 120 questions and must be completed in 3 hours — matching the format and pace of the actual Red Seal Hairstylist (332A) certification examination. Use the "Start exam" button above to launch the timed simulation. Unanswered questions count as wrong when time runs out.' },
+                                { type: 'paragraph', text: 'This full mock exam contains 120 questions and must be completed in 4 hours — matching the format and pace of the actual Red Seal Hairstylist (332A) certification examination. Use the "Start exam" button above to launch the timed simulation. Unanswered questions count as wrong when time runs out.' },
                                 {
                                     type: 'infoBox', title: 'Mock Exam Rules — Simulate Real Exam Conditions', items: [
-                                        '⏱️ Time limit: 3 hours for 120 questions',
+                                        '⏱️ Time limit: 4 hours for 120 questions',
                                         '📵 No reference materials — attempt all questions from memory',
                                         '✏️ Answer all questions — there is no penalty for guessing; unanswered questions count as wrong',
                                         '🎯 Passing mark: 70% (84 out of 120 questions correct)',
@@ -1909,10 +2338,10 @@ export const hairstylistCourse = {
 
 
 
-                // ─── CHAPTER 15 ───────────────────────────────────────────────────────
+                // ─── CHAPTER ───────────────────────────────────────────────────────
                 {
                     id: 'ch-16',
-                    number: 16,
+                    number: 18,
                     title: 'Exam Strategy and Study Tips',
                     subtitle: 'Evidence-based techniques to maximize your exam performance',
                     isFree: false,
@@ -1920,27 +2349,27 @@ export const hairstylistCourse = {
                     sections: [
                         {
                             id: 's16-1',
-                            title: '16.1 Understanding the STO 332A Exam',
+                            title: '18.1 Understanding the STO 332A Exam',
                             content: [
-                                { type: 'paragraph', text: "The Skilled Trades Ontario Hairstylist (332A) certification exam is a multiple-choice computer-based test administered at Prometric Canada Testing Service centres. Understanding the exam's structure is the first step to preparing strategically." },
+                                { type: 'paragraph', text: 'Hairstylist (332A) is a Red Seal trade. In Ontario the certification exam is scheduled and administered by Skilled Trades Ontario. Knowing its structure is the first step to preparing.' },
                                 {
                                     type: 'table', headers: ['Exam Element', 'Detail'], rows: [
-                                        ['Format', 'Multiple-choice, computer-based'],
-                                        ['Number of questions', 'Approximately 120 questions'],
-                                        ['Time limit', 'Approximately 3 hours'],
-                                        ['Passing mark', '70% (approximately 84/120)'],
-                                        ['Testing provider', 'Prometric Canada Testing Services'],
-                                        ['Subject areas', '17 official subject areas (covering Levels 1 and 2 curriculum)'],
+                                        ['Format', 'Multiple-choice, four options per question'],
+                                        ['Number of questions', '120'],
+                                        ['Time limit', '4 hours'],
+                                        ['Passing mark', '70% (84 out of 120)'],
+                                        ['Exam administrator', 'Skilled Trades Ontario'],
+                                        ['Question types', 'Procedural and application 75–85%; knowledge and recall 10–20%; critical thinking under 10%'],
                                         ['Scheduling', 'Book online through Skilled Trades Ontario; photo ID required'],
-                                        ['Retake policy', 'Candidates who do not pass may reapply after a waiting period; fees apply'],
+                                        ['Retake policy', '30-day waiting period; the exam fee is paid again before rebooking'],
                                     ]
                                 },
-                                { type: 'paragraph', text: 'The exam covers all 17 official subject areas from the 332A Training Standard, weighted according to their importance in the trade. High-weight subject areas include chemical services (colour, perms, relaxers) and haircutting techniques.' },
+                                { type: 'table', headers: ['Major Work Activity', 'Questions'], rows: [['A — Common occupational skills', '14'], ['B — Hair and scalp care', '11'], ['C — Cutting hair', '24'], ['D — Styling hair', '16'], ['E — Chemical texture services', '17'], ['F — Altering hair colour', '25'], ['G — Specialized services', '6'], ['H — Salon operations', '7']] },
                             ],
                         },
                         {
                             id: 's16-2',
-                            title: '16.2 Evidence-Based Study Strategies',
+                            title: '18.2 Evidence-Based Study Strategies',
                             content: [
                                 { type: 'paragraph', text: 'Not all study methods are created equal. Research in learning science consistently identifies the most effective study techniques. Use these methods, not passive re-reading:' },
                                 {
@@ -1956,7 +2385,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's16-3',
-                            title: '16.3 Test-Taking Tactics for Multiple Choice',
+                            title: '18.3 Test-Taking Tactics for Multiple Choice',
                             content: [
                                 { type: 'paragraph', text: 'Multiple-choice exams have a specific structure that rewards strategic test-taking in addition to content knowledge:' },
                                 {
@@ -1965,7 +2394,7 @@ export const hairstylistCourse = {
                                         'ELIMINATE OBVIOUSLY WRONG answers first — crossing off 1–2 clearly incorrect options significantly increases your odds',
                                         'WATCH FOR ABSOLUTE LANGUAGE — answers with words like "always," "never," "only," and "must" are often incorrect (or sometimes the most specific correct answer); be cautious',
                                         'LOOK FOR THE MOST COMPLETE AND SPECIFIC ANSWER — the correct answer in a professional exam is typically the most thorough, specific, and procedure-driven option',
-                                        'TRUST YOUR FIRST INSTINCT for questions you studied — your first response is usually correct; do not overthink or second-guess without a specific reason',
+                                        'REVIEW FLAGGED QUESTIONS — change an answer when you have a clear reason, such as a word you misread or a fact you recalled later',
                                         'MARK AND MOVE — if you are genuinely uncertain after 30 seconds, mark the question and move on; return to it at the end with fresh eyes',
                                         'ANSWER EVERY QUESTION — there is no penalty for guessing on the STO exam; never leave a question blank',
                                         'USE PROCESS OF ELIMINATION for "EXCEPT" questions — find the three answers that ARE correct, and the remaining one is the answer',
@@ -1984,13 +2413,13 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's16-4',
-                            title: '16.4 Study Schedule and Exam Day Plan',
+                            title: '18.4 Study Schedule and Exam Day Plan',
                             content: [
                                 {
                                     type: 'table', headers: ['Weeks Before Exam', 'Study Focus'], rows: [
-                                        ['8–6 weeks out', 'Read all 12 content chapters; complete all chapter practice questions; identify weak areas'],
+                                        ['8–6 weeks out', 'Read all content chapters; complete all chapter practice questions; identify weak areas'],
                                         ['6–4 weeks out', 'Review weak areas in depth; create flashcards for key terms; study WHMIS, pH, bond chemistry'],
-                                        ['4–2 weeks out', 'Take the mock exam (Chapter 13) at least twice; review every incorrect answer; mix-topic review using interleaving'],
+                                        ['4–2 weeks out', 'Take the mock exam (Chapter 17) at least twice; review every incorrect answer; mix-topic review using interleaving'],
                                         ['2–1 weeks out', 'Final flashcard review; spaced repetition of all key terms; take the mock exam a third time aiming for 80%+'],
                                         ['Day before the exam', 'Light review only — the glossary and key tables. No new material. Sleep well (minimum 7–8 hours). Lay out all required ID.'],
                                         ['Exam day morning', 'Eat a protein-rich breakfast. Arrive at the testing centre 30 minutes early. Do not cram new material — trust your preparation.'],
@@ -2008,15 +2437,15 @@ export const hairstylistCourse = {
                                 },
                                 {
                                     type: 'infoBox', title: '🎯 Your Exam Readiness Checklist', items: [
-                                        '✅ Completed all 15 chapters and chapter questions',
-                                        '✅ Scored 75%+ on the Chapter 13 mock exam at least once',
+                                        '✅ Completed all chapters and practice questions',
+                                        '✅ Scored 75%+ on the Chapter 17 mock exam at least once',
                                         '✅ Can explain (without notes) the difference between sanitation, disinfection, and sterilization',
                                         '✅ Can explain how permanent wave chemistry works (reduction → reshaping → oxidation)',
                                         '✅ Can explain how permanent colour and bleach work, and the level/tone system',
                                         '✅ Can identify contraindications for all chemical services',
                                         '✅ Know the SDS 16 sections and WHMIS hazard classes',
                                         '✅ Understand all four cutting forms and how elevation creates them',
-                                        '✅ Booked your exam appointment at Prometric Canada — you are ready!',
+                                        '✅ Booked your exam through Skilled Trades Ontario — you are ready!',
                                     ]
                                 },
                             ],
