@@ -1,7 +1,7 @@
 // =============================================================================
 // hairstylistCourse.js  —  CertReady
 // Hairstylist Certification Exam Prep — Skilled Trades Ontario Trade 332A
-// EXPANDED EDITION — 18 Chapters
+// EXPANDED EDITION — 24 Chapters
 // =============================================================================
 
 export const hairstylistCourse = {
@@ -18,32 +18,28 @@ export const hairstylistCourse = {
     ogImage: '/course-images/og/hairstylist.png',
     price: 4999,
     currency: 'CAD',
-    totalChapters: 18,
+    totalChapters: 24,
     totalQuestions: 328, // 328 questions in question bank (displayed as 320+)
     passingMark: 70,
     examFormat: 'Multiple-choice, 120 questions, 4 hours',
     features: [
-        '18 chapters including exam strategy and a mock exam',
-        'Study material organized around the Red Seal Hairstylist tasks',
-        'Full 120-question timed mock exam (Chapter 17)',
-        'Glossary of key terms (Chapter 1)',
-        'Colour correction, razor shaving and face services chapters',
-        'Exam strategy and study tips (Chapter 18)',
+        '24 chapters organized by the 8 Red Seal major work activities',
+        'Full 120-question timed mock exam (Chapter 23)',
+        'Glossary and acronyms (Chapter 1)',
+        'Colour correction, razor shaving, updos, wigs and salon business chapters',
+        'Exam strategy and study tips (Chapter 24)',
         'Covers both Level 1 and Level 2 curriculum (480 hrs total)',
         '5-year access — study at your own pace',
     ],
 
     parts: [
-        // =========================================================================
-        // PART 1 — PROFESSIONAL FOUNDATIONS
-        // =========================================================================
         {
             id: 'part-1',
-            title: 'Part 1: Professional Foundations',
+            title: 'Part 1: Performs Common Occupational Skills (MWA A)',
             color: '#1F4E79',
-            description: 'The legal, ethical, health, safety and business frameworks every licensed hairstylist in Ontario must master.',
+            description: 'Safety and hygiene, tools and equipment, client preparation, communication and mentoring.',
+            weight: '14 questions (12% of Total Exam)',
             chapters: [
-                // ─── CHAPTER ───────────────────────────────────────────────────────
                 {
                     id: 'ch-1',
                     number: 1,
@@ -126,11 +122,110 @@ export const hairstylistCourse = {
                                 { type: 'keyTerm', term: 'WHMIS 2015', definition: "Canada's Workplace Hazardous Materials Information System, aligned with the GHS — requires hazard labels, SDS documents, and worker training for all controlled products" },
                             ],
                         },
+                        {
+                            id: 's1-3',
+                            title: '1.3 Acronyms',
+                            content: [
+                                {
+                                    type: 'acronym',
+                                    term: 'OHSA',
+                                    definition: 'Occupational Health and Safety Act',
+                                },
+                                {
+                                    type: 'acronym',
+                                    term: 'WHMIS',
+                                    definition: 'Workplace Hazardous Materials Information System',
+                                },
+                                {
+                                    type: 'acronym',
+                                    term: 'SDS',
+                                    definition: 'Safety Data Sheet',
+                                },
+                                {
+                                    type: 'acronym',
+                                    term: 'GHS',
+                                    definition: 'Globally Harmonized System',
+                                },
+                                {
+                                    type: 'acronym',
+                                    term: 'PPE',
+                                    definition: 'Personal Protective Equipment',
+                                },
+                                {
+                                    type: 'acronym',
+                                    term: 'JHSC',
+                                    definition: 'Joint Health and Safety Committee',
+                                },
+                                {
+                                    type: 'acronym',
+                                    term: 'PIPEDA',
+                                    definition: 'Personal Information Protection and Electronic Documents Act',
+                                },
+                                {
+                                    type: 'acronym',
+                                    term: 'WSIB',
+                                    definition: 'Workplace Safety and Insurance Board',
+                                },
+                                {
+                                    type: 'acronym',
+                                    term: 'STO',
+                                    definition: 'Skilled Trades Ontario',
+                                },
+                                {
+                                    type: 'acronym',
+                                    term: 'RSOS',
+                                    definition: 'Red Seal Occupational Standard',
+                                },
+                                {
+                                    type: 'acronym',
+                                    term: 'MWA',
+                                    definition: 'Major Work Activity',
+                                },
+                                {
+                                    type: 'acronym',
+                                    term: 'ATG',
+                                    definition: 'Ammonium thioglycolate',
+                                },
+                                {
+                                    type: 'acronym',
+                                    term: 'GMTG',
+                                    definition: 'Glyceryl monothioglycolate',
+                                },
+                                {
+                                    type: 'acronym',
+                                    term: 'PPD',
+                                    definition: 'Para-phenylenediamine',
+                                },
+                                {
+                                    type: 'acronym',
+                                    term: 'DHT',
+                                    definition: 'Dihydrotestosterone',
+                                },
+                                {
+                                    type: 'acronym',
+                                    term: 'MSRP',
+                                    definition: 'Manufacturer\'s suggested retail price',
+                                },
+                                {
+                                    type: 'acronym',
+                                    term: 'HST',
+                                    definition: 'Harmonized Sales Tax',
+                                },
+                                {
+                                    type: 'acronym',
+                                    term: 'POS',
+                                    definition: 'Point of sale',
+                                },
+                                {
+                                    type: 'acronym',
+                                    term: 'vol.',
+                                    definition: 'Volume (strength of hydrogen peroxide developer)',
+                                },
+                            ],
+                        },
                     ],
                     practiceQuestions: [],
                 },
-
-                // ─── CHAPTER ────────────────────────────────────────────────────────
                 {
                     id: 'ch-2',
                     number: 2,
@@ -298,8 +393,6 @@ export const hairstylistCourse = {
                     ],
                     practiceQuestions: [],
                 },
-
-                // ─── CHAPTER ────────────────────────────────────────────────────────
                 {
                     id: 'ch-3',
                     number: 3,
@@ -495,235 +588,348 @@ export const hairstylistCourse = {
                     ],
                     practiceQuestions: [],
                 },
-
-                // ─── CHAPTER ────────────────────────────────────────────────────────
                 {
-                    id: 'ch-4',
+                    id: 'ch-20',
                     number: 4,
-                    title: 'Entrepreneurial Skills and Business Operations',
-                    subtitle: 'S1733 & S1741 — Client service, financial management, communication, and salon business models',
-                    isFree: false,
+                    title: 'Tools and Equipment',
+                    subtitle: 'Red Seal Task A-2 (4 exam questions): manual tools, electric tools and major salon equipment — selection, care, inspection and storage',
+                    isFree: true,
                     estimatedMinutes: 30,
                     sections: [
                         {
-                            id: 's4-1',
-                            title: '4.1 The Hairstylist\'s Roles and Responsibilities',
+                            id: 's20-1',
+                            title: '4.1 Manual Tools',
                             content: [
-                                { type: 'paragraph', text: 'Understanding the legal framework that governs employment and apprenticeship in Ontario is essential for all hairstylists.' },
-                                { type: 'keyTerm', term: 'Apprenticeship training agreement', definition: 'A legal document between an apprentice and their employer/sponsor, registered with Skilled Trades Ontario and the Ministry, outlining training obligations, wages, and duration' },
-                                { type: 'keyTerm', term: 'Training Standard', definition: 'The official document published by Skilled Trades Ontario that defines all the competencies (knowledge and skills) required to achieve certification in a trade' },
-                                { type: 'keyTerm', term: 'Red Seal Occupational Standard (RSOS)', definition: 'The national standard that describes the tasks, sub-tasks, skills and knowledge of a Red Seal trade — the basis for Red Seal examinations. It replaced the National Occupational Analysis (NOA).' },
                                 {
-                                    type: 'table', headers: ['Legislation / Body', 'What It Governs'], rows: [
-                                        ['Building Opportunities in the Skilled Trades Act, 2021 (BOSTA)', 'Establishes Skilled Trades Ontario; governs apprenticeship and trade certification in Ontario'],
-                                        ['Employment Standards Act (ESA)', 'Minimum wage, hours of work, overtime, vacation pay, public holidays, termination notice, parental leave'],
-                                        ['Occupational Health and Safety Act (OHSA)', 'Workplace safety obligations for employers and employees'],
-                                        ['Human Rights Code (Ontario)', 'Prohibits discrimination in employment and services'],
-                                        ['Workplace Safety and Insurance Act (WSIA)', 'Workplace injury insurance and compensation (WSIB)'],
-                                        ['Personal Information Protection and Electronic Documents Act (PIPEDA)', 'Privacy of client records and personal information'],
-                                    ]
+                                    type: 'paragraph',
+                                    text: 'Manual tools are the hand-held implements you use on every client. The exam asks what each tool is for, how to keep it in working order, and how to store it safely.',
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Group', 'Examples', 'Care and storage'],
+                                    rows: [
+                                        [
+                                            'Cutting tools',
+                                            'Shears, thinning shears, razors and blades',
+                                            'Clean and disinfect after each client; oil the pivot of shears as the manufacturer directs; have blades sharpened by a professional; replace razor blades for every client; store shears closed in a case or holder',
+                                        ],
+                                        [
+                                            'Styling tools',
+                                            'Combs, brushes, clips, rollers, pins',
+                                            'Remove hair and debris; wash and disinfect combs and brushes; replace worn or cracked items',
+                                        ],
+                                        [
+                                            'Chemical texturizing tools',
+                                            'Perm rods, end papers, neutralizing bottles, relaxer brushes',
+                                            'Rinse off solution completely; discard cracked, stained or warped rods; store dry and clean',
+                                        ],
+                                        [
+                                            'Colouring tools',
+                                            'Applicator bottles, non-metallic bowls, colour brushes, highlighting caps and hooks, foils',
+                                            'Rinse all product out after use; metal bowls and metal tools can react with colour and lightener, so use non-metallic ones',
+                                        ],
+                                    ],
+                                },
+                                // {
+                                //     type: 'image',
+                                //     src: '/course-images/hairstylist/hairstylist-06-manual-tool-kit.png',
+                                //     alt: 'Labelled layout of common manual salon tools.',
+                                //     caption: 'Know each tool by name and use.',
+                                // },
+                                {
+                                    type: 'keyTerm',
+                                    term: 'Non-metallic bowl',
+                                    definition: 'A plastic or glass bowl used for mixing colour and lightener. Metal can react chemically with the mixture and change the result.',
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Exam tip',
+                                    items: [
+                                        'Clear every trace of product from colouring tools; leftover product can contaminate the next formula.',
+                                        'Dull blades pull and tear hair and cause hand strain. Replace blades and send shears for professional sharpening rather than sharpening them yourself.',
+                                    ],
                                 },
                             ],
                         },
                         {
-                            id: 's4-2',
-                            title: '4.2 Customer Service Excellence',
+                            id: 's20-2',
+                            title: '4.2 Electric Tools',
                             content: [
-                                { type: 'paragraph', text: 'Outstanding client service is the foundation of a successful hairstyling career. Technical skill alone does not build a loyal clientele — the client experience does.' },
                                 {
-                                    type: 'table', headers: ['Stage of Client Visit', 'Professional Service Standard'], rows: [
-                                        ['Arrival / Greeting', 'Acknowledge client within 30 seconds; greet by name if known; offer refreshment; introduce yourself if first visit'],
-                                        ['Consultation', 'Give full attention; ask open-ended questions; listen actively; confirm the service plan before proceeding'],
-                                        ['Service', 'Work efficiently and confidently; update the client on progress; check for comfort (temperature, pressure, positioning)'],
-                                        ['Completion', 'Show the finished result from multiple angles; recommend homecare products; explain styling technique used'],
-                                        ['Checkout', 'Process payment accurately; pre-book next appointment; thank the client by name; invite them to return'],
-                                    ]
+                                    type: 'table',
+                                    headers: ['Tool', 'Routine care', 'Inspect for'],
+                                    rows: [
+                                        [
+                                            'Clippers and trimmers',
+                                            'Brush off hair after every use, disinfect the blades, oil the blades, and check blade alignment',
+                                            'Dull or misaligned blades, overheating, loose guards, frayed cord',
+                                        ],
+                                        [
+                                            'Hair dryers',
+                                            'Clean the air intake filter regularly to prevent overheating and fire; keep the nozzle clear',
+                                            'Clogged filter, damaged cord or plug, loose parts',
+                                        ],
+                                        [
+                                            'Flat irons and curling irons',
+                                            'Allow to cool, wipe off product buildup, store in a heat-resistant holder',
+                                            'Cracked plates, damaged cord, unstable temperature',
+                                        ],
+                                        [
+                                            'Colour-processing equipment',
+                                            'Wipe down and store as the manufacturer directs',
+                                            'Damaged cord, loose parts, unusual heat or smell',
+                                        ],
+                                    ],
                                 },
-                                { type: 'keyTerm', term: 'Pre-booking', definition: "The practice of scheduling the client's next appointment before they leave the salon — the single most effective retention strategy; increases client lifetime value and predictable income" },
-                                { type: 'keyTerm', term: 'Upselling', definition: 'Recommending a higher-value service or upgraded product that will better meet the client\'s needs — must be genuine and benefit-focused, never pressure-based' },
-                                { type: 'keyTerm', term: 'Retail recommendation', definition: 'Suggesting specific professional retail products that address the client\'s hair needs — an ethical and effective way to extend the client\'s experience beyond the salon' },
-                                { type: 'paragraph', text: 'Handling client complaints professionally:' },
                                 {
-                                    type: 'bullets', items: [
-                                        'Listen fully without interrupting or becoming defensive',
-                                        'Acknowledge the client\'s feelings — "I understand your concern, and I want to make this right"',
-                                        'Offer a concrete solution (redo service, partial refund, complimentary treatment)',
-                                        'Document the complaint and outcome on the client record',
-                                        'Follow up by phone or text to ensure satisfaction',
-                                        'Use complaints as learning opportunities to improve your practice',
-                                    ]
+                                    type: 'numbered',
+                                    items: [
+                                        'Unplug the tool and let it cool before cleaning',
+                                        'Remove hair, debris and product buildup',
+                                        'Disinfect the parts that touch the client as the label directs; do not immerse electric tools',
+                                        'Oil blades or moving parts if the manufacturer requires it',
+                                        'Inspect cords, plugs, switches and guards',
+                                        'Store in a clean, dry place in a heat-resistant holder where needed',
+                                        'Remove damaged tools from use until a qualified person repairs or replaces them',
+                                    ],
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Warning',
+                                    items: [
+                                        'Never use a damaged electric tool and never carry out your own electrical repairs.',
+                                        'Keep all electric tools away from water, including sinks and wet hands.',
+                                        'Do not leave heated tools on a towel, cape or other fabric.',
+                                    ],
                                 },
                             ],
                         },
                         {
-                            id: 's4-3',
-                            title: '4.3 Financial Operations in the Salon',
+                            id: 's20-3',
+                            title: '4.3 Major Equipment',
                             content: [
                                 {
-                                    type: 'bullets', items: [
-                                        'Maintain and balance a float (the starting cash in the till at the beginning of each shift)',
-                                        'Process credit, debit, e-transfer, and cash transactions accurately',
-                                        'Issue correct receipts for every transaction',
-                                        'Reconcile end-of-day sales against the appointment book and receipts',
-                                        'Track retail sales separately from service sales for accurate inventory management',
-                                        'Document all services performed on the client record card (date, service, products used, price)',
-                                    ]
+                                    type: 'table',
+                                    headers: ['Equipment', 'Purpose', 'Check and care'],
+                                    rows: [
+                                        [
+                                            'Styling chair (hydraulic or electric)',
+                                            'Seats the client at a workable height',
+                                            'Test height adjustment and swivel; check for leaks or slipping; clean and disinfect the upholstery',
+                                        ],
+                                        [
+                                            'Shampoo sink and bowl',
+                                            'Shampooing and rinsing',
+                                            'Check spray hose, water temperature control and drain; disinfect after each client',
+                                        ],
+                                        [
+                                            'Hood dryers (overhead or stationary)',
+                                            'Dry set hair or speed up processing',
+                                            'Clean the vents; check the timer and temperature settings',
+                                        ],
+                                        ['Cutting stool', 'Seat for the stylist during service', 'Adjust height so the work is at a comfortable level'],
+                                        [
+                                            'Hair processing lamp',
+                                            'Applies controlled heat during processing when the product calls for it',
+                                            'Follow manufacturer distances and times; keep away from flammable products',
+                                        ],
+                                        [
+                                            'Trolley',
+                                            'Holds products and tools within reach',
+                                            'Keep wheels free; organize so heavy items are low and chemicals are stored safely',
+                                        ],
+                                    ],
                                 },
-                                { type: 'keyTerm', term: 'Float', definition: 'A set amount of cash kept in the till at the start of each business day to enable making change — must be balanced at the start and end of every shift' },
-                                { type: 'paragraph', text: 'Cancellation and no-show policies protect salon revenue:' },
+                                // {
+                                //     type: 'image',
+                                //     src: '/course-images/hairstylist/hairstylist-07-workstation-ergonomics.png',
+                                //     alt: 'Stylist at a styling chair with labelled height guides.',
+                                //     caption: 'Adjust equipment to protect your back, shoulders and wrists.',
+                                // },
                                 {
-                                    type: 'bullets', items: [
-                                        'A standard cancellation policy typically requires 24–48 hours notice',
-                                        'Credit card deposits or fees for late cancellations are industry standard',
-                                        'No-show fees may be charged for clients who do not appear and do not call',
-                                        'Consistent, professional enforcement of the policy is key',
-                                    ]
+                                    type: 'bullets',
+                                    items: [
+                                        'Adjust the chair so the area you are working on is at about elbow height',
+                                        'Keep the trolley close so you do not reach or twist',
+                                        'Alternate your standing position and take short stretch breaks',
+                                        'Report broken or unstable equipment and tag it out of service',
+                                    ],
                                 },
-                            ],
-                        },
-                        {
-                            id: 's4-4',
-                            title: '4.4 Communication Skills for Hairstylists',
-                            content: [
                                 {
-                                    type: 'table', headers: ['Communication Skill', 'Application in the Salon'], rows: [
-                                        ['Active listening', 'Give full attention; maintain eye contact; do not interrupt; paraphrase to confirm understanding'],
-                                        ['Open-ended questions', "Invite the client to describe their wishes: 'Tell me about your ideal style' or 'What do you love and what would you change?'"],
-                                        ['Closed-ended questions', "Use to confirm specific details: 'Did you say you wanted the length to stay at your shoulders?' — yes/no answer"],
-                                        ['Non-verbal cues', 'Maintain open, confident posture; smile; nod to show engagement; mirror the client\'s energy level appropriately'],
-                                        ['Vocabulary alignment', 'Use language the client understands; avoid technical jargon without explanation'],
-                                        ['Managing expectations', 'Be honest about what is achievable in one visit; show photos of realistic results; explain any limitations'],
-                                    ]
-                                },
-                                { type: 'keyTerm', term: 'Consultation', definition: 'A structured conversation held before every service to assess the client\'s hair condition, understand their goals, discuss realistic outcomes, and obtain informed consent — the most important step in any service' },
-                            ],
-                        },
-                        {
-                            id: 's4-5',
-                            title: '4.5 Salon Business Models and Career Paths',
-                            content: [
-                                {
-                                    type: 'table', headers: ['Business Model', 'Description', 'Financial Structure'], rows: [
-                                        ['Employee', 'Work for the salon owner on a scheduled basis', 'Receives hourly wage or salary; employer pays CPP, EI, overhead, products'],
-                                        ['Commission-based', 'Employed by salon; paid a percentage of services performed', 'Typically 40–60% commission on services; employer provides all overhead'],
-                                        ['Booth rental', 'Rents a station/chair from salon owner; operates independently', 'Pays fixed rent to salon owner; keeps all service and retail revenue; pays own product and supply costs; self-employed'],
-                                        ['Salon owner', 'Owns and manages the salon business', 'Revenue from all services and retail minus all operating costs (rent, staff, products, insurance, utilities, etc.)'],
-                                        ['Mobile / independent contractor', 'Travels to clients or works without a fixed location', 'Sets own rates; responsible for all expenses and tax obligations'],
-                                    ]
-                                },
-                                { type: 'paragraph', text: 'Advanced marketing and client retention (Level 2):' },
-                                {
-                                    type: 'bullets', items: [
-                                        'Social media presence: post high-quality before/after photos (with client consent) on Instagram, TikTok, and Pinterest',
-                                        'Google Business Profile: manage your listing; respond to all reviews professionally',
-                                        'Referral programs: reward existing clients with discounts for referring new clients',
-                                        'Email and text marketing: appointment reminders, seasonal promotions, birthday offers',
-                                        'Loyalty programs: punch cards or digital rewards for repeat clients',
-                                        'Photography: build a strong portfolio of your work for marketing and education',
-                                    ]
+                                    type: 'infoBox',
+                                    title: 'Exam tip',
+                                    items: [
+                                        'If a question asks what to do with a faulty piece of equipment, the answer is to stop using it and arrange repair or replacement.',
+                                    ],
                                 },
                             ],
                         },
                     ],
-                    practiceQuestions: [],
                 },
-
-                // ─── CHAPTER ────────────────────────────────────────────────────────
                 {
-                    id: 'ch-5',
+                    id: 'ch-21',
                     number: 5,
-                    title: 'Professional Development',
-                    subtitle: 'S1734 — Professional image, SMART goals, continuing education, and trends research',
+                    title: 'Communication and Mentoring',
+                    subtitle: 'Red Seal Task A-4 (3 exam questions): workplace communication, feedback, anti-harassment and mentoring apprentices',
                     isFree: false,
-                    estimatedMinutes: 20,
+                    estimatedMinutes: 25,
                     sections: [
                         {
-                            id: 's5-1',
-                            title: '5.1 Building and Maintaining Your Professional Image',
+                            id: 's21-1',
+                            title: '5.1 Communication Techniques',
                             content: [
-                                { type: 'keyTerm', term: 'Professional image', definition: 'The totality of the impression you create through your appearance, attitude, communication, technical skill, and ongoing conduct — your personal brand as a hairstylist' },
-                                { type: 'paragraph', text: 'Your professional image is communicated in every interaction — before you speak a word. It includes your personal grooming, attire, posture, language, attitude, and the quality of your work. In a service industry built on aesthetics and trust, your personal presentation is your marketing.' },
                                 {
-                                    type: 'table', headers: ['Dimension', 'Professional Standard'], rows: [
-                                        ['Personal grooming', 'Clean, well-styled hair; clean nails; professional makeup if worn; neutral, non-offensive fragrance'],
-                                        ['Attire', 'Clean, stylish, and consistent with salon branding; functional (allows full range of movement); closed-toe shoes'],
-                                        ['Language', 'Speak clearly and professionally; avoid profanity, slang, or gossip; be positive and solution-focused'],
-                                        ['Attitude', 'Approach every client with genuine enthusiasm; maintain positivity even on difficult days; model the professionalism you expect from others'],
-                                        ['Portfolio', 'Maintain a curated portfolio of your best work (with client consent) for marketing and education'],
-                                        ['Punctuality', 'Arrive on time or early; communicate proactively if delayed; respect client and colleague time'],
-                                    ]
+                                    type: 'paragraph',
+                                    text: 'Clear communication prevents mistakes in a salon. It makes sure instructions are understood by everyone involved, whether they are clients, colleagues, apprentices, supervisors or product representatives.',
                                 },
-                                { type: 'keyTerm', term: 'Personal brand', definition: 'The unique combination of skills, appearance, personality, and values that defines who you are as a professional and distinguishes you in the marketplace' },
+                                {
+                                    type: 'keyTerm',
+                                    term: 'Active listening',
+                                    definition: 'Giving full attention to the speaker and showing you understand. It includes hearing, interpreting, reflecting, responding and paraphrasing.',
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Part of active listening', 'What you do'],
+                                    rows: [
+                                        ['Hearing', 'Give your full attention; stop other tasks'],
+                                        ['Interpreting', 'Work out what the person actually means'],
+                                        ['Reflecting', 'Repeat back the key feeling or point'],
+                                        ['Responding', 'Answer the question or concern directly'],
+                                        ['Paraphrasing', 'Restate in your own words to confirm understanding'],
+                                    ],
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Verbal', 'Non-verbal'],
+                                    rows: [
+                                        ['Tone, pace and volume', 'Eye contact and facial expression'],
+                                        ['Trade terminology used correctly and explained to clients', 'Open posture; arms not crossed'],
+                                        ['Open questions to invite detail', 'Nodding and giving the person space'],
+                                        ['Checking understanding with closed questions', 'Keeping a professional distance'],
+                                    ],
+                                },
+                                {
+                                    type: 'bullets',
+                                    items: [
+                                        'Ask a question when an instruction is unclear instead of guessing',
+                                        'Respond to feedback by taking corrective action',
+                                        'Be on time and attend safety and information meetings',
+                                        'Accept feedback without becoming defensive',
+                                    ],
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Exam tip',
+                                    items: [
+                                        'Paraphrasing is the best choice when a question asks how to confirm you understood a client or colleague.',
+                                    ],
+                                },
                             ],
                         },
                         {
-                            id: 's5-2',
-                            title: '5.2 SMART Goal Setting for Career Growth',
+                            id: 's21-2',
+                            title: '5.2 Respect, Diversity and Harassment',
                             content: [
-                                { type: 'paragraph', text: 'Goal setting is a critical professional skill. The SMART framework transforms vague ambitions into actionable, achievable plans.' },
                                 {
-                                    type: 'table', headers: ['Letter', 'Meaning', 'Example for a Hairstylist'], rows: [
-                                        ['S', 'Specific — clearly define exactly what you want to achieve', '"Build my balayage technique to a professional level"'],
-                                        ['M', 'Measurable — identify a concrete way to measure success', '"Complete 10 balayage services per month"'],
-                                        ['A', 'Achievable — realistic given your current skills, time, and resources', '"Practice on models twice per week"'],
-                                        ['R', 'Relevant — aligned with your broader career goals and values', '"Balayage is the most-requested colour service in my market"'],
-                                        ['T', 'Time-bound — set a specific deadline', '"Within 3 months of this certification"'],
-                                    ]
+                                    type: 'paragraph',
+                                    text: 'A salon team includes people of different ages, cultures, languages and abilities. Respect for diversity improves teamwork and client service.',
                                 },
-                                { type: 'paragraph', text: 'Career goals for hairstylists:' },
                                 {
-                                    type: 'bullets', items: [
-                                        'Short-term (0–1 year): pass the STO certification exam; master a new technique; build clientele to 30+ regulars',
-                                        'Medium-term (1–3 years): specialize in a service area; achieve full-time income from hairstyling; mentor apprentices',
-                                        'Long-term (3–5+ years): open a salon; teach at a vocational college; compete at provincial or national level; become a brand educator',
-                                    ]
+                                    type: 'table',
+                                    headers: ['Behaviour', 'Description', 'Response'],
+                                    rows: [
+                                        [
+                                            'Harassment',
+                                            'Unwelcome comments or conduct that a reasonable person would know is unwelcome; includes cyber bullying and offensive posts or messages',
+                                            'Report it to the supervisor or employer; do not retaliate; keep a record',
+                                        ],
+                                        [
+                                            'Discrimination',
+                                            'Unfair treatment based on a protected ground such as race, sex, age, disability or religion',
+                                            'Report it; treat everyone equally',
+                                        ],
+                                        [
+                                            'Conflict',
+                                            'Disagreement over tasks or behaviour',
+                                            'Stay calm, listen, discuss privately, and escalate if it is not resolved',
+                                        ],
+                                    ],
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Warning',
+                                    items: [
+                                        'Under Ontario law employers must have workplace harassment policies and respond to complaints. Never ignore a complaint or discuss it with clients.',
+                                    ],
                                 },
                             ],
                         },
                         {
-                            id: 's5-3',
-                            title: '5.3 Continuing Education and Industry Trends',
+                            id: 's21-3',
+                            title: '5.3 Mentoring Apprentices and New Staff',
                             content: [
-                                { type: 'paragraph', text: 'The beauty industry evolves constantly. Hairstylists who stop learning quickly become outdated. Ongoing education is both an ethical obligation (competency) and a business necessity.' },
                                 {
-                                    type: 'table', headers: ['Education Pathway', 'Description / Access'], rows: [
-                                        ['Trade shows and expos', 'International Beauty Show (New York), Premiere Orlando, Salon International (London) — hands-on demos, new products, competitions'],
-                                        ['Manufacturer education', 'Wella, Redken, L\'Oréal, Schwarzkopf, Kerastase, Olaplex — product-specific technique training, often free or low-cost'],
-                                        ['Advanced certifications', 'Balayage certification, extensions certification, precision cutting workshops, barbering cross-training'],
-                                        ['Online platforms', 'Bangstyle, BTC (Behind The Chair), Sam Villa Education, YouTube masterclasses, Instagram Lives'],
-                                        ['Professional associations', 'Ontario Cosmetology Association, Canadian Cosmetology Guild — networking, advocacy, continuing education'],
-                                        ['Competitions', 'Local, provincial, national hair competitions — refine technical skills and build portfolio'],
-                                    ]
+                                    type: 'paragraph',
+                                    text: 'Journeypersons are expected to teach apprentices and new hires. Mentoring has to be safe, structured and supportive.',
                                 },
-                                { type: 'paragraph', text: 'Staying current with trends requires active research:' },
+                                // {
+                                //     type: 'image',
+                                //     src: '/course-images/hairstylist/hairstylist-08-mentoring-steps.png',
+                                //     alt: 'Cycle diagram of demonstrate, practise, assess, feedback.',
+                                //     caption: 'A good lesson moves from demonstration to independent work.',
+                                // },
                                 {
-                                    type: 'bullets', items: [
-                                        'Follow key educators and stylists on Instagram, TikTok, and YouTube',
-                                        'Subscribe to trade publications (Salon Magazine, HairBrained, Modern Salon)',
-                                        'Watch fashion week coverage for emerging colour, cut, and style directions',
-                                        'Practice new techniques on mannequins before introducing to clients',
-                                        'Attend at minimum one trade event or manufacturer training per year',
-                                    ]
+                                    type: 'numbered',
+                                    items: [
+                                        'State the objective of the lesson',
+                                        'Connect the skill to the order of work in the salon',
+                                        'Explain who, what, where, when, why and how',
+                                        'Demonstrate the skill while explaining each step',
+                                        'Let the learner practise under guided, limited, then full independence',
+                                        'Give supportive and corrective feedback',
+                                        'Assess progress and follow up',
+                                        'Support their training within the apprenticeship timeline',
+                                    ],
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Learning style', 'How to teach it'],
+                                    rows: [
+                                        ['Visual', 'Show diagrams, photos and demonstrations'],
+                                        ['Auditory', 'Explain, discuss and ask questions'],
+                                        ['Kinesthetic', 'Let them practise the skill with their hands'],
+                                        ['Reading and writing', 'Give written steps and let them take notes'],
+                                    ],
+                                },
+                                {
+                                    type: 'bullets',
+                                    items: [
+                                        'Consider learning needs such as language skills or disabilities when planning a lesson',
+                                        'Practise on a mannequin before a live client',
+                                        'Supervise chemical services and razor work closely',
+                                        'Assess suitability and progress honestly during probation',
+                                    ],
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Exam tip',
+                                    items: [
+                                        'The best answer to an apprentice mistake is to correct it safely, explain why, and let them repeat the task under supervision.',
+                                    ],
                                 },
                             ],
                         },
                     ],
-                    practiceQuestions: [],
                 },
             ],
         },
-
-        // =========================================================================
-        // PART 2 — HAIR & SCALP SCIENCE
-        // =========================================================================
         {
             id: 'part-2',
-            title: 'Part 2: Hair & Scalp Science',
-            color: '#17A589',
-            description: 'Builds the scientific foundation for understanding hair structure, chemistry, and scalp health — essential context for every technical service.',
+            title: 'Part 2: Performs Hair and Scalp Care (MWA B)',
+            color: '#2E75B6',
+            description: 'Hair and scalp science, analysis, shampooing, conditioning and treatments.',
+            weight: '11 questions (9% of Total Exam)',
             chapters: [
-
-                // ─── CHAPTER ────────────────────────────────────────────────────────
                 {
                     id: 'ch-6',
                     number: 6,
@@ -905,8 +1111,6 @@ export const hairstylistCourse = {
                     ],
                     practiceQuestions: [],
                 },
-
-                // ─── CHAPTER ────────────────────────────────────────────────────────
                 {
                     id: 'ch-7',
                     number: 7,
@@ -1049,18 +1253,13 @@ export const hairstylistCourse = {
                 },
             ],
         },
-
-        // =========================================================================
-        // PART 3 — CUTTING AND STYLING
-        // =========================================================================
         {
             id: 'part-3',
-            title: 'Part 3: Cutting and Styling',
-            color: '#6C3483',
-            description: 'Covers all aspects of haircutting technique, thermal and wet styling, braiding, and the products used to achieve professional results.',
+            title: 'Part 3: Cuts Hair (MWA C)',
+            color: '#2874A6',
+            description: 'Cutting techniques, tools and theory, plus facial and nape hair trimming and razor work.',
+            weight: '24 questions (20% of Total Exam)',
             chapters: [
-
-                // ─── CHAPTER ────────────────────────────────────────────────────────
                 {
                     id: 'ch-8',
                     number: 8,
@@ -1378,8 +1577,15 @@ export const hairstylistCourse = {
                         },
                     ],
                 },
-
-                // ─── CHAPTER ────────────────────────────────────────────────────────
+            ],
+        },
+        {
+            id: 'part-4',
+            title: 'Part 4: Styles Hair (MWA D)',
+            color: '#1B4F72',
+            description: 'Wet and dry styling, thermal tools, braiding, products, updos and hair additions.',
+            weight: '16 questions (13% of Total Exam)',
+            chapters: [
                 {
                     id: 'ch-9',
                     number: 10,
@@ -1400,7 +1606,7 @@ export const hairstylistCourse = {
                                         ['Pin curls', 'Small sections of hair wound into flat circles against the scalp and pinned; dried and released', 'Pintail comb, duckbill clips or bobby pins, hood dryer', 'Soft waves, classic finger wave undulations, finger curl effects'],
                                         ['Finger waves', 'Damp hair molded into S-shaped wave pattern using fingers and a comb; held with clips while drying', 'Comb, rat-tail comb, duckbill clips or hair pins', 'Classic sculpted S-wave pattern; retro and editorial'],
                                         ['Molding / Sculpting', 'Damp hair smoothed or shaped into a specific form and allowed to dry in that shape', 'Tail comb, smoothing brush, hard-hold gel', 'Sleek ponytails, slicked edges, formed updos'],
-                                        ['Braiding / Weaving', 'Interlacing strands of hair in structured patterns while damp or dry', 'Hands, tail comb, elastic bands', 'Various braid styles; see Section 9.5'],
+                                        ['Braiding / Weaving', 'Interlacing strands of hair in structured patterns while damp or dry', 'Hands, tail comb, elastic bands', 'Various braid styles; see Section 10.5'],
                                     ]
                                 },
                                 {
@@ -1529,23 +1735,163 @@ export const hairstylistCourse = {
                     ],
                     practiceQuestions: [],
                 },
+                {
+                    id: 'ch-22',
+                    number: 11,
+                    title: 'Updos and Hair Additions',
+                    subtitle: 'Red Seal Task D-10 (updos and hair additions): foundation, support, securing and finishing',
+                    isFree: false,
+                    estimatedMinutes: 30,
+                    sections: [
+                        {
+                            id: 's22-1',
+                            title: '11.1 Design Principles and Preparation',
+                            content: [
+                                {
+                                    type: 'paragraph',
+                                    text: 'An updo is a style that gathers the hair up and secures it. It has to look balanced from every angle and stay in place for the event.',
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Design principle', 'Meaning in an updo'],
+                                    rows: [
+                                        ['Shape and form', 'The outline and volume of the finished style'],
+                                        ['Balance and symmetry', 'Even visual weight, or deliberate asymmetry'],
+                                        ['Line', 'Direction of the eye through the style'],
+                                        ['Rhythm and movement', 'Repeated shapes that guide the eye'],
+                                        ['Proportion', 'Size of the style relative to head, face and body'],
+                                        ['Emphasis (focal point)', 'Where the eye lands first'],
+                                        ['Texture and colour', 'Smooth or textured finish; colour placement'],
+                                    ],
+                                },
+                                {
+                                    type: 'bullets',
+                                    items: [
+                                        'Consult about the occasion, outfit, neckline and veil or accessories',
+                                        'Check hair length, texture, density and any additions needed',
+                                        'Prepare the hair: a day-old or lightly textured base holds pins better than very clean, slippery hair',
+                                        'Work in controlled sections to match the plan',
+                                    ],
+                                },
+                            ],
+                        },
+                        {
+                            id: 's22-2',
+                            title: '11.2 Foundation, Support and Securing',
+                            content: [
+                                // {
+                                //     type: 'image',
+                                //     src: '/course-images/hairstylist/hairstylist-09-updo-pin-lock.png',
+                                //     alt: 'Diagram of two pins crossed in an X to lock a section.',
+                                //     caption: 'Cross pins so they hold in place.',
+                                // },
+                                {
+                                    type: 'table',
+                                    headers: ['Technique', 'Purpose'],
+                                    rows: [
+                                        ['Back brushing', 'Light tension or volume at the base'],
+                                        ['Backcombing', 'Builds structure and grip for support'],
+                                        ['Ponytail or braided base', 'A stable anchor for a bun or twist'],
+                                        ['Padding or support aids', 'Adds volume without extra tension'],
+                                    ],
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Pin', 'Use'],
+                                    rows: [
+                                        ['Bobby pin (grip pin)', 'Secures sections and twists; ridged side faces the scalp or hair'],
+                                        ['Hairpin (U-pin)', 'Secures buns and loose sections without crimping'],
+                                        ['Decorative pins and clips', 'Ornamentation'],
+                                    ],
+                                },
+                                {
+                                    type: 'numbered',
+                                    items: [
+                                        'Section and prepare the hair',
+                                        'Build the foundation at the base (ponytail, braid or backcombed support)',
+                                        'Distribute the hair toward the focal point',
+                                        'Secure with pins, crossing them to lock, or use a sew-in method',
+                                        'Check the style from all sides',
+                                        'Add ornamentation as desired',
+                                        'Finish with hairspray and smooth flyaways',
+                                    ],
+                                },
+                                {
+                                    type: 'keyTerm',
+                                    term: 'Sew-in updo',
+                                    definition: 'A method where the hair is sewn to a braided or fixed base with thread for a very secure hold.',
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Problem', 'Likely cause', 'Correction'],
+                                    rows: [
+                                        ['Style slumps', 'Too little foundation or support', 'Rebuild the base with backcombing or a support aid'],
+                                        ['Visible pins', 'Placed on the surface', 'Slide pins underneath and cross them'],
+                                        ['Lopsided shape', 'Focal point drifted', 'Re-check from the front and both sides and re-centre'],
+                                        ['Pain or tension', 'Pins or sections pulled too tight', 'Release tension; keep it comfortable'],
+                                    ],
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Warning',
+                                    items: [
+                                        'Do not use excessive tension at the hairline; it can cause pain and traction hair loss.',
+                                        'Aerosol products are flammable; use them away from heat and ignition sources.',
+                                    ],
+                                },
+                            ],
+                        },
+                        {
+                            id: 's22-3',
+                            title: '11.3 Styles with Hair Additions',
+                            content: [
+                                {
+                                    type: 'paragraph',
+                                    text: 'Additions add length, volume or colour. The style should be planned around the addition and its attachment method.',
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Addition', 'Notes'],
+                                    rows: [
+                                        ['Clip-in', 'Quick to attach; hide the clips under a base section'],
+                                        ['Tape-in', 'Flat and discreet; avoid oils near the tape'],
+                                        ['Sew-in or weave', 'Sewn to a braided base; check tension'],
+                                        ['Fusion, pre-bonded, micro-link, nano-link', 'Attached in small sections near the root'],
+                                        ['Loop-and-lock, glue-in, glue-on', 'Specific manufacturer methods'],
+                                    ],
+                                },
+                                {
+                                    type: 'bullets',
+                                    items: [
+                                        'Blend the natural hair with the addition so no join is visible',
+                                        'Do not overload an area; spread the weight',
+                                        'Teach the client home care: how to brush, wash, sleep and style',
+                                        'Follow the manufacturer directions for every product',
+                                    ],
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Exam tip',
+                                    items: [
+                                        'If a question asks what to do first with an addition, the answer is consult and match the addition to the client and the style.',
+                                    ],
+                                },
+                            ],
+                        },
+                    ],
+                },
             ],
         },
-
-        // =========================================================================
-        // PART 4 — CHEMICAL SERVICES
-        // =========================================================================
         {
-            id: 'part-4',
-            title: 'Part 4: Chemical Services',
-            color: '#1B4F72',
-            description: 'Covers the chemistry and application of perming, relaxing, colouring, lightening, and hair extension services.',
+            id: 'part-5',
+            title: 'Part 5: Performs Chemical Texture Services on Hair (MWA E)',
+            color: '#117A65',
+            description: 'Perming and relaxing: chemistry, application, safety and troubleshooting.',
+            weight: '17 questions (14% of Total Exam)',
             chapters: [
-
-                // ─── CHAPTER ────────────────────────────────────────────────────────
                 {
                     id: 'ch-10',
-                    number: 11,
+                    number: 12,
                     title: 'Perming and Waving',
                     subtitle: 'S1739 & S1745 — Perm chemistry, rod types, wrapping patterns, processing, and neutralization',
                     isFree: false,
@@ -1553,7 +1899,7 @@ export const hairstylistCourse = {
                     sections: [
                         {
                             id: 's10-1',
-                            title: '11.1 Perm Chemistry: How Perms Work',
+                            title: '12.1 Perm Chemistry: How Perms Work',
                             content: [
                                 { type: 'paragraph', text: 'A permanent wave (perm) uses chemistry to permanently rearrange the internal structure of the hair shaft, creating a new wave or curl pattern. The process involves breaking disulfide bonds with a reducing agent, physically wrapping the hair into a new shape on perm rods, and re-forming the bonds in the new position with an oxidizing neutralizer.' },
                                 {
@@ -1583,7 +1929,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's10-2',
-                            title: '11.2 Perm Rods — Types, Sizes, and Curl Effect',
+                            title: '12.2 Perm Rods — Types, Sizes, and Curl Effect',
                             content: [
                                 {
                                     type: 'table', headers: ['Rod Type', 'Shape', 'Curl Effect', 'Best For'], rows: [
@@ -1613,7 +1959,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's10-3',
-                            title: '11.3 Wrapping Patterns and Techniques',
+                            title: '12.3 Wrapping Patterns and Techniques',
                             content: [
                                 {
                                     type: 'table', headers: ['Wrapping Pattern', 'Description', 'Effect / Best For'], rows: [
@@ -1637,7 +1983,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's10-4',
-                            title: '11.4 Perm Application Process',
+                            title: '12.4 Perm Application Process',
                             content: [
                                 {
                                     type: 'numbered', items: [
@@ -1668,11 +2014,9 @@ export const hairstylistCourse = {
                     ],
                     practiceQuestions: [],
                 },
-
-                // ─── CHAPTER ───────────────────────────────────────────────────────
                 {
                     id: 'ch-11',
-                    number: 12,
+                    number: 13,
                     title: 'Hair Relaxing',
                     subtitle: 'S1739 & S1745 — Relaxer chemistry, types, application, neutralizing, and retouch procedures',
                     isFree: false,
@@ -1680,7 +2024,7 @@ export const hairstylistCourse = {
                     sections: [
                         {
                             id: 's11-1',
-                            title: '12.1 Relaxer Chemistry and Types',
+                            title: '13.1 Relaxer Chemistry and Types',
                             content: [
                                 { type: 'paragraph', text: 'Chemical relaxers permanently straighten curly and coily hair by breaking and permanently rearranging the hair\'s disulfide bonds. Unlike perms (which re-form bonds in a new shape using neutralization), hydroxide relaxers cause a permanent, irreversible change called lanthionization.' },
                                 {
@@ -1705,7 +2049,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's11-2',
-                            title: '12.2 Relaxer Application: Virgin vs. Retouch',
+                            title: '13.2 Relaxer Application: Virgin vs. Retouch',
                             content: [
                                 {
                                     type: 'table', headers: ['Service Type', 'Application Method', 'Key Considerations'], rows: [
@@ -1732,7 +2076,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's11-3',
-                            title: '12.3 Relaxer Contraindications and Safety Protocols',
+                            title: '13.3 Relaxer Contraindications and Safety Protocols',
                             content: [
                                 {
                                     type: 'table', headers: ['Contraindication', 'Reason'], rows: [
@@ -1759,11 +2103,18 @@ export const hairstylistCourse = {
                     ],
                     practiceQuestions: [],
                 },
-
-                // ─── CHAPTER ───────────────────────────────────────────────────────
+            ],
+        },
+        {
+            id: 'part-6',
+            title: 'Part 6: Alters Hair Colour (MWA F)',
+            color: '#7D3C98',
+            description: 'Colour theory, colouring and lightening, and colour correction.',
+            weight: '25 questions (21% of Total Exam)',
+            chapters: [
                 {
                     id: 'ch-12',
-                    number: 13,
+                    number: 14,
                     title: 'Hair Colouring and Lightening',
                     subtitle: 'S1740 & S1746 — Colour theory, melanin, product types, formulation, correction, and application',
                     isFree: false,
@@ -1771,7 +2122,7 @@ export const hairstylistCourse = {
                     sections: [
                         {
                             id: 's12-1',
-                            title: '13.1 Colour Theory and the Level System',
+                            title: '14.1 Colour Theory and the Level System',
                             content: [
                                 { type: 'keyTerm', term: 'Level', definition: 'The degree of lightness or darkness of a hair colour, on a scale of 1 (black) to 10 (lightest blonde) — or up to 12 in some systems. Level describes ONLY the lightness/darkness dimension, NOT the tone.' },
                                 { type: 'keyTerm', term: 'Tone (hue)', definition: 'The visible colour or warmth/coolness of hair — described as warm (gold, red, copper, orange), cool (ash, blue-based, pearl), or neutral. Tone is separate from level.' },
@@ -1815,7 +2166,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's12-2',
-                            title: '13.2 Natural Melanin and the Chemistry of Hair Colour',
+                            title: '14.2 Natural Melanin and the Chemistry of Hair Colour',
                             content: [
                                 {
                                     type: 'table', headers: ['Melanin Type', 'Colour Produced', 'Location', 'Effect of Age/Genetics'], rows: [
@@ -1837,7 +2188,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's12-3',
-                            title: '13.3 Types of Hair Colour — Depth, Durability, and Chemistry',
+                            title: '14.3 Types of Hair Colour — Depth, Durability, and Chemistry',
                             content: [
                                 {
                                     type: 'table', headers: ['Type', 'How It Works', 'Durability', 'Lift Capability', 'Developer Needed?', 'Best For'], rows: [
@@ -1853,7 +2204,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's12-4',
-                            title: '13.4 Developer (Hydrogen Peroxide) — Volumes and Effects',
+                            title: '14.4 Developer (Hydrogen Peroxide) — Volumes and Effects',
                             content: [
                                 {
                                     type: 'table', headers: ['Volume', 'Hydrogen Peroxide %', 'Lift Effect', 'Best Used For'], rows: [
@@ -1877,7 +2228,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's12-5',
-                            title: '13.5 Formulation and the Law of Colour',
+                            title: '14.5 Formulation and the Law of Colour',
                             content: [
                                 { type: 'keyTerm', term: 'Law of Colour', definition: 'The three primary colours in pigment theory — red, yellow, and blue — combine to produce all other colours. Mixing complementary colours (opposites on the colour wheel) produces brown or grey (neutralization). This principle governs all colour formulation decisions.' },
                                 {
@@ -1917,7 +2268,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's12-6',
-                            title: '13.6 Highlights, Balayage, and Techniques',
+                            title: '14.6 Highlights, Balayage, and Techniques',
                             content: [
                                 {
                                     type: 'table', headers: ['Technique', 'Method', 'Result', 'Client Profile'], rows: [
@@ -1944,7 +2295,7 @@ export const hairstylistCourse = {
                 },
                 {
                     id: 'ch-18',
-                    number: 14,
+                    number: 15,
                     title: 'Colour Correction',
                     subtitle: 'Red Seal Task F-15 (9 exam questions): determine the process, remove unwanted colour, complete the correction',
                     isFree: false,
@@ -1952,7 +2303,7 @@ export const hairstylistCourse = {
                     sections: [
                         {
                             id: 's18-1',
-                            title: '14.1 Determining the Process',
+                            title: '15.1 Determining the Process',
                             content: [
                                 {
                                     type: 'paragraph',
@@ -1988,7 +2339,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's18-2',
-                            title: '14.2 Removing Unwanted Colour',
+                            title: '15.2 Removing Unwanted Colour',
                             content: [
                                 {
                                     type: 'keyTerm',
@@ -2042,7 +2393,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's18-3',
-                            title: '14.3 Completing the Correction',
+                            title: '15.3 Completing the Correction',
                             content: [
                                 {
                                     type: 'image',
@@ -2114,11 +2465,18 @@ export const hairstylistCourse = {
                         },
                     ],
                 },
-
-                // ─── CHAPTER ───────────────────────────────────────────────────────
+            ],
+        },
+        {
+            id: 'part-7',
+            title: 'Part 7: Performs Specialized Services (MWA G)',
+            color: '#B9770E',
+            description: 'Extensions, wigs and hairpieces, and basic services on the face and nape.',
+            weight: '6 questions (5% of Total Exam)',
+            chapters: [
                 {
                     id: 'ch-13',
-                    number: 15,
+                    number: 16,
                     title: 'Hair Extensions',
                     subtitle: 'S1746 — Extension types, application methods, maintenance, and removal',
                     isFree: false,
@@ -2126,7 +2484,7 @@ export const hairstylistCourse = {
                     sections: [
                         {
                             id: 's13-1',
-                            title: '15.1 Extension Hair Types and Selection',
+                            title: '16.1 Extension Hair Types and Selection',
                             content: [
                                 {
                                     type: 'table', headers: ['Hair Type', 'Characteristics', 'Advantages', 'Limitations'], rows: [
@@ -2148,7 +2506,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's13-2',
-                            title: '15.2 Application Methods Comparison',
+                            title: '16.2 Application Methods Comparison',
                             content: [
                                 {
                                     type: 'table', headers: ['Method', 'How Applied', 'Duration', 'Maintenance / Removal', 'Hair Type Suitability', 'Key Precaution'], rows: [
@@ -2164,7 +2522,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's13-3',
-                            title: '15.3 Extension Maintenance and Contraindications',
+                            title: '16.3 Extension Maintenance and Contraindications',
                             content: [
                                 { type: 'paragraph', text: 'Client homecare instructions for extensions:' },
                                 {
@@ -2191,8 +2549,157 @@ export const hairstylistCourse = {
                     practiceQuestions: [],
                 },
                 {
+                    id: 'ch-23',
+                    number: 17,
+                    title: 'Wigs and Hairpieces',
+                    subtitle: 'Red Seal Task G-16 (4 exam questions): selecting, fitting, customizing and maintaining wigs, hairpieces and extensions',
+                    isFree: false,
+                    estimatedMinutes: 30,
+                    sections: [
+                        {
+                            id: 's23-1',
+                            title: '17.1 Selecting Wigs and Hairpieces',
+                            content: [
+                                {
+                                    type: 'table',
+                                    headers: ['Type', 'Characteristics', 'Care and styling'],
+                                    rows: [
+                                        [
+                                            'Synthetic',
+                                            'Man-made fibre; holds its style; cannot be coloured; limited heat tolerance',
+                                            'Wash gently, air dry, avoid heat unless it is heat-friendly',
+                                        ],
+                                        [
+                                            'Human hair',
+                                            'Natural hair; can be coloured and heat styled; more expensive',
+                                            'Treat like natural hair with gentler products',
+                                        ],
+                                        ['Animal hair', 'Blends or special types; less common', 'Follow manufacturer directions'],
+                                        ['Hand-made (hand-tied)', 'Hairs tied individually to a cap; natural movement', 'Gentle handling; costly'],
+                                        ['Machine-made', 'Wefted hair sewn to a cap; more affordable', 'More volume, less natural movement'],
+                                    ],
+                                },
+                                {
+                                    type: 'numbered',
+                                    items: [
+                                        'Consult about the reason for the piece, such as fashion, thinning or medical hair loss',
+                                        'Match density, texture and colour to the client\'s hair, or choose a deliberate special effect',
+                                        'Consider skin tone and personal style',
+                                        'Give a cost estimate before ordering',
+                                        'Choose the fastening method for comfort, ease of use and maintenance',
+                                        'Check for sensitivities to adhesives before using them',
+                                    ],
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Exam tip',
+                                    items: [
+                                        'For clients with medical hair loss, be sensitive and private. Discuss cost and any insurance receipts before ordering.',
+                                    ],
+                                },
+                            ],
+                        },
+                        {
+                            id: 's23-2',
+                            title: '17.2 Fitting and Customizing',
+                            content: [
+                                // {
+                                //     type: 'image',
+                                //     src: '/course-images/hairstylist/hairstylist-10-wig-head-measurements.png',
+                                //     alt: 'Head diagram showing the three measurements used for fitting.',
+                                //     caption: 'Measure before you order or fit.',
+                                // },
+                                {
+                                    type: 'table',
+                                    headers: ['Measurement', 'From to'],
+                                    rows: [
+                                        ['Hairline to nape', 'Front hairline over the top and down to the nape'],
+                                        ['Ear to ear', 'Across the top of the head from one ear to the other'],
+                                        ['Temple to temple', 'Around the back from one temple to the other'],
+                                    ],
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Fastener', 'Notes'],
+                                    rows: [
+                                        ['Tape', 'Common for lace fronts and hair systems; patch test first'],
+                                        ['Clips and combs', 'Attach to natural hair; can pull on fragile hair'],
+                                        ['Adhesives', 'Follow manufacturer directions and use removers; do not pull'],
+                                        ['Bobby pins', 'Secure the edge or the base of the piece'],
+                                    ],
+                                },
+                                {
+                                    type: 'numbered',
+                                    items: [
+                                        'Measure and select the right size',
+                                        'Place the piece for form and balance',
+                                        'Apply fasteners as directed',
+                                        'Adjust for comfort and fit',
+                                        'Cut, thin or layer to blend with the client\'s style',
+                                        'Decide whether colour is possible by fibre type, then colour using the correct method',
+                                        'Finish with thermal and styling tools suited to the fibre',
+                                    ],
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Warning',
+                                    items: [
+                                        'Do not colour or heat style a synthetic fibre unless the manufacturer says it is safe.',
+                                        'Never cut a piece until the fit and placement are settled.',
+                                    ],
+                                },
+                            ],
+                        },
+                        {
+                            id: 's23-3',
+                            title: '17.3 Maintenance and Removal',
+                            content: [
+                                {
+                                    type: 'table',
+                                    headers: ['Step', 'Guidance'],
+                                    rows: [
+                                        [
+                                            'Remove',
+                                            'Choose the method for the type of product; follow manufacturer directions; avoid pulling natural hair or the scalp',
+                                        ],
+                                        [
+                                            'Clean',
+                                            'Use products made for the type; synthetics in cool water and air dry; human hair like natural hair',
+                                        ],
+                                        ['Retouch', 'Colour the piece or the client\'s regrowth as needed'],
+                                        ['Reposition and reattach', 'Adjust for hair growth and attach again as directed'],
+                                        ['Educate', 'Show the client how to brush, wash, store and protect the piece'],
+                                    ],
+                                },
+                                // {
+                                //     type: 'image',
+                                //     src: '/course-images/hairstylist/hairstylist-11-wig-care.png',
+                                //     alt: 'Care steps for a wig: brush, wash, rinse, dry on stand.',
+                                //     caption: 'Store on a stand to protect the shape.',
+                                // },
+                                {
+                                    type: 'bullets',
+                                    items: [
+                                        'Remove adhesives with the correct remover; never rip off a bonded piece',
+                                        'Brush gently from the ends up',
+                                        'Let pieces dry completely on a stand',
+                                        'Inspect the scalp and natural hair at every appointment',
+                                    ],
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Exam tip',
+                                    items: [
+                                        'Use the manufacturer directions for the type of piece for any removal, cleaning or reattachment question.',
+                                    ],
+                                },
+                            ],
+                        },
+                    ],
+                },
+                {
                     id: 'ch-19',
-                    number: 16,
+                    number: 18,
                     title: 'Face and Nape Services: Hair Removal and Facial Hair Colour',
                     subtitle: 'Red Seal Task G-17 (2 exam questions): depilatory services and colouring facial hair',
                     isFree: false,
@@ -2200,7 +2707,7 @@ export const hairstylistCourse = {
                     sections: [
                         {
                             id: 's19-1',
-                            title: '16.1 Depilatory Services',
+                            title: '18.1 Depilatory Services',
                             content: [
                                 {
                                     type: 'paragraph',
@@ -2255,7 +2762,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's19-2',
-                            title: '16.2 Colouring Facial Hair',
+                            title: '18.2 Colouring Facial Hair',
                             content: [
                                 {
                                     type: 'paragraph',
@@ -2294,21 +2801,491 @@ export const hairstylistCourse = {
                 },
             ],
         },
-
-        // =========================================================================
-        // PART 5 — EXAM PREPARATION
-        // =========================================================================
         {
-            id: 'part-5',
-            title: 'Part 5: Exam Preparation',
+            id: 'part-8',
+            title: 'Part 8: Performs Salon Operations (MWA H)',
+            color: '#566573',
+            description: 'Business operations, front desk responsibilities, marketing and professional development.',
+            weight: '7 questions (6% of Total Exam)',
+            chapters: [
+                {
+                    id: 'ch-4',
+                    number: 19,
+                    title: 'Entrepreneurial Skills and Business Operations',
+                    subtitle: 'S1733 & S1741 — Client service, financial management, communication, and salon business models',
+                    isFree: false,
+                    estimatedMinutes: 30,
+                    sections: [
+                        {
+                            id: 's4-1',
+                            title: '19.1 The Hairstylist\'s Roles and Responsibilities',
+                            content: [
+                                { type: 'paragraph', text: 'Understanding the legal framework that governs employment and apprenticeship in Ontario is essential for all hairstylists.' },
+                                { type: 'keyTerm', term: 'Apprenticeship training agreement', definition: 'A legal document between an apprentice and their employer/sponsor, registered with Skilled Trades Ontario and the Ministry, outlining training obligations, wages, and duration' },
+                                { type: 'keyTerm', term: 'Training Standard', definition: 'The official document published by Skilled Trades Ontario that defines all the competencies (knowledge and skills) required to achieve certification in a trade' },
+                                { type: 'keyTerm', term: 'Red Seal Occupational Standard (RSOS)', definition: 'The national standard that describes the tasks, sub-tasks, skills and knowledge of a Red Seal trade — the basis for Red Seal examinations. It replaced the National Occupational Analysis (NOA).' },
+                                {
+                                    type: 'table', headers: ['Legislation / Body', 'What It Governs'], rows: [
+                                        ['Building Opportunities in the Skilled Trades Act, 2021 (BOSTA)', 'Establishes Skilled Trades Ontario; governs apprenticeship and trade certification in Ontario'],
+                                        ['Employment Standards Act (ESA)', 'Minimum wage, hours of work, overtime, vacation pay, public holidays, termination notice, parental leave'],
+                                        ['Occupational Health and Safety Act (OHSA)', 'Workplace safety obligations for employers and employees'],
+                                        ['Human Rights Code (Ontario)', 'Prohibits discrimination in employment and services'],
+                                        ['Workplace Safety and Insurance Act (WSIA)', 'Workplace injury insurance and compensation (WSIB)'],
+                                        ['Personal Information Protection and Electronic Documents Act (PIPEDA)', 'Privacy of client records and personal information'],
+                                    ]
+                                },
+                            ],
+                        },
+                        {
+                            id: 's4-2',
+                            title: '19.2 Customer Service Excellence',
+                            content: [
+                                { type: 'paragraph', text: 'Outstanding client service is the foundation of a successful hairstyling career. Technical skill alone does not build a loyal clientele — the client experience does.' },
+                                {
+                                    type: 'table', headers: ['Stage of Client Visit', 'Professional Service Standard'], rows: [
+                                        ['Arrival / Greeting', 'Acknowledge client within 30 seconds; greet by name if known; offer refreshment; introduce yourself if first visit'],
+                                        ['Consultation', 'Give full attention; ask open-ended questions; listen actively; confirm the service plan before proceeding'],
+                                        ['Service', 'Work efficiently and confidently; update the client on progress; check for comfort (temperature, pressure, positioning)'],
+                                        ['Completion', 'Show the finished result from multiple angles; recommend homecare products; explain styling technique used'],
+                                        ['Checkout', 'Process payment accurately; pre-book next appointment; thank the client by name; invite them to return'],
+                                    ]
+                                },
+                                { type: 'keyTerm', term: 'Pre-booking', definition: "The practice of scheduling the client's next appointment before they leave the salon — the single most effective retention strategy; increases client lifetime value and predictable income" },
+                                { type: 'keyTerm', term: 'Upselling', definition: 'Recommending a higher-value service or upgraded product that will better meet the client\'s needs — must be genuine and benefit-focused, never pressure-based' },
+                                { type: 'keyTerm', term: 'Retail recommendation', definition: 'Suggesting specific professional retail products that address the client\'s hair needs — an ethical and effective way to extend the client\'s experience beyond the salon' },
+                                { type: 'paragraph', text: 'Handling client complaints professionally:' },
+                                {
+                                    type: 'bullets', items: [
+                                        'Listen fully without interrupting or becoming defensive',
+                                        'Acknowledge the client\'s feelings — "I understand your concern, and I want to make this right"',
+                                        'Offer a concrete solution (redo service, partial refund, complimentary treatment)',
+                                        'Document the complaint and outcome on the client record',
+                                        'Follow up by phone or text to ensure satisfaction',
+                                        'Use complaints as learning opportunities to improve your practice',
+                                    ]
+                                },
+                            ],
+                        },
+                        {
+                            id: 's4-3',
+                            title: '19.3 Financial Operations in the Salon',
+                            content: [
+                                {
+                                    type: 'bullets', items: [
+                                        'Maintain and balance a float (the starting cash in the till at the beginning of each shift)',
+                                        'Process credit, debit, e-transfer, and cash transactions accurately',
+                                        'Issue correct receipts for every transaction',
+                                        'Reconcile end-of-day sales against the appointment book and receipts',
+                                        'Track retail sales separately from service sales for accurate inventory management',
+                                        'Document all services performed on the client record card (date, service, products used, price)',
+                                    ]
+                                },
+                                { type: 'keyTerm', term: 'Float', definition: 'A set amount of cash kept in the till at the start of each business day to enable making change — must be balanced at the start and end of every shift' },
+                                { type: 'paragraph', text: 'Cancellation and no-show policies protect salon revenue:' },
+                                {
+                                    type: 'bullets', items: [
+                                        'A standard cancellation policy typically requires 24–48 hours notice',
+                                        'Credit card deposits or fees for late cancellations are industry standard',
+                                        'No-show fees may be charged for clients who do not appear and do not call',
+                                        'Consistent, professional enforcement of the policy is key',
+                                    ]
+                                },
+                            ],
+                        },
+                        {
+                            id: 's4-4',
+                            title: '19.4 Communication Skills for Hairstylists',
+                            content: [
+                                {
+                                    type: 'table', headers: ['Communication Skill', 'Application in the Salon'], rows: [
+                                        ['Active listening', 'Give full attention; maintain eye contact; do not interrupt; paraphrase to confirm understanding'],
+                                        ['Open-ended questions', "Invite the client to describe their wishes: 'Tell me about your ideal style' or 'What do you love and what would you change?'"],
+                                        ['Closed-ended questions', "Use to confirm specific details: 'Did you say you wanted the length to stay at your shoulders?' — yes/no answer"],
+                                        ['Non-verbal cues', 'Maintain open, confident posture; smile; nod to show engagement; mirror the client\'s energy level appropriately'],
+                                        ['Vocabulary alignment', 'Use language the client understands; avoid technical jargon without explanation'],
+                                        ['Managing expectations', 'Be honest about what is achievable in one visit; show photos of realistic results; explain any limitations'],
+                                    ]
+                                },
+                                { type: 'keyTerm', term: 'Consultation', definition: 'A structured conversation held before every service to assess the client\'s hair condition, understand their goals, discuss realistic outcomes, and obtain informed consent — the most important step in any service' },
+                            ],
+                        },
+                        {
+                            id: 's4-5',
+                            title: '19.5 Salon Business Models and Career Paths',
+                            content: [
+                                {
+                                    type: 'table', headers: ['Business Model', 'Description', 'Financial Structure'], rows: [
+                                        ['Employee', 'Work for the salon owner on a scheduled basis', 'Receives hourly wage or salary; employer pays CPP, EI, overhead, products'],
+                                        ['Commission-based', 'Employed by salon; paid a percentage of services performed', 'Typically 40–60% commission on services; employer provides all overhead'],
+                                        ['Booth rental', 'Rents a station/chair from salon owner; operates independently', 'Pays fixed rent to salon owner; keeps all service and retail revenue; pays own product and supply costs; self-employed'],
+                                        ['Salon owner', 'Owns and manages the salon business', 'Revenue from all services and retail minus all operating costs (rent, staff, products, insurance, utilities, etc.)'],
+                                        ['Mobile / independent contractor', 'Travels to clients or works without a fixed location', 'Sets own rates; responsible for all expenses and tax obligations'],
+                                    ]
+                                },
+                                { type: 'paragraph', text: 'Advanced marketing and client retention (Level 2):' },
+                                {
+                                    type: 'bullets', items: [
+                                        'Social media presence: post high-quality before/after photos (with client consent) on Instagram, TikTok, and Pinterest',
+                                        'Google Business Profile: manage your listing; respond to all reviews professionally',
+                                        'Referral programs: reward existing clients with discounts for referring new clients',
+                                        'Email and text marketing: appointment reminders, seasonal promotions, birthday offers',
+                                        'Loyalty programs: punch cards or digital rewards for repeat clients',
+                                        'Photography: build a strong portfolio of your work for marketing and education',
+                                    ]
+                                },
+                            ],
+                        },
+                    ],
+                    practiceQuestions: [],
+                },
+                {
+                    id: 'ch-24',
+                    number: 20,
+                    title: 'Front Desk Responsibilities',
+                    subtitle: 'Red Seal Task H-18 (4 exam questions): communication, booking, client interaction, payments, inventory and retail',
+                    isFree: false,
+                    estimatedMinutes: 35,
+                    sections: [
+                        {
+                            id: 's24-1',
+                            title: '20.1 Communication, Booking and Client Interaction',
+                            content: [
+                                {
+                                    type: 'paragraph',
+                                    text: 'The front desk is the first impression of the salon. Every contact follows salon policy and is handled professionally.',
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Channel', 'Professional standard'],
+                                    rows: [
+                                        ['Telephone', 'Greet with salon name and your name; take accurate messages; return calls promptly'],
+                                        ['Text and online messaging', 'Reply in a timely, professional tone; confirm details in writing'],
+                                        ['Verbal (in person)', 'Greet clients, listen, answer with courtesy'],
+                                    ],
+                                },
+                                {
+                                    type: 'numbered',
+                                    items: [
+                                        'Greet the client by name if you know it',
+                                        'Identify what the client needs',
+                                        'Collect the details of the services requested',
+                                        'Check the stylist and time needed for the services',
+                                        'Give the client price and preparation information',
+                                        'Record details in the booking system',
+                                        'Confirm the appointment',
+                                    ],
+                                },
+                                {
+                                    type: 'bullets',
+                                    items: [
+                                        'Allow the correct time for each service, including add-on services',
+                                        'Mention promotions or add-ons only when they fit the client',
+                                        'Send reminders as policy dictates',
+                                        'Pre-book the next visit before the client leaves',
+                                    ],
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Client concern', 'Response'],
+                                    rows: [
+                                        ['Long wait', 'Apologize, give an honest time, offer a drink or a reschedule'],
+                                        ['Unhappy with a result', 'Listen reflectively, confirm the concern, follow salon policy for a fix'],
+                                        ['Billing question', 'Review the receipt calmly and explain each item'],
+                                    ],
+                                },
+                            ],
+                        },
+                        {
+                            id: 's24-2',
+                            title: '20.2 Financial Transactions',
+                            content: [
+                                {
+                                    type: 'paragraph',
+                                    text: 'Costs are calculated from services, retail items, taxes, discounts and any other fees. Payment can be cash, debit, credit, gift cards or online payment.',
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Example', 'Calculation'],
+                                    rows: [
+                                        ['Service $85, 20% promotion', '$85 × 0.80 = $68.00'],
+                                        ['Add 13% HST (Ontario) to $68.00', '$68.00 × 0.13 = $8.84; total $76.84'],
+                                        ['Retail product $24.00 with 13% HST', '$24.00 × 1.13 = $27.12'],
+                                        ['Cash payment of $100 for $76.84', 'Change $23.16'],
+                                    ],
+                                },
+                                {
+                                    type: 'numbered',
+                                    items: [
+                                        'Calculate the cost of services and products',
+                                        'Apply any discount before tax as salon policy states',
+                                        'Add applicable tax',
+                                        'Choose the payment method',
+                                        'Process the sale with the point-of-sale equipment',
+                                        'Give a receipt and thank the client',
+                                    ],
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Exam tip',
+                                    items: [
+                                        'Always apply a percentage discount to the price first, then calculate tax, unless the question tells you otherwise.',
+                                        'Tax rates can change, so use the rate given in the question.',
+                                    ],
+                                },
+                            ],
+                        },
+                        {
+                            id: 's24-3',
+                            title: '20.3 Inventory, Pricing and Retail Displays',
+                            content: [
+                                {
+                                    type: 'table',
+                                    headers: ['Task', 'Method'],
+                                    rows: [
+                                        ['Count stock', 'Physically or electronically at regular intervals'],
+                                        ['Track levels', 'Compare stock with sales to find shortages or surpluses'],
+                                        ['Order products', 'By phone, from a sales representative or online, following salon policy'],
+                                        ['Check deliveries', 'Match the delivery against the invoice and report differences'],
+                                    ],
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Pricing term', 'Meaning', 'Example'],
+                                    rows: [
+                                        ['Markup', 'Amount added to the cost price to reach the selling price', 'Cost $15; markup 100% gives $30'],
+                                        ['Markdown', 'Reduction from the selling price', '$30 less 25% = $22.50'],
+                                        ['MSRP', 'Manufacturer suggested retail price', 'Starting point for retail pricing'],
+                                    ],
+                                },
+                                // {
+                                //     type: 'image',
+                                //     src: '/course-images/hairstylist/hairstylist-12-retail-display.png',
+                                //     alt: 'Tidy retail shelf with labelled sections.',
+                                //     caption: 'A clean, well-lit display builds sales.',
+                                // },
+                                {
+                                    type: 'bullets',
+                                    items: [
+                                        'Keep displays clean, dusted, front-facing and fully stocked',
+                                        'Group products by purpose or brand',
+                                        'Place new or featured products at eye level',
+                                        'Remove damaged or expired products',
+                                    ],
+                                },
+                            ],
+                        },
+                    ],
+                },
+                {
+                    id: 'ch-25',
+                    number: 21,
+                    title: 'Business Fundamentals and Marketing',
+                    subtitle: 'Red Seal Task H-19 (3 exam questions): business plans, professionalism and marketing services and products',
+                    isFree: false,
+                    estimatedMinutes: 30,
+                    sections: [
+                        {
+                            id: 's25-1',
+                            title: '21.1 Developing a Business Plan',
+                            content: [
+                                {
+                                    type: 'table',
+                                    headers: ['Ownership model', 'Key features'],
+                                    rows: [
+                                        ['Sole proprietorship', 'One owner; simple; personal liability for debts'],
+                                        ['Partnership', 'Two or more owners share profits, decisions and liability'],
+                                        ['Corporation', 'Separate legal entity; limited liability for owners; more paperwork'],
+                                        ['Franchise', 'License to use an established brand and system; fees and rules apply'],
+                                        ['Booth (chair) rental', 'Self-employed stylist rents space and keeps own revenue; pays own costs'],
+                                    ],
+                                },
+                                {
+                                    type: 'numbered',
+                                    items: [
+                                        'Research ownership models and choose one',
+                                        'Do market research',
+                                        'Identify the target market and location',
+                                        'Develop the business identity and brand',
+                                        'Create a marketing plan and budget',
+                                        'Review the plan regularly',
+                                    ],
+                                },
+                                {
+                                    type: 'table',
+                                    headers: ['Market research factor', 'Why it matters'],
+                                    rows: [
+                                        ['Population and demographics', 'Who lives or works nearby and can use the salon'],
+                                        ['Competition', 'Other salons and the services they offer'],
+                                        ['Average income', 'What clients can pay for services'],
+                                        ['Location', 'Visibility, parking, transit and rent'],
+                                    ],
+                                },
+                                {
+                                    type: 'keyTerm',
+                                    term: 'Brand identity',
+                                    definition: 'The name, logo, colours, decor, signage and tone that make a business recognizable.',
+                                },
+                            ],
+                        },
+                        {
+                            id: 's25-2',
+                            title: '21.2 Presenting Professionalism',
+                            content: [
+                                {
+                                    type: 'bullets',
+                                    items: [
+                                        'Be accountable, reliable, punctual, confidential and honest',
+                                        'Maintain a professional image in person and on social media',
+                                        'Keep skills current through seminars, workshops, conferences and in-salon training',
+                                        'Attend trade shows and network with other professionals',
+                                    ],
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Warning',
+                                    items: ['Never post client photos without consent.', 'Never discuss clients or employers negatively online.'],
+                                },
+                            ],
+                        },
+                        {
+                            id: 's25-3',
+                            title: '21.3 Marketing Products and Services',
+                            content: [
+                                {
+                                    type: 'table',
+                                    headers: ['Strategy', 'Example'],
+                                    rows: [
+                                        ['Set goals', 'A monthly target for retail and service sales'],
+                                        ['Visual focal points', 'Signage, samples, posters'],
+                                        ['Features and benefits', 'Explain how a product solves the client\'s problem'],
+                                        ['Home-care recommendations', 'Suggest products suited to the service performed'],
+                                        ['Add-on services', 'Treatments, glosses and specialty services'],
+                                        ['Pre-booking', 'Schedules the next visit before the client leaves'],
+                                        ['Referrals and loyalty', 'Reward clients who refer others'],
+                                        ['Social media', 'Share results with consent; follow salon policy'],
+                                    ],
+                                },
+                                // {
+                                //     type: 'image',
+                                //     src: '/course-images/hairstylist/hairstylist-13-marketing-funnel.png',
+                                //     alt: 'Funnel diagram from attention to repeat client.',
+                                //     caption: 'Each step helps turn a visitor into a loyal client.',
+                                // },
+                                {
+                                    type: 'numbered',
+                                    items: [
+                                        'Set a sales goal',
+                                        'Recommend based on the client\'s needs',
+                                        'Explain features and benefits',
+                                        'Offer add-on services where useful',
+                                        'Pre-book the next appointment',
+                                        'Track results and adjust',
+                                    ],
+                                },
+                                {
+                                    type: 'infoBox',
+                                    title: 'Exam tip',
+                                    items: [
+                                        'Recommending a product for home use must be based on the client\'s needs and hair, not just on profit.',
+                                    ],
+                                },
+                            ],
+                        },
+                    ],
+                },
+                {
+                    id: 'ch-5',
+                    number: 22,
+                    title: 'Professional Development',
+                    subtitle: 'S1734 — Professional image, SMART goals, continuing education, and trends research',
+                    isFree: false,
+                    estimatedMinutes: 20,
+                    sections: [
+                        {
+                            id: 's5-1',
+                            title: '22.1 Building and Maintaining Your Professional Image',
+                            content: [
+                                { type: 'keyTerm', term: 'Professional image', definition: 'The totality of the impression you create through your appearance, attitude, communication, technical skill, and ongoing conduct — your personal brand as a hairstylist' },
+                                { type: 'paragraph', text: 'Your professional image is communicated in every interaction — before you speak a word. It includes your personal grooming, attire, posture, language, attitude, and the quality of your work. In a service industry built on aesthetics and trust, your personal presentation is your marketing.' },
+                                {
+                                    type: 'table', headers: ['Dimension', 'Professional Standard'], rows: [
+                                        ['Personal grooming', 'Clean, well-styled hair; clean nails; professional makeup if worn; neutral, non-offensive fragrance'],
+                                        ['Attire', 'Clean, stylish, and consistent with salon branding; functional (allows full range of movement); closed-toe shoes'],
+                                        ['Language', 'Speak clearly and professionally; avoid profanity, slang, or gossip; be positive and solution-focused'],
+                                        ['Attitude', 'Approach every client with genuine enthusiasm; maintain positivity even on difficult days; model the professionalism you expect from others'],
+                                        ['Portfolio', 'Maintain a curated portfolio of your best work (with client consent) for marketing and education'],
+                                        ['Punctuality', 'Arrive on time or early; communicate proactively if delayed; respect client and colleague time'],
+                                    ]
+                                },
+                                { type: 'keyTerm', term: 'Personal brand', definition: 'The unique combination of skills, appearance, personality, and values that defines who you are as a professional and distinguishes you in the marketplace' },
+                            ],
+                        },
+                        {
+                            id: 's5-2',
+                            title: '22.2 SMART Goal Setting for Career Growth',
+                            content: [
+                                { type: 'paragraph', text: 'Goal setting is a critical professional skill. The SMART framework transforms vague ambitions into actionable, achievable plans.' },
+                                {
+                                    type: 'table', headers: ['Letter', 'Meaning', 'Example for a Hairstylist'], rows: [
+                                        ['S', 'Specific — clearly define exactly what you want to achieve', '"Build my balayage technique to a professional level"'],
+                                        ['M', 'Measurable — identify a concrete way to measure success', '"Complete 10 balayage services per month"'],
+                                        ['A', 'Achievable — realistic given your current skills, time, and resources', '"Practice on models twice per week"'],
+                                        ['R', 'Relevant — aligned with your broader career goals and values', '"Balayage is the most-requested colour service in my market"'],
+                                        ['T', 'Time-bound — set a specific deadline', '"Within 3 months of this certification"'],
+                                    ]
+                                },
+                                { type: 'paragraph', text: 'Career goals for hairstylists:' },
+                                {
+                                    type: 'bullets', items: [
+                                        'Short-term (0–1 year): pass the STO certification exam; master a new technique; build clientele to 30+ regulars',
+                                        'Medium-term (1–3 years): specialize in a service area; achieve full-time income from hairstyling; mentor apprentices',
+                                        'Long-term (3–5+ years): open a salon; teach at a vocational college; compete at provincial or national level; become a brand educator',
+                                    ]
+                                },
+                            ],
+                        },
+                        {
+                            id: 's5-3',
+                            title: '22.3 Continuing Education and Industry Trends',
+                            content: [
+                                { type: 'paragraph', text: 'The beauty industry evolves constantly. Hairstylists who stop learning quickly become outdated. Ongoing education is both an ethical obligation (competency) and a business necessity.' },
+                                {
+                                    type: 'table', headers: ['Education Pathway', 'Description / Access'], rows: [
+                                        ['Trade shows and expos', 'International Beauty Show (New York), Premiere Orlando, Salon International (London) — hands-on demos, new products, competitions'],
+                                        ['Manufacturer education', 'Wella, Redken, L\'Oréal, Schwarzkopf, Kerastase, Olaplex — product-specific technique training, often free or low-cost'],
+                                        ['Advanced certifications', 'Balayage certification, extensions certification, precision cutting workshops, barbering cross-training'],
+                                        ['Online platforms', 'Bangstyle, BTC (Behind The Chair), Sam Villa Education, YouTube masterclasses, Instagram Lives'],
+                                        ['Professional associations', 'Ontario Cosmetology Association, Canadian Cosmetology Guild — networking, advocacy, continuing education'],
+                                        ['Competitions', 'Local, provincial, national hair competitions — refine technical skills and build portfolio'],
+                                    ]
+                                },
+                                { type: 'paragraph', text: 'Staying current with trends requires active research:' },
+                                {
+                                    type: 'bullets', items: [
+                                        'Follow key educators and stylists on Instagram, TikTok, and YouTube',
+                                        'Subscribe to trade publications (Salon Magazine, HairBrained, Modern Salon)',
+                                        'Watch fashion week coverage for emerging colour, cut, and style directions',
+                                        'Practice new techniques on mannequins before introducing to clients',
+                                        'Attend at minimum one trade event or manufacturer training per year',
+                                    ]
+                                },
+                            ],
+                        },
+                    ],
+                    practiceQuestions: [],
+                },
+            ],
+        },
+        {
+            id: 'part-9',
+            title: 'Part 9: Exam Preparation',
             color: '#922B21',
             description: 'A full 120-question timed mock exam and practical exam strategies.',
+            weight: '120 questions',
             chapters: [
-
-                // ─── CHAPTER ───────────────────────────────────────────────────────
                 {
                     id: 'ch-14',
-                    number: 17,
+                    number: 23,
                     title: 'Full Mock Exam',
                     subtitle: 'Timed 120-question practice exam (4 hours), covering all 8 Major Work Activities',
                     isFree: false,
@@ -2317,7 +3294,7 @@ export const hairstylistCourse = {
                     sections: [
                         {
                             id: 's14-1',
-                            title: '17.1 Mock Exam Instructions',
+                            title: '23.1 Mock Exam Instructions',
                             content: [
                                 { type: 'paragraph', text: 'This full mock exam contains 120 questions and must be completed in 4 hours — matching the format and pace of the actual Red Seal Hairstylist (332A) certification examination. Use the "Start exam" button above to launch the timed simulation. Unanswered questions count as wrong when time runs out.' },
                                 {
@@ -2335,13 +3312,9 @@ export const hairstylistCourse = {
                     ],
                     practiceQuestions: [],
                 },
-
-
-
-                // ─── CHAPTER ───────────────────────────────────────────────────────
                 {
                     id: 'ch-16',
-                    number: 18,
+                    number: 24,
                     title: 'Exam Strategy and Study Tips',
                     subtitle: 'Evidence-based techniques to maximize your exam performance',
                     isFree: false,
@@ -2349,7 +3322,7 @@ export const hairstylistCourse = {
                     sections: [
                         {
                             id: 's16-1',
-                            title: '18.1 Understanding the STO 332A Exam',
+                            title: '24.1 Understanding the STO 332A Exam',
                             content: [
                                 { type: 'paragraph', text: 'Hairstylist (332A) is a Red Seal trade. In Ontario the certification exam is scheduled and administered by Skilled Trades Ontario. Knowing its structure is the first step to preparing.' },
                                 {
@@ -2369,7 +3342,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's16-2',
-                            title: '18.2 Evidence-Based Study Strategies',
+                            title: '24.2 Evidence-Based Study Strategies',
                             content: [
                                 { type: 'paragraph', text: 'Not all study methods are created equal. Research in learning science consistently identifies the most effective study techniques. Use these methods, not passive re-reading:' },
                                 {
@@ -2385,7 +3358,7 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's16-3',
-                            title: '18.3 Test-Taking Tactics for Multiple Choice',
+                            title: '24.3 Test-Taking Tactics for Multiple Choice',
                             content: [
                                 { type: 'paragraph', text: 'Multiple-choice exams have a specific structure that rewards strategic test-taking in addition to content knowledge:' },
                                 {
@@ -2413,13 +3386,13 @@ export const hairstylistCourse = {
                         },
                         {
                             id: 's16-4',
-                            title: '18.4 Study Schedule and Exam Day Plan',
+                            title: '24.4 Study Schedule and Exam Day Plan',
                             content: [
                                 {
                                     type: 'table', headers: ['Weeks Before Exam', 'Study Focus'], rows: [
                                         ['8–6 weeks out', 'Read all content chapters; complete all chapter practice questions; identify weak areas'],
                                         ['6–4 weeks out', 'Review weak areas in depth; create flashcards for key terms; study WHMIS, pH, bond chemistry'],
-                                        ['4–2 weeks out', 'Take the mock exam (Chapter 17) at least twice; review every incorrect answer; mix-topic review using interleaving'],
+                                        ['4–2 weeks out', 'Take the mock exam (Chapter 23) at least twice; review every incorrect answer; mix-topic review using interleaving'],
                                         ['2–1 weeks out', 'Final flashcard review; spaced repetition of all key terms; take the mock exam a third time aiming for 80%+'],
                                         ['Day before the exam', 'Light review only — the glossary and key tables. No new material. Sleep well (minimum 7–8 hours). Lay out all required ID.'],
                                         ['Exam day morning', 'Eat a protein-rich breakfast. Arrive at the testing centre 30 minutes early. Do not cram new material — trust your preparation.'],
@@ -2438,7 +3411,7 @@ export const hairstylistCourse = {
                                 {
                                     type: 'infoBox', title: '🎯 Your Exam Readiness Checklist', items: [
                                         '✅ Completed all chapters and practice questions',
-                                        '✅ Scored 75%+ on the Chapter 17 mock exam at least once',
+                                        '✅ Scored 75%+ on the Chapter 23 mock exam at least once',
                                         '✅ Can explain (without notes) the difference between sanitation, disinfection, and sterilization',
                                         '✅ Can explain how permanent wave chemistry works (reduction → reshaping → oxidation)',
                                         '✅ Can explain how permanent colour and bleach work, and the level/tone system',
