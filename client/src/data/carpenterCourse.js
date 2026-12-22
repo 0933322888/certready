@@ -2,7 +2,7 @@
 // CertReady — Carpenter Course Data
 // Based on: Red Seal Occupational Standard (RSOS) – Carpenter (2022)
 //           and Official Carpenter Exam Information (red-seal.ca)
-// Red Seal Interprovincial Exam: 100 questions, 3 hours
+// Red Seal Interprovincial Exam: 100 questions, 4 hours
 // Apprenticeship: 4 levels, 7200 hours total
 // Trade Code: 403A
 // ============================================================
@@ -163,7 +163,7 @@ const carpenterCourse = {
                     id: 'ch-02',
                     number: 2,
                     title: 'Safety on the Job',
-                    subtitle: 'MWA A-2 · Performs Safety-Related Activities (3 questions — 25% of MWA A)',
+                    subtitle: 'MWA A-2 · Performs Safety-Related Activities (3 questions — 26% of MWA A)',
                     isFree: true,
                     estimatedMinutes: 45,
                     sections: [
@@ -328,7 +328,7 @@ const carpenterCourse = {
                                     headers: ['Hazardous Material', 'Likely Location in Older Buildings', 'Required Action'],
                                     rows: [
                                         ['Asbestos', 'Floor tiles, ceiling tiles, pipe insulation, roof shingles, textured paint/stipple, drywall joint compound (pre-1984) — buildings pre-1990', 'Stop work; test by accredited laboratory; licensed abatement contractor removes before carpentry resumes'],
-                                        ['Lead-based paint', 'Painted surfaces of buildings pre-1978; especially trim, windows, and exterior', 'Test before sanding, grinding, or burning; specialized removal; HEPA vacuum; certified workers required'],
+                                        ['Lead-based paint', 'Painted surfaces: probable in homes built before 1960; possible from 1960 to 1990, mainly on exteriors; especially trim and windows', 'Test before sanding, grinding, or burning; specialized removal; HEPA vacuum; certified workers required'],
                                         ['Silica', 'Cutting concrete, mortar, brick, fibre-cement siding, ceramic tile', 'Wet cutting or local exhaust ventilation; half-face P100 respirator minimum; HEPA vacuum at source'],
                                         ['Wood dust (all sawing, routing, sanding)', 'All carpentry operations', 'Dust collection, N95 minimum; some species (western red cedar, MDF) require higher protection'],
                                         ['Mould', 'Water-damaged framing, drywall, subfloor, insulation', 'Remediate moisture source first; mould remediation before carpentry work; PPE during cleanup'],
@@ -346,7 +346,7 @@ const carpenterCourse = {
                     id: 'ch-03',
                     number: 3,
                     title: 'Tools and Equipment',
-                    subtitle: 'MWA A-1 · Uses and Maintains Tools and Equipment (4 questions — 33% of MWA A)',
+                    subtitle: 'MWA A-1 · Uses and Maintains Tools and Equipment (4 questions — 32% of MWA A)',
                     isFree: true,
                     estimatedMinutes: 55,
                     sections: [
@@ -545,10 +545,10 @@ const carpenterCourse = {
                 {
                     id: 'ch-04',
                     number: 4,
-                    title: 'Temporary Access Structures',
-                    subtitle: 'MWA A-3 · Builds and Uses Temporary Access Structures (3 questions — 25% of MWA A)',
+                    title: 'Access Structures, Communication and Mentoring',
+                    subtitle: 'MWA A-3 · Builds and Uses Temporary Access Structures (3 questions) & A-4 · Uses Communication and Mentoring Techniques (2 questions)',
                     isFree: false,
-                    estimatedMinutes: 45,
+                    estimatedMinutes: 65,
                     sections: [
                         {
                             id: 'ch04-s1',
@@ -661,6 +661,32 @@ const carpenterCourse = {
                                         'Never place ladders, planks, or other devices in the basket to gain extra height',
                                     ],
                                 },
+                            ],
+                        },
+                        {
+                            id: 'ch04-s4',
+                            title: "4.4 Communication on the Job (Task A-4.01)",
+                            content: [
+                                { type: 'paragraph', text: "Carpenters receive instructions, pass on information and coordinate with other trades all day. A message that is misunderstood can mean a wall in the wrong place, a missed opening or an injury. On the exam, communication questions usually describe a site situation and ask what you should do next." },
+                                { type: 'keyTerm', term: "Active listening", definition: "Giving the speaker full attention, asking questions about anything unclear and repeating the key points back to confirm that the message was understood." },
+                                { type: 'keyTerm', term: "Non-verbal communication", definition: "Information passed without words, such as hand signals, eye contact, posture, facial expression and site signs." },
+                                { type: 'table', headers: ["Method", "Best used for", "Watch for"], rows: [["Face to face", "Demonstrations, corrections and anything safety-critical", "Noise and distractions; move somewhere you can hear and confirm understanding"], ["Hand signals", "Directing hoisting and equipment where voices cannot be heard", "Agree on the signals and the one signaller before starting; anyone may give a stop signal"], ["Two-way radio", "Coordinating across a large site", "Identify who you are calling, keep it short and have the message repeated back"], ["Written (RFI, daily log, site instruction)", "Changes, clarifications and anything that may be disputed later", "Include the date, location, drawing reference and the exact question or direction"], ["Email or text message", "Quick follow-ups and sharing photos", "Use a professional tone; a text does not replace a formal change order"]] },
+                                { type: 'infoBox', title: "Giving and Receiving Instructions", items: ["State the task, the location, the material, the standard expected and the deadline", "Point out the hazards and the controls before work starts", "Ask the other person to explain the task back; asking only \"Do you understand?\" rarely reveals a gap", "If an instruction conflicts with the drawings or looks unsafe, stop and clarify before building", "Raise changes and delays with the supervisor early, so other trades can adjust"] },
+                                { type: 'infoBox', title: "A Respectful Workplace", items: ["Harassment, bullying and discrimination are never part of normal site culture", "Equity, diversity and inclusion mean that every worker gets fair access to instruction, tools and opportunities to learn", "Address unacceptable behaviour, report it through the employer's process and keep a factual record", "Legal duties come from provincial or territorial health and safety and human rights legislation"] },
+                                { type: 'callout', style: 'exam-tip', text: "Scenario: a foreman tells you by radio to move a door opening, but the drawing shows the original location. The best answer is to repeat the instruction back and get the change confirmed and documented before cutting, not to guess or ignore it." },
+                            ],
+                        },
+                        {
+                            id: 'ch04-s5',
+                            title: "4.5 Mentoring Apprentices (Task A-4.02)",
+                            content: [
+                                { type: 'paragraph', text: "Most of the trade is learned on the job, so journeypersons are expected to pass on their skills. Good mentoring is planned: the learner knows the goal, sees the task done correctly, practises it safely and receives feedback until able to work independently." },
+                                { type: 'table', headers: ["Step", "What the mentor does", "Carpentry example: laying out a wall"], rows: [["1. State the objective", "Say what the apprentice will be able to do and why it matters", "\"By the end you will lay out plates for a wall with one window.\""], ["2. Link to what is known", "Connect the new task to earlier work", "Review reading the floor plan and using a tape and square"], ["3. Demonstrate", "Perform the task slowly and explain the key points", "Lay out one section, naming each mark for studs, kings and jacks"], ["4. Practise", "Set up safe conditions and let the apprentice try", "The apprentice lays out the next section while you watch"], ["5. Give feedback", "Praise what was right and correct specific errors promptly", "\"Your spacing is accurate. Check which side of the line the X goes on.\""], ["6. Assess", "Confirm the skill and increase independence", "The apprentice lays out a full wall and you check it before cutting"]] },
+                                { type: 'table', headers: ["Learning preference", "Helpful approach"], rows: [["Visual", "Sketches, drawings, marked samples and demonstrations"], ["Auditory", "Verbal explanation, discussion and explaining the steps back"], ["Hands-on (kinesthetic)", "Guided practice with the actual tools and materials"]] },
+                                { type: 'keyTerm', term: "Constructive feedback", definition: "Specific, timely comments about the work, not the person, that explain what was done well, what to change and how to change it." },
+                                { type: 'keyTerm', term: "Probationary assessment", definition: "Checking during a new apprentice's probation period whether the person is suited to the trade, based on observed skills, safety habits, attitude and progress." },
+                                { type: 'infoBox', title: "Mentoring Good Practice", items: ["Teach at a suitable time, when noise, hazards and schedule pressure allow the learner to concentrate", "Break a large task into small steps and teach the safety points first", "Correct unsafe actions immediately; give other corrections privately and calmly", "Support the apprentice's technical training and connect classroom theory to site work", "Increase independence as competence is shown, while continuing to check the work"] },
+                                { type: 'callout', style: 'exam-tip', text: "Scenario: an apprentice keeps making the same stud layout mistake after a verbal explanation. The best next step is to change the teaching method: demonstrate, let the apprentice practise while you observe, and ask for the steps to be explained back." },
                             ],
                         },
                     ],
@@ -797,7 +823,7 @@ const carpenterCourse = {
                     title: 'Performing Layout',
                     subtitle: 'MWA B-7 · Performs Layout (6 questions — 43% of MWA B)',
                     isFree: false,
-                    estimatedMinutes: 55,
+                    estimatedMinutes: 80,
                     sections: [
                         {
                             id: 'ch06-s1',
@@ -858,9 +884,9 @@ const carpenterCourse = {
                                         ['Rafter length (Pythagorean method)', 'c = √(rise² + run²)', '√(2000² + 4000²) = √(4,000,000 + 16,000,000) = √20,000,000 = 4,472 mm ✓'],
                                         ['Stair number of risers', 'Total rise ÷ target unit rise; round to nearest whole number', '2,250 mm ÷ 175 mm = 12.86 → 13 risers'],
                                         ['Stair actual unit rise', 'Total rise ÷ number of risers', '2,250 ÷ 13 = 173.1 mm ✓ (under 200 mm max)'],
-                                        ['Stair total run', 'Unit run × (number of risers − 1)', '235 mm × 12 = 2,820 mm total run'],
+                                        ['Stair total run', 'Unit run × (number of risers − 1)', '260 mm × 12 = 3,120 mm total run'],
                                         ['Concrete slab volume', 'V = L × W × D (metres)', '9 × 6 × 0.10 = 5.4 m³; add 10% overrun → order 5.94 m³ (round to 6 m³)'],
-                                        ['Strapping quantity (lineal metres)', '(Wall height ÷ strapping spacing) × number of rows × wall length', 'Wall 2.9 m high × 9 m long at 600 mm o.c.: rows = 2900 ÷ 600 = 4.83 → 5 rows; lineal metres = 5 × 9 = 45 m'],
+                                        ['Strapping quantity (lineal metres)', 'Rows = (wall height ÷ spacing, rounded up) + 1; lineal metres = rows × wall length', 'Wall 2.9 m high × 9 m long at 600 mm o.c.: 2900 ÷ 600 = 4.83 → 5 spaces → 6 rows; lineal metres = 6 × 9 = 54 m'],
                                     ],
                                 },
                                 {
@@ -879,6 +905,40 @@ const carpenterCourse = {
                                         'π = 3.14 (as given on the official exam formula sheet)',
                                     ],
                                 },
+                            ],
+                        },
+                        {
+                            id: 'ch06-s3',
+                            title: "6.3 Deck Layout (Sub-task B-7.04)",
+                            content: [
+                                { type: 'paragraph', text: "Deck layout fixes the position of the ledger, footings, posts and beams before any digging or framing starts. Confirm the drawings, locate underground utilities and check how the deck meets the building envelope." },
+                                { type: 'infoBox', title: "Deck Layout Sequence", items: ["Set the finished deck elevation from the door sill, allowing for the step down and decking thickness", "Mark the ledger position and length on the building", "Run string lines square from each end of the ledger", "Mark footing and post centres, allowing for any beam and joist cantilevers", "Check square with 3-4-5 and by comparing diagonals", "Plan the slope away from the building for drainage and membranes", "Mark anchor points, stair and ramp locations, and penetrations"] },
+                                { type: 'paragraph', text: "Worked example: a deck frame is 3.6 m out from the wall and 4.8 m wide. Diagonal = √(3.6² + 4.8²) = √36 = 6.0 m. Both diagonals must measure 6.0 m." },
+                                { type: 'callout', style: 'exam-tip', text: "Footing centres are not the same as the outside corners of the frame. Read where the drawing takes each dimension from before marking." },
+                                { type: 'callout', style: 'warning', text: "Request utility locates before excavating or driving helical piles." },
+                                { type: 'image', src: "/course-images/carpenter/carpenter-09-deck-layout.png", alt: "Plan view of a 4.8 m by 3.6 m deck showing ledger, string lines, footings, drainage slope and equal 6.0 m diagonals", caption: "Deck layout: equal diagonals confirm the frame is square" },
+                            ],
+                        },
+                        {
+                            id: 'ch06-s4',
+                            title: "6.4 Ceiling Layout (Sub-task B-7.06)",
+                            content: [
+                                { type: 'table', headers: ["Ceiling type", "What to lay out"], rows: [["Attached drywall", "Framing or strapping centres, control of panel joints, openings"], ["Suspended tile", "Finished elevation on the walls, main tee and cross tee positions, hanger points"], ["Bulkhead", "Bottom elevation and face line, transferred between floor and ceiling"], ["Coffered or decorative", "Centre lines and equal bay sizes"]] },
+                                { type: 'infoBox', title: "Suspended Grid Layout", items: ["Snap or laser a level line at the ceiling elevation around the room", "Find the room centre lines", "Calculate border tiles so that opposite borders are equal", "Avoid borders narrower than half a tile where the room allows", "Locate main tees, hanger wires, lights, diffusers and sprinkler heads with the other trades"] },
+                                { type: 'paragraph', text: "Worked example: a room is 4,000 mm wide with a 600 mm grid. Six full tiles use 3,600 mm and leave 200 mm at each side, less than half a tile. Use five full tiles (3,000 mm) instead: 1,000 mm remains, giving 500 mm borders." },
+                                { type: 'callout', style: 'exam-tip', text: "Measure elevation from a level line or benchmark, not up from the floor, because floors are rarely perfectly level." },
+                                { type: 'image', src: "/course-images/carpenter/carpenter-10-ceiling-grid-layout.png", alt: "Reflected ceiling plan of a 4,000 mm wide room with five 600 mm tiles and equal 500 mm border tiles", caption: "Balanced suspended ceiling grid layout" },
+                            ],
+                        },
+                        {
+                            id: 'ch06-s5',
+                            title: "6.5 Balustrade Layout (Sub-task B-7.09)",
+                            content: [
+                                { type: 'table', headers: ["Component", "Description"], rows: [["Newel post", "Main post at the start, end or turn that gives the rail its strength"], ["Handrail", "Member gripped by the user"], ["Baluster", "Vertical infill below the rail"], ["Volute", "Spiral fitting at the bottom end of a handrail"], ["Gooseneck", "Curved fitting that carries the rail up to a different height"], ["Fillet", "Strip that fills the groove between balusters"]] },
+                                { type: 'infoBox', title: "Key Measurements", items: ["Total rise, total run and length of the floor opening", "Handrail height measured from the line of the nosings: 865 to 1,070 mm", "Guard height in a dwelling: 900 mm where the drop is 1.8 m or less; 1,070 mm where higher", "Openings must not allow a 100 mm sphere to pass", "Newel post and finished tread dimensions"] },
+                                { type: 'paragraph', text: "Worked example: the clear distance between two newel posts is 2,400 mm, balusters are 38 mm wide and each gap must be under 100 mm. With 17 balusters there are 18 gaps: (2,400 − 17 × 38) ÷ 18 = 1,754 ÷ 18 = 97.4 mm. With 16 balusters the gap would be 105.4 mm, which fails." },
+                                { type: 'callout', style: 'exam-tip', text: "The number of gaps is always one more than the number of balusters when a gap sits against each post." },
+                                { type: 'image', src: "/course-images/carpenter/carpenter-11-balustrade-parts.png", alt: "Side view of a stair balustrade showing newel post, handrail, balusters, volute, gooseneck and fillet", caption: "Balustrade components and handrail height" },
                             ],
                         },
                     ],
@@ -903,9 +963,9 @@ const carpenterCourse = {
                     id: 'ch-07',
                     number: 7,
                     title: 'Constructing Formwork',
-                    subtitle: 'MWA C-8 · Constructs Formwork (12 questions — 75% of MWA C)',
+                    subtitle: 'MWA C-8 · Constructs Formwork (12 questions — 72% of MWA C)',
                     isFree: false,
-                    estimatedMinutes: 65,
+                    estimatedMinutes: 95,
                     sections: [
                         {
                             id: 'ch07-s1',
@@ -994,7 +1054,7 @@ const carpenterCourse = {
                                 },
                                 {
                                     type: 'image',
-                                    src: '/course-images/carpenter-04-wall-form-section.png',
+                                    src: '/course-images/carpenter/carpenter-04-wall-form-section.png',
                                     alt: 'Wall form cross-section showing plywood, studs, walers, ties, braces, footing and concrete pressure',
                                     caption: 'Wall form cross-section: ties and walers resist concrete pressure while braces control movement',
                                 },
@@ -1009,6 +1069,40 @@ const carpenterCourse = {
                                 },
                             ],
                         },
+                        {
+                            id: 'ch07-s4',
+                            title: "7.4 Stair Formwork (Sub-task C-8.07)",
+                            content: [
+                                { type: 'paragraph', text: "Concrete stair forms shape the treads, risers and, for suspended stairs, the sloped underside. Every riser and run must be right before the pour, because concrete steps cannot easily be corrected afterwards." },
+                                { type: 'table', headers: ["Component", "Purpose"], rows: [["Soffit form", "Sloped deck under a suspended stair; shapes the underside of the throat"], ["Side forms", "Contain the concrete and carry the riser forms on an open side"], ["Riser forms", "Planks that shape each riser; bottom edge bevelled so the finisher can trowel the tread below"], ["Inverted (hanger) stringer", "Stringer set above the pour that holds riser forms between two walls or across a wide stair"], ["Kickers, cleats and shores", "Hold the forms against sliding, spreading and settlement"], ["Throat", "Shortest distance from the inside corner of a step to the soffit; its thickness comes from the structural drawings"]] },
+                                { type: 'infoBox', title: "Stair Forming Sequence", items: ["Lay out total rise, total run, landings and finish floor elevations", "Erect and brace the soffit on shores and mudsills", "Mark the stair profile on the side forms or walls", "Place reinforcement with the specified cover before closing in the risers", "Install riser forms and brace long risers at mid-span to stop bowing", "Check rise, run, level and bracing, then apply release agent without contaminating the reinforcement"] },
+                                { type: 'paragraph', text: "Worked example: three solid steps cast on grade, rise 175 mm, run 280 mm, width 1.2 m, each step solid down to grade. The side profile equals 1 + 2 + 3 = 6 blocks of 0.175 m × 0.280 m. Volume = 6 × 0.175 × 0.280 × 1.2 = 0.353 m³, before any allowance for overrun." },
+                                { type: 'callout', style: 'exam-tip', text: "A bevelled lower edge on a riser form lets the finisher reach the back of the tread. Riser forms are usually braced at mid-span on wide stairs." },
+                                { type: 'image', src: "/course-images/carpenter/carpenter-07-stair-formwork.png", alt: "Cross-section of concrete suspended stair formwork showing soffit, riser and side forms, shores, mudsill and reinforcement", caption: "Formwork for a suspended concrete stair" },
+                            ],
+                        },
+                        {
+                            id: 'ch07-s5',
+                            title: "7.5 Reinforcement and Embedded Items (Sub-task C-8.08)",
+                            content: [
+                                { type: 'paragraph', text: "Concrete is strong in compression and weak in tension, so reinforcing steel is placed where tension occurs. Size, spacing, cover, laps and embed locations come from the structural drawings and specifications." },
+                                { type: 'table', headers: ["Item", "Description"], rows: [["Metric rebar", "Common sizes are 10M (about 11.3 mm diameter), 15M (16.0 mm) and 20M (19.5 mm)"], ["Welded wire mesh", "Grid reinforcement for slabs; must be held up within the slab, not left on the subgrade"], ["Chairs and spacers", "Support reinforcement and keep the specified concrete cover"], ["Lap splice", "Overlap that transfers load from one bar to the next; length is specified by the engineer"], ["Dowels", "Bars that tie one pour to the next"], ["Embeds", "Anchor bolts, weld plates, inserts and sleeves set accurately before the pour, often with templates"], ["Post-tensioning", "Tendons tensioned after the concrete gains strength; installed and stressed by trained crews"]] },
+                                { type: 'keyTerm', term: "Concrete cover", definition: "The distance from the outer face of the reinforcement to the concrete surface. It protects steel from corrosion and fire. Concrete cast directly against earth commonly requires 75 mm." },
+                                { type: 'infoBox', title: "Before the Pour", items: ["Reinforcement is free of mud, oil, loose rust and release agent", "Bars are tied so that placing concrete will not move them", "Embeds are checked against layout for position, elevation and projection", "Required inspections are completed"] },
+                                { type: 'callout', style: 'warning', text: "Exposed vertical bars are an impalement hazard. Cap or guard them. Never cut, drill or burn into a post-tensioned slab without locating the tendons and getting engineering direction." },
+                                { type: 'image', src: "/course-images/carpenter/carpenter-08-rebar-cover.png", alt: "Cross-section of a footing showing reinforcing bars, chairs, capped dowels and 75 mm concrete cover", caption: "Reinforcement placement and concrete cover" },
+                            ],
+                        },
+                        {
+                            id: 'ch07-s6',
+                            title: "7.6 Dismantling Formwork (Sub-task C-8.09)",
+                            content: [
+                                { type: 'paragraph', text: "Stripping is planned in the same way as erection. Removing a load-carrying member too early can cause collapse, and careless prying damages both new concrete and reusable forms." },
+                                { type: 'table', headers: ["Order", "Action", "Reason"], rows: [["1", "Confirm strength and get authorization", "Load-carrying forms stay until the engineer's strength requirement is met"], ["2", "Remove side forms that carry no load", "Allows curing and form reuse"], ["3", "Loosen ties, wedges and braces gradually, keeping panels secured", "Prevents panels from falling"], ["4", "Remove soffits and shores in the engineered sequence", "Avoids overloading part of the member"], ["5", "Reshore where specified", "Supports construction loads while concrete gains strength"], ["6", "De-nail, scrape, repair, oil and stack", "Protects workers and extends form life"]] },
+                                { type: 'callout', style: 'warning', text: "Keep unauthorized workers out of the stripping area. Never remove all shores at once, and never stand below a panel that is being released." },
+                                { type: 'callout', style: 'exam-tip', text: "If asked when to strip a beam soffit or slab, choose the answer based on measured concrete strength and the engineer's instruction, not on elapsed time alone." },
+                            ],
+                        },
                     ],
                     practiceQuestions: [],
                 },
@@ -1018,9 +1112,9 @@ const carpenterCourse = {
                     id: 'ch-08',
                     number: 8,
                     title: 'Concrete Placement, Curing and Finishing',
-                    subtitle: 'MWA C-9 · Installs Concrete, Cement-Based and Epoxy Products (4 questions — 25% of MWA C)',
+                    subtitle: 'MWA C-9 · Installs Concrete, Cement-Based and Epoxy Products (4 questions — 28% of MWA C)',
                     isFree: false,
-                    estimatedMinutes: 40,
+                    estimatedMinutes: 65,
                     sections: [
                         {
                             id: 'ch08-s1',
@@ -1084,8 +1178,36 @@ const carpenterCourse = {
                                 {
                                     type: 'keyTerm',
                                     term: 'Minimum Curing Requirements',
-                                    definition: 'Concrete must be maintained at or above 10°C for a minimum of 7 days for normal Portland cement (Type GU) to develop adequate strength for form removal. Colder temperatures require longer times or heated protection. Forms should not be stripped until concrete achieves at least 70% of its design strength (confirmed by cylinder break tests for critical elements).',
+                                    definition: 'Curing and form stripping are separate decisions. Curing means keeping concrete moist and at 10°C or warmer; about 7 days is commonly taught for Type GU, and project specifications may require more. Side forms that carry no load can often be stripped after 12–24 hours if the concrete will not be damaged, but curing must continue. Forms and shores that carry load stay until the concrete reaches the strength set by the engineer (often about 70% of design strength).',
                                 },
+                            ],
+                        },
+                        {
+                            id: 'ch08-s3',
+                            title: "8.3 Basic Concrete Finishing (Sub-task C-9.03)",
+                            content: [
+                                { type: 'table', headers: ["Step", "Purpose"], rows: [["Screed (strike off)", "Brings the surface to the correct elevation"], ["Bull float", "Levels ridges and embeds aggregate right after screeding"], ["Wait for bleed water to leave", "Finishing water into the surface causes dusting and scaling"], ["Edge and joint", "Rounds edges and creates control joints"], ["Float", "Compacts the surface and brings up paste"], ["Trowel or broom", "Steel trowel for a smooth interior floor; broom for exterior traction"], ["Cure and protect", "Keeps moisture in and prevents damage"]] },
+                                { type: 'keyTerm', term: "Control joint", definition: "A planned groove or saw cut that encourages shrinkage cracking at a chosen location. A common rule of thumb is a depth of one quarter of the slab thickness, with spacing of about 24 to 36 times the thickness. Follow the drawings." },
+                                { type: 'table', headers: ["Defect", "Likely cause", "Prevention"], rows: [["Dusting", "Finishing with bleed water on the surface or poor curing", "Wait before finishing and cure properly"], ["Plastic shrinkage cracks", "Rapid surface drying from wind, heat or low humidity", "Use windbreaks, fogging and early curing"], ["Scaling", "Freezing and de-icing salts on weak or unsuitable surface", "Air-entrained concrete, proper finishing and curing"], ["Honeycombing", "Poor consolidation or leaking forms", "Vibrate correctly and seal form joints"]] },
+                                { type: 'callout', style: 'exam-tip', text: "Avoid hard steel trowelling on air-entrained exterior flatwork; it can cause blistering and delamination." },
+                            ],
+                        },
+                        {
+                            id: 'ch08-s4',
+                            title: "8.4 Pre-Cast Components (Sub-task C-9.04)",
+                            content: [
+                                { type: 'paragraph', text: "Pre-cast stairs, slabs, panels and beams arrive ready to set. The carpenter's work is layout, preparing bearing, guiding the piece into place, bracing and connecting it." },
+                                { type: 'infoBox', title: "Installation Sequence", items: ["Review the erection drawings and lift plan, and confirm the piece mark", "Lay out locations and set bearing pads or plates at the correct elevation", "Rig only at the designated pick points", "Guide with tag lines while one signaller directs the operator", "Align, shim and brace before releasing the load", "Make the bolted, welded, epoxy or grouted connections, then seal joints"] },
+                                { type: 'callout', style: 'warning', text: "Never stand under a suspended component or remove temporary bracing until the permanent connections are complete and accepted." },
+                            ],
+                        },
+                        {
+                            id: 'ch08-s5',
+                            title: "8.5 Grout (Sub-task C-9.05)",
+                            content: [
+                                { type: 'table', headers: ["Grout type", "Typical use"], rows: [["Non-shrink cementitious", "Under column base plates and pre-cast bearings"], ["Epoxy", "High strength or chemical resistance; anchoring and equipment bases"], ["Sanded", "Wider tile joints"], ["Unsanded", "Narrow tile joints"], ["Self-levelling", "Flowing into level applications and floor preparation"]] },
+                                { type: 'infoBox', title: "Placing Structural Grout", items: ["Clean and roughen the surface; pre-wet for cementitious grout, keep dry for epoxy unless the product data says otherwise", "Build tight grout forms with room to pour", "Place from one side so air escapes from the other", "Use dry packing where a stiff mix must be rammed into a narrow space", "Do not add extra water; follow the product data sheet for mixing and curing"] },
+                                { type: 'callout', style: 'exam-tip', text: "Under a base plate, the best choice is normally non-shrink grout placed from one side until it appears at the others, leaving no voids." },
                             ],
                         },
                     ],
@@ -1140,8 +1262,8 @@ const carpenterCourse = {
                                     type: 'infoBox',
                                     title: 'Notching and Drilling Rules for Dimensional Lumber Joists',
                                     items: [
-                                        'Notches — permitted only in the outer third of the joist span (within 1/3 of each bearing); maximum notch depth = 1/4 of joist depth; NEVER notch in the middle third (maximum moment zone) — this is a common exam question',
-                                        'Holes (bored) — centre of hole minimum 50 mm from top or bottom edge; maximum hole diameter = 1/3 of joist depth; do not bore within 50 mm of a notch',
+                                        'Notches — permitted on the TOP of the joist only, located within half the joist depth of the edge of bearing, and no deeper than 1/3 of the joist depth, unless the joist is made deeper by the size of the notch — this is a common exam question',
+                                        'Holes (bored) — no larger than 1/4 of the joist depth and at least 50 mm from the top and bottom edges, unless the joist is made deeper by the size of the hole',
                                         'These rules DO NOT apply to engineered lumber (I-joists, LVL) — see manufacturer\'s web stiffener chart and installation guide',
                                         'When in doubt about any notching or boring location, consult the engineer of record or the manufacturer',
                                     ],
@@ -1198,7 +1320,7 @@ const carpenterCourse = {
                                         ['Ledger board', 'Through-bolted or lag-screwed to the building\'s rim joist or foundation with a code-specified pattern; flashing installed BEHIND the ledger at the building envelope to direct water out; the ledger-to-building connection is a critical structural element that must be engineered or follow prescriptive code'],
                                         ['Deck joists', 'Span from ledger to beam or beam to beam; typically 300–400 mm o.c.; hurricane ties (twist straps) required at every joist-to-ledger and joist-to-beam bearing connection'],
                                         ['Deck surface (decking)', 'Pressure-treated lumber, composite decking, or manufactured panels; gap between boards per material (typically 3–6 mm for drainage); slope deck minimum 1:50 (2%) for drainage; use material-specific fasteners'],
-                                        ['Guard/railing system', 'Required when deck floor is more than 600 mm above adjacent grade; minimum height 900 mm residential (1,070 mm commercial); no opening more than 100 mm (sphere test — 100 mm sphere cannot pass through any opening)'],
+                                        ['Guard/railing system', 'Required when deck floor is more than 600 mm above adjacent grade; minimum height 900 mm residential where the deck is 1.8 m or less above grade; 1,070 mm where higher or non-residential; no opening more than 100 mm (sphere test — 100 mm sphere cannot pass through any opening)'],
                                         ['Flashings and membranes', 'Flashing at all ledger-to-building junctions; end grain of all framing members protected; waterproof membrane under any tile, pavers, or waterproof decking on enclosed spaces below'],
                                     ],
                                 },
@@ -1257,7 +1379,7 @@ const carpenterCourse = {
                                 },
                                 {
                                     type: 'image',
-                                    src: '/course-images/carpenter-03-wall-framing.png',
+                                    src: '/course-images/carpenter/carpenter-03-wall-framing.png',
                                     alt: 'Platform-framed wall elevation showing plates, studs, king and jack studs, header, sill, cripples and rough opening',
                                     caption: 'Wall framing components around a window rough opening',
                                 },
@@ -1333,7 +1455,7 @@ const carpenterCourse = {
                                 },
                                 {
                                     type: 'image',
-                                    src: '/course-images/carpenter-01-rafter-terms.png',
+                                    src: '/course-images/carpenter/carpenter-01-rafter-terms.png',
                                     alt: 'Gable roof cross-section labelling rise, run, span, overhang, ridge board, top plate and line length',
                                     caption: 'Common rafter terminology (8:12 pitch shown)',
                                 },
@@ -1363,10 +1485,10 @@ const carpenterCourse = {
                                         '4. Total rafter length = line length + overhang line length',
                                         '5. Mark the plumb cut at the ridge end using the pitch angle on a speed square or framing square',
                                         '6. Measure the line length from the ridge plumb cut and mark the bird\'s mouth location',
-                                        '7. Cut the bird\'s mouth: seat cut depth must not exceed 1/3 of rafter depth',
-                                        '8. Mark and cut the tail plumb cut at the eave end',
-                                        '9. Use the first rafter as a template to cut all remaining common rafters',
-                                        '10. Deduct half the ridge board thickness from the line length at the ridge end (ridge shortening)',
+                                        '7. Shorten the ridge end by half the ridge board thickness, measured horizontally (square to the plumb cut)',
+                                        '8. Cut the bird\'s mouth: seat cut depth must not exceed 1/3 of rafter depth',
+                                        '9. Mark and cut the tail plumb cut at the eave end',
+                                        '10. Check the fit, then use this rafter as a template for the remaining common rafters',
                                     ],
                                 },
                             ],
@@ -1387,7 +1509,7 @@ const carpenterCourse = {
                                         ['Bottom chord', 'Horizontal member forming the ceiling line; carries tensile load; ceiling finish is attached to the bottom chord'],
                                         ['Web members', 'Interior diagonal and vertical members connecting top and bottom chords; transfer loads between chords; never cut or notch under any circumstances'],
                                         ['Connector plates (gang-nail plates)', 'Toothed steel plates pressed into both faces at every joint during factory fabrication; provide all the structural connections — never nail through or beside these plates'],
-                                        ['Bearing', 'The top chord rests on the top plate at each end; minimum bearing length specified by the engineer; use truss clips (hurricane ties) at every bearing'],
+                                        ['Bearing', 'In a typical bottom-chord-bearing truss, the bottom chord sits on the top plate at each end (some designs bear on the top chord); bearing location and length are specified by the engineer; use truss clips (hurricane ties) at every bearing'],
                                     ],
                                 },
                                 {
@@ -1417,7 +1539,7 @@ const carpenterCourse = {
                                     type: 'table',
                                     headers: ['Rafter / Member Type', 'Description and Key Points'],
                                     rows: [
-                                        ['Hip rafter', 'Runs diagonally from the corner of the building to the ridge; longer than a common rafter for the same building; rafter factor for a hip = common rafter factor × 1.414 (diagonal multiplier)'],
+                                        ['Hip rafter', 'Runs diagonally from the corner of the building to the ridge; longer than a common rafter for the same building; for equal roof pitches, hip length = common rafter total run × hip/valley factor (1.500 for 6:12; see table 16.2)'],
                                         ['Valley rafter', 'Runs diagonally inward at the intersection of two roof planes meeting at an internal corner; same length calculation principle as hip rafter'],
                                         ['Hip jack rafter', 'Shortened common rafter running from the top plate to the hip rafter; each successive jack rafter is shorter by a constant difference (common difference) based on spacing and pitch'],
                                         ['Valley jack rafter', 'Shortened common rafter running from the valley rafter to the ridge; same constant difference principle as hip jacks'],
@@ -1500,7 +1622,7 @@ const carpenterCourse = {
                                 },
                                 {
                                     type: 'image',
-                                    src: '/course-images/carpenter-05-flashing-sequence.png',
+                                    src: '/course-images/carpenter/carpenter-05-flashing-sequence.png',
                                     alt: 'Three-panel sequence showing sill pan, jamb tape and head flashing installation',
                                     caption: 'Window flashing sequence: sill pan first, jamb tape second, head flashing last',
                                 },
@@ -1516,7 +1638,7 @@ const carpenterCourse = {
                                 },
                                 {
                                     type: 'image',
-                                    src: '/course-images/carpenter-06-drip-edge-eave-vs-rake.png',
+                                    src: '/course-images/carpenter/carpenter-06-drip-edge-eave-vs-rake.png',
                                     alt: 'Two-panel roof edge diagram comparing eave and rake drip edge installation',
                                     caption: 'Drip edge comparison: under the underlayment at the eave, over it at the rake',
                                 },
@@ -1526,7 +1648,7 @@ const carpenterCourse = {
                                     rows: [
                                         ['Roof sheathing (deck)', 'OSB or plywood nailed to rafters or truss top chords; minimum 9.5 mm for 400 mm o.c., 11 mm for 600 mm o.c.; H-clips between panels at unsupported edges; stagger panel joints; leave 3 mm gap between panels for expansion'],
                                         ['Drip edge (eave)', 'Metal flashing installed along the eave before the underlayment; directs water off the edge into the gutter; goes UNDER the underlayment at the eave'],
-                                        ['Ice and water shield', 'Self-adhering rubberized asphalt membrane at eaves and valleys; required minimum 900 mm (1 m) past the interior wall line in cold climates; adheres directly to the deck and self-seals around fasteners; provides protection against ice dams'],
+                                        ['Ice and water shield', 'Self-adhering rubberized asphalt membrane used as eave protection and at valleys; eave protection extends at least 900 mm up the roof slope from the edge, to a line at least 300 mm inside the inner face of the exterior wall; code exempts some roofs (for example over unheated garages or porches, or slopes of 1 in 1.5 or steeper); adheres to the deck and seals around fasteners; protects against ice dams'],
                                         ['Roofing underlayment (felt or synthetic)', 'Secondary water barrier over the full deck; applied horizontally starting at the eave; lapped minimum 100 mm at horizontal joints, 150 mm at vertical joints; at rakes, drip edge goes OVER the underlayment'],
                                         ['Drip edge (rake)', 'Metal flashing along the rake (gable) edge; installed OVER the underlayment at the rake — opposite to the eave'],
                                         ['Valley flashing', 'Open metal valley: W-metal or V-metal laid in the valley over ice-and-water shield; shingles cut back minimum 100 mm from the centreline; closed-cut valley: shingles from one side extend across, shingles from the other side are cut on the valley line'],
@@ -1605,7 +1727,7 @@ const carpenterCourse = {
                                     headers: ['Cladding Type', 'Key Installation Requirements'],
                                     rows: [
                                         ['Vinyl siding', 'Nail in the centre of the nail slot — never nail tight; leave 1 mm clearance under nail head to allow thermal movement; overlap panels minimum 25 mm at vertical joints; stagger joints between courses; bottom course requires starter strip; panels must be free to move horizontally'],
-                                        ['Fibre cement siding (James Hardie type)', 'Very heavy — requires two people or a panel carrier; pre-primed or pre-finished; fastener penetration into framing minimum 32 mm; keep bottom edge minimum 50 mm above grade and 25 mm above roofing; cut with fibre cement shears, score-and-snap, or carbide blade — always wear P100 respirator (silica); all cut ends must be field-painted before installation'],
+                                        ['Fibre cement siding (James Hardie type)', 'Very heavy — requires two people or a panel carrier; pre-primed or pre-finished; fastener penetration into framing minimum 32 mm; keep bottom edge at least 200 mm above grade (James Hardie Canada guidance; confirm the current guide for the product) and at least 50 mm above roofing; cut with fibre cement shears, score-and-snap, or carbide blade — always wear P100 respirator (silica); all cut ends must be field-painted before installation'],
                                         ['Wood lap siding (bevel siding)', 'Minimum 25 mm overlap between courses; one nail per stud per course — never nail through the overlap of the course below (prevents movement and causes splitting); back-prime all surfaces before installation; maintain minimum 200 mm clearance above grade'],
                                         ['Wood shakes and shingles', 'Double starter course at the bottom; exposure = (shingle length − 25 mm) ÷ 2 maximum; stagger vertical joints minimum 38 mm between courses; leave 6 mm gap between shingles for expansion; corrosion-resistant fasteners only'],
                                         ['Stucco (three-coat system)', 'Metal lath fastened to sheathing; scratch coat (base), brown coat (levelling), finish coat; each coat must cure before the next; control joints required to limit cracking; one-coat stucco systems common in modern construction'],
@@ -1650,7 +1772,7 @@ const carpenterCourse = {
                     title: 'Wall, Ceiling Finishes and Flooring',
                     subtitle: 'MWA F-17 · Applies Wall and Ceiling Finishes (17%) & F-18 · Installs Flooring (17%)',
                     isFree: false,
-                    estimatedMinutes: 55,
+                    estimatedMinutes: 80,
                     sections: [
                         {
                             id: 'ch13-s1',
@@ -1698,8 +1820,34 @@ const carpenterCourse = {
                             ],
                         },
                         {
+                            id: 'ch13-s3',
+                            title: "13.2 Taping and Drywall Compound (Sub-task F-17.02)",
+                            content: [
+                                { type: 'paragraph', text: "Taping and filling turn hung wallboard into a smooth, continuous surface, and complete the joint treatment required by many fire-rated assemblies. The work is done in coats, and each coat must be dry or set before the next." },
+                                { type: 'table', headers: ["Compound", "Characteristics", "Typical use"], rows: [["Taping (ready-mixed)", "Strong bond, harder to sand", "Embedding tape and first coat on fasteners and bead"], ["All-purpose (ready-mixed)", "Balance of bond and sanding ease", "All coats on general work"], ["Topping (ready-mixed)", "Light and easy to sand, weaker bond", "Finish coats only; not for embedding tape"], ["Setting type (powder)", "Hardens by chemical reaction in a stated time and shrinks little", "Deep fills, patches and fast turnaround"]] },
+                                { type: 'table', headers: ["Tape", "Use"], rows: [["Paper", "Flat joints and inside corners; creased centre folds neatly and resists cracking"], ["Fibreglass mesh", "Self-adhesive; normally used with setting-type compound"], ["Alkali-resistant mesh", "Cement board joints"]] },
+                                { type: 'infoBox', title: "Taping Sequence", items: ["Set protruding screws, remove loose paper and cut back or fill wide gaps", "Install corner beads and trim accessories", "Embed tape in compound and remove the excess without leaving dry spots", "Apply a fill coat over joints, fasteners and bead", "Apply a wider finish coat and feather the edges", "Sand lightly, inspect with a side light, touch up and prime"] },
+                                { type: 'table', headers: ["Defect", "Likely cause", "Correction"], rows: [["Blistered tape", "Too little compound under the tape", "Cut out the loose area and re-embed"], ["Cracking", "Coat too thick, rapid drying or framing movement", "Let dry, correct the cause, refill in thinner coats"], ["Screw pop", "Loose panel, wet lumber or broken face paper", "Add a screw nearby into framing, reset or remove the old one, refill"], ["Ridging or visible joint", "Narrow or heavy application", "Feather wider and sand"]] },
+                                { type: 'callout', style: 'exam-tip', text: "Topping compound is not used to embed tape. Setting time of a powder compound does not depend on evaporation, but the joint must still be dry before priming." },
+                                { type: 'callout', style: 'warning', text: "Sanding dust can irritate lungs and may contain silica. Use dust control and respiratory protection. In older buildings, existing compound may contain asbestos; have it tested before disturbing it." },
+                                { type: 'image', src: "/course-images/carpenter/carpenter-12-drywall-taping.png", alt: "Four-step cross-section sequence of taping a flat drywall joint", caption: "Drywall joint: each coat is wider than the one before" },
+                            ],
+                        },
+                        {
+                            id: 'ch13-s4',
+                            title: "13.3 Panels, Tiles and Solid Wood Finishes (Sub-task F-17.03)",
+                            content: [
+                                { type: 'paragraph', text: "Wood, panel and tile finishes show errors clearly. Plan the layout from the centre or the most visible point, so that cut pieces are balanced and narrow slivers are avoided." },
+                                { type: 'table', headers: ["Finish", "Preparation", "Installation points"], rows: [["Sheet panelling", "Acclimatize; provide flat framing, furring or backing", "Start plumb; support edges; leave the gaps the manufacturer requires"], ["Tongue-and-groove boards", "Acclimatize; add strapping or blocking to run boards as designed", "Blind-nail through the tongue; check for level or plumb every few courses"], ["Wall tile", "Sound, flat substrate; waterproofing in wet areas", "Level reference line, spread with the specified notched trowel, set, then grout"], ["Acoustic or ceiling tile", "Level strapping or grid; balanced layout", "Handle with clean hands; keep the pattern direction consistent"]] },
+                                { type: 'keyTerm', term: "Scribing", definition: "Marking a finish piece to match an irregular surface, usually with a compass or a block, so it can be cut to fit tightly." },
+                                { type: 'infoBox', title: "Trim and Joinery", items: ["Cope inside corners of profiled trim so the joint stays closed as wood moves", "Mitre outside corners and glue them", "Use scarf joints over framing for long runs", "Keep a consistent reveal and fasten into solid backing"] },
+                                { type: 'paragraph', text: "Worked example: a wall 3.6 m wide is covered with boards of 130 mm exposed face. 3600 ÷ 130 = 27.7. Twenty-seven full boards cover 3510 mm and leave 90 mm. Using 26 full boards (3380 mm) leaves 220 mm, or 110 mm at each end, which looks balanced." },
+                                { type: 'callout', style: 'exam-tip', text: "Balanced layout questions: if the end piece would be narrow, remove one full unit and split the remainder between both ends." },
+                            ],
+                        },
+                        {
                             id: 'ch13-s2',
-                            title: '13.2 Flooring Installation',
+                            title: '13.4 Flooring Installation',
                             content: [
                                 {
                                     type: 'paragraph',
@@ -1736,7 +1884,7 @@ const carpenterCourse = {
                     title: 'Interior Doors, Windows, Stairs and Finish Components',
                     subtitle: 'MWA F-19 · Installs Interior Doors and Windows (31%) & F-20 · Constructs Finish Components and Stairs (35%)',
                     isFree: false,
-                    estimatedMinutes: 65,
+                    estimatedMinutes: 85,
                     sections: [
                         {
                             id: 'ch14-s1',
@@ -1772,7 +1920,7 @@ const carpenterCourse = {
                                 },
                                 {
                                     type: 'image',
-                                    src: '/course-images/carpenter-02-stair-geometry.png',
+                                    src: '/course-images/carpenter/carpenter-02-stair-geometry.png',
                                     alt: 'Cut stringer stair side view identifying tread, riser, nosing, stringer, rise, run and headroom',
                                     caption: 'Stair geometry and terminology',
                                 },
@@ -1797,11 +1945,11 @@ const carpenterCourse = {
                                     headers: ['NBC Requirement', 'Residential (Part 9)', 'Commercial / Assembly (Part 3)'],
                                     rows: [
                                         ['Maximum unit rise', '200 mm', '180 mm'],
-                                        ['Minimum unit run', '235 mm', '280 mm'],
-                                        ['Comfort check (rise + run)', '550–700 mm recommended', '550–700 mm recommended'],
+                                        ['Minimum unit run', '255 mm', '280 mm'],
+                                        ['Comfort check (rise + run)', '430–460 mm (rule of thumb)', '430–460 mm (rule of thumb)'],
                                         ['Maximum variation between risers in one flight', '5 mm', '5 mm'],
                                         ['Minimum headroom', '1,950 mm', '2,050 mm'],
-                                        ['Handrail height (from nosing)', '865–965 mm', '865–965 mm'],
+                                        ['Handrail height (from nosing)', '865–1,070 mm', '865–1,070 mm'],
                                         ['Guardrail height — floor (≤ 1.8 m above grade)', '900 mm minimum', '1,070 mm minimum'],
                                         ['Guardrail height — floor (> 1.8 m above grade)', '1,070 mm minimum', '1,070 mm minimum'],
                                         ['Maximum baluster / spindle spacing', '100 mm (sphere test)', '100 mm (sphere test)'],
@@ -1815,7 +1963,7 @@ const carpenterCourse = {
                                         '1. Measure total rise: floor-to-floor height (top of lower finish floor to top of upper finish floor)',
                                         '2. Determine number of risers: Total rise ÷ target unit rise (aim for ~175 mm); round to nearest whole number',
                                         '3. Calculate actual unit rise: Total rise ÷ number of risers; verify ≤ 200 mm (residential) or ≤ 180 mm (commercial)',
-                                        '4. Select unit run: must be ≥ 235 mm (residential); check comfort formula: rise + run = 550–700 mm',
+                                        '4. Select unit run: must be ≥ 255 mm (stairs serving a single dwelling unit) or ≥ 280 mm (public); comfort rule of thumb: rise + run = about 430–460 mm',
                                         '5. Calculate total run: unit run × (number of risers − 1); the number of treads = number of risers − 1',
                                         '6. Calculate stringer length: √(total rise² + total run²); add 150–200 mm for top and bottom bearing',
                                         '7. Verify headroom: draw the nosing line and check clearance to ceiling or floor above',
@@ -1825,13 +1973,29 @@ const carpenterCourse = {
                                 {
                                     type: 'keyTerm',
                                     term: 'Comfort Check Formula',
-                                    definition: 'A rule-of-thumb to verify stair geometry feels natural to climb: unit rise + unit run should equal between 550 mm and 700 mm. Example: 175 mm rise + 240 mm run = 415 mm — too tight. Adjust run to 260 mm: 175 + 260 = 435 mm — still low. Try 175 mm rise + 280 mm run = 455 mm. The formula confirms a comfortable, safe stair that is neither too steep nor too shallow.',
+                                    definition: 'A rule of thumb, not a code requirement, to check that a stair feels natural to climb: unit rise + unit run should total about 430–460 mm (17–18 in). Example: 175 mm rise + 255 mm run = 430 mm, which is within the range. A stair must still meet the code limits for rise and run.',
                                 },
                             ],
                         },
                         {
+                            id: 'ch14-s4',
+                            title: "14.3 Fabricating Finish Components (Sub-task F-20.01)",
+                            content: [
+                                { type: 'paragraph', text: "Fabrication means making trim and built-in parts such as shelving, cabinetry and countertops before they are installed. Accurate drawings, matched material, sharp tools and repeatable setups determine the quality of the result." },
+                                { type: 'table', headers: ["Material", "Characteristics", "Typical use"], rows: [["Solid wood", "Moves across the grain with moisture; can be shaped and sanded", "Trim, face frames, shelves"], ["Cabinet-grade plywood", "Stable and strong; veneered faces", "Cabinet boxes, shelving"], ["MDF", "Smooth and uniform; heavy; swells when wet and holds screws poorly in edges", "Painted trim and doors"], ["Particleboard and melamine", "Economical; vulnerable to moisture at edges", "Cabinet interiors, countertop core"], ["Plastic laminate", "Thin, hard surface bonded to a substrate", "Countertops and cabinet faces"]] },
+                                { type: 'table', headers: ["Joint", "Use"], rows: [["Butt", "Simple assemblies, reinforced with fasteners or dowels"], ["Dado", "Groove across the grain that supports a shelf"], ["Rabbet", "Step along an edge, often to receive a cabinet back"], ["Mortise and tenon", "Strong frame and door joints"], ["Dovetail", "Drawer boxes; resists pulling apart"], ["Mitre", "Outside corners and frames; hides end grain"], ["Coped", "Inside corners of profiled moulding"]] },
+                                { type: 'infoBox', title: "Fabrication Sequence", items: ["Read the drawings and specifications and take site measurements", "Make a cut list and select material for matching grain and colour", "Cut reference faces and edges, then cut to size", "Machine joints and bore holes, using a jig for repeated positions", "Dry fit, then glue, clamp and check for square by measuring diagonals", "Sand from coarser to finer grit, with the grain"] },
+                                { type: 'keyTerm', term: "Jig", definition: "A shop-made or manufactured guide that holds the work or directs the tool so that repeated cuts or holes are identical." },
+                                { type: 'table', headers: ["Adhesive", "Notes"], rows: [["PVA (wood glue)", "General interior wood joints; needs close contact and clamping"], ["Contact cement", "Plastic laminate; apply to both surfaces and let dry to the touch before joining"], ["Polyurethane", "Moisture resistant; expands as it cures"], ["Epoxy", "Fills gaps and bonds dissimilar materials"]] },
+                                { type: 'paragraph', text: "Worked example: a cabinet opening is 762 mm wide inside. Shelves sit in dadoes 6 mm deep on both sides, so shelf length = 762 + 6 + 6 = 774 mm." },
+                                { type: 'callout', style: 'exam-tip', text: "Contact cement bonds on contact, so use spacer strips to position laminate before pressing it down with a roller." },
+                                { type: 'callout', style: 'warning', text: "Use push sticks, guards and dust extraction on stationary tools. Contact cement vapour is flammable in solvent-based products: ventilate and remove ignition sources." },
+                                { type: 'image', src: "/course-images/carpenter/carpenter-13-wood-joints.png", alt: "Seven woodworking joints: butt, dado, rabbet, mortise and tenon, dovetail, mitre and coped", caption: "Common joints used in finish carpentry" },
+                            ],
+                        },
+                        {
                             id: 'ch14-s3',
-                            title: '14.3 Finish Components and Trim',
+                            title: '14.4 Finish Components and Trim',
                             content: [
                                 {
                                     type: 'paragraph',
@@ -1875,7 +2039,7 @@ const carpenterCourse = {
                     title: 'Renovation Work',
                     subtitle: 'MWA G-21 · Renovation-Specific Support Activities (48%) & G-22 · Renovation-Specific Construction Activities (52%)',
                     isFree: false,
-                    estimatedMinutes: 55,
+                    estimatedMinutes: 70,
                     sections: [
                         {
                             id: 'ch15-s1',
@@ -1890,7 +2054,7 @@ const carpenterCourse = {
                                     headers: ['Hazardous Material', 'Where Found in Older Buildings', 'Required Action Before Carpentry Resumes'],
                                     rows: [
                                         ['Asbestos', 'Floor tiles, ceiling tiles, pipe insulation, stipple/textured paint, drywall joint compound (pre-1984), roof shingles, exterior cladding — buildings pre-1990', 'Stop work immediately; do not disturb; arrange testing by an accredited laboratory; licensed abatement contractor removes or encapsulates before any carpentry work resumes'],
-                                        ['Lead-based paint', 'Any painted surface in buildings pre-1978; high risk on trim, windows, and exterior surfaces', 'Test before sanding, grinding, burning, or demolishing; certified lead removal workers; HEPA vacuum; wet methods to control dust; isolate work area'],
+                                        ['Lead-based paint', 'Probable in homes built before 1960; possible from 1960 to 1990, mainly on exteriors; high risk on trim, windows, and exterior surfaces', 'Test before sanding, grinding, burning, or demolishing; certified lead removal workers; HEPA vacuum; wet methods to control dust; isolate work area'],
                                         ['Silica', 'Generated by cutting concrete, mortar, brick, fibre-cement siding, ceramic tile', 'Wet cutting or local exhaust ventilation at source; P100 half-face respirator minimum; HEPA vacuum; do not dry sweep'],
                                         ['Mould', 'Water-damaged framing, drywall, subfloor, insulation — anywhere chronic moisture is present', 'Identify and eliminate moisture source first; mould remediation before any carpentry work; PPE (N95 minimum, gloves, eye protection) during disturbance and cleanup'],
                                         ['PCBs (Polychlorinated Biphenyls)', 'Caulking in commercial buildings pre-1986; fluorescent light ballasts, transformers', 'Stop work; engage environmental consultant; certified contractor required; all material disposed of as hazardous waste'],
@@ -1910,8 +2074,21 @@ const carpenterCourse = {
                             ],
                         },
                         {
+                            id: 'ch15-s4',
+                            title: "15.2 Removing Existing Material (Sub-task G-21.01)",
+                            content: [
+                                { type: 'paragraph', text: "Renovation removal is controlled dismantling. The carpenter assesses the structure, obtains the required documentation, identifies what stays, and removes the rest without damaging adjacent work." },
+                                { type: 'infoBox', title: "Before Removal", items: ["Review drawings, specifications and required permits", "Test for hazardous materials such as asbestos and lead, and have them abated as required", "Locate and isolate electrical, gas, water and other services", "Determine which walls, beams and posts carry load", "Install temporary shoring before removing any support", "Protect retained finishes, occupants and the public with tarps, hoarding and dust control", "Identify material to reclaim"] },
+                                { type: 'table', headers: ["Assessment", "Examples", "Effect"], rows: [["Non-destructive", "Visual inspection, moisture meter, stud finder, thermal imaging", "Finds conditions without opening the assembly"], ["Destructive", "Exploratory openings, probing, sample removal", "Confirms hidden framing, rot or materials; requires repair"]] },
+                                { type: 'infoBox', title: "Removal Order (general)", items: ["Fixtures, trim, doors and cabinets first, especially items to be reused", "Finishes such as wallboard, plaster and flooring", "Non-load-bearing partitions", "Load-bearing elements only after shoring is in place and following the engineered or approved sequence", "Sort debris for reuse, recycling and disposal, and keep exits clear"] },
+                                { type: 'keyTerm', term: "Load path", definition: "The route by which loads travel from the roof and floors through walls, beams and posts to the footings. Removing any part of it requires a temporary and then a permanent alternative path." },
+                                { type: 'callout', style: 'exam-tip', text: "If a question describes discovering a suspected hazardous material, the answer is to stop work, avoid disturbing it, report it and have it tested." },
+                                { type: 'callout', style: 'warning', text: "Never assume a wall is non-load-bearing. Check joist direction, the framing above and below and the drawings, and get engineering direction when in doubt." },
+                            ],
+                        },
+                        {
                             id: 'ch15-s2',
-                            title: '15.2 Temporary Shoring and Structural Support',
+                            title: '15.3 Temporary Shoring and Structural Support',
                             content: [
                                 {
                                     type: 'paragraph',
@@ -1939,7 +2116,7 @@ const carpenterCourse = {
                         },
                         {
                             id: 'ch15-s3',
-                            title: '15.3 Joining New to Existing Construction',
+                            title: '15.4 Joining New to Existing Construction',
                             content: [
                                 {
                                     type: 'paragraph',
@@ -1993,12 +2170,14 @@ const carpenterCourse = {
                                         ['Area of a triangle', 'A = (B × H) ÷ 2', 'Used for gable end area and triangular roof sections'],
                                         ['Area of a circle', 'A = π × r²', 'Used for circular columns and curved features; π = 3.14'],
                                         ['Circumference of a circle', 'C = π × D  or  C = 2 × π × r', 'Used for round column forms and circular layouts'],
+                                        ['Volume of a cylinder', 'V = π × r² × h', 'Round footings and columns; r is half the diameter, all dimensions in metres'],
                                         ['Pythagorean theorem', 'c = √(a² + b²)', 'Squaring layout, rafter length, stringer length'],
                                         ['Rafter rise', 'Rise = Run × (unit rise ÷ unit run)', 'Unit run = 300 mm metric; 12" imperial'],
                                         ['Rafter run', 'Run = Span ÷ 2', 'For a symmetrical gable roof'],
                                         ['Volume', 'V = L × W × D', 'Concrete slab and footing volume in m³'],
                                     ],
                                 },
+                                { type: 'paragraph', text: "Worked example: four round footing forms are 300 mm in diameter and 1.2 m high. Radius = 0.15 m. One form: 3.14 × 0.15² × 1.2 = 0.0848 m³. Four forms: 0.339 m³. With 10% extra, order about 0.37 m³." },
                             ],
                         },
                         {
@@ -2051,9 +2230,9 @@ const carpenterCourse = {
                                         ['Number of risers', 'Total rise ÷ target unit rise; round to whole number', '2,380 mm ÷ 175 mm = 13.6 → 14 risers'],
                                         ['Actual unit rise', 'Total rise ÷ number of risers', '2,380 ÷ 14 = 170 mm ✓ (≤ 200 mm)'],
                                         ['Number of treads', 'Number of risers − 1', '14 − 1 = 13 treads'],
-                                        ['Total run', 'Unit run × number of treads', '240 mm × 13 = 3,120 mm'],
-                                        ['Stringer length', '√(total rise² + total run²)', '√(2,380² + 3,120²) = √(5,664,400 + 9,734,400) = √15,398,800 = 3,924 mm'],
-                                        ['Comfort check', 'Rise + run = 550–700 mm', '170 + 240 = 410 mm — too low; increase run to 270 mm: 170 + 270 = 440 mm — adjust further'],
+                                        ['Total run', 'Unit run × number of treads', '270 mm × 13 = 3,510 mm'],
+                                        ['Stringer length', '√(total rise² + total run²)', '√(2,380² + 3,510²) = √(5,664,400 + 12,320,100) = √17,984,500 = 4,241 mm'],
+                                        ['Comfort check', 'Rise + run = about 430–460 mm (rule of thumb)', '170 + 270 = 440 mm — within range'],
                                         ['Maximum riser variation', '5 mm maximum difference between any two risers in one flight', 'If floor is not perfectly level, distribute the variation across all risers'],
                                     ],
                                 },
@@ -2088,9 +2267,9 @@ const carpenterCourse = {
                                     headers: ['NBC Stair Limit', 'Residential', 'Commercial'],
                                     rows: [
                                         ['Max unit rise', '200 mm', '180 mm'],
-                                        ['Min unit run', '235 mm', '280 mm'],
+                                        ['Min unit run', '255 mm', '280 mm'],
                                         ['Min headroom', '1,950 mm', '2,050 mm'],
-                                        ['Handrail height', '865–965 mm', '865–965 mm'],
+                                        ['Handrail height', '865–1,070 mm', '865–1,070 mm'],
                                         ['Guardrail (≤ 1.8 m above grade)', '900 mm', '1,070 mm'],
                                         ['Guardrail (> 1.8 m above grade)', '1,070 mm', '1,070 mm'],
                                         ['Max baluster spacing', '100 mm', '100 mm'],
@@ -2108,7 +2287,7 @@ const carpenterCourse = {
                     id: 'ch-17',
                     number: 17,
                     title: 'Red Seal Mock Exam and Exam Strategy',
-                    subtitle: '100-question timed practice exam — 3 hours — full MWA coverage',
+                    subtitle: '100-question timed practice exam — 4 hours — full MWA coverage',
                     isFree: false,
                     estimatedMinutes: 5,
                     isMockExam: true,
@@ -2119,7 +2298,7 @@ const carpenterCourse = {
                             content: [
                                 {
                                     type: 'paragraph',
-                                    text: 'The Red Seal Interprovincial Exam for Carpenter (403A) consists of 100 multiple-choice questions to be completed in 3 hours. The passing score is 70% (70 correct answers). Questions are drawn from all seven MWAs in proportion to their stated weightings.',
+                                    text: 'The Red Seal Interprovincial Exam for Carpenter (403A) consists of 100 multiple-choice questions to be completed in 4 hours. The passing score is 70% (70 correct answers). Questions are drawn from all seven MWAs in proportion to their stated weightings.',
                                 },
                                 {
                                     type: 'table',
@@ -2143,7 +2322,7 @@ const carpenterCourse = {
                                         'MWA C (Concrete) — 16 questions: Task C-8 Formwork alone is 12 questions; lateral pressure, form components, systems, and stripping times are all tested',
                                         'MWA B (Layout) — 14 questions: calculation questions appear here; practise diagonal check, stud count, rafter, and stair calculations until automatic',
                                         'MWA E and F (Finishing) — 14 questions each: flashing sequence, NBC stair code, drywall types, flooring installation are the highest-yield topics',
-                                        'MWA A (Foundations) — 12 questions: safety hierarchy, PPE standards, LOTO procedure, PAT rules, and ladder/scaffold requirements',
+                                        'MWA A (Foundations) — 12 questions: safety hierarchy, PPE standards, LOTO procedure, PAT rules, ladder/scaffold requirements, and communication and mentoring',
                                         'MWA G (Renovations) — 10 questions: hazardous material recognition and response, temporary shoring principles, scribing and joining new to existing',
                                         'Question types: approximately 75–85% are procedural and application questions — they describe a situation and ask what you would do; read every word carefully',
                                         'Never leave a question blank — there is no penalty for a wrong answer; eliminate obviously wrong choices and choose the best remaining option',
@@ -2169,7 +2348,7 @@ export const carpenterCourseData = {
     id: 'carpenter-403a',
     slug: 'carpenter-403a',
     title: 'Carpenter (Red Seal 403A) Exam Prep',
-    subtitle: 'Complete study guide — Red Seal Interprovincial Exam, 100 questions, 3 hours',
+    subtitle: 'Complete study guide — Red Seal Interprovincial Exam, 100 questions, 4 hours',
     trade: 'Carpenter',
     tradeCode: '72310 (403A)',
     price: 4999, // $49.99 CAD in cents
