@@ -18,7 +18,7 @@ const plumberCourse = {
     apprenticeshipLevels: 4,
     totalHours: 7200,
     version: '2023',
-    lastUpdated: '2025',
+    lastUpdated: '2026',
   },
 
   parts: [
@@ -34,6 +34,7 @@ const plumberCourse = {
       number: 1,
       title: 'Foundations of the Trade',
       description: 'Safety, tools, work organization, and routine trade activities — the backbone of every plumbing job.',
+      weight: '14 questions (11% of Total Exam)',
       chapters: [
 
             // CHAPTER 0 — KEY TERMS AND GLOSSARY
@@ -93,6 +94,63 @@ const plumberCourse = {
                 ['Venting system', 'Assembly of pipes connecting the drainage system with outside air for air circulation and trap seal protection'],
                 ['Water distribution system', 'Assembly of pipes, fittings, valves, and appurtenances conveying water from the service pipe to outlets, fixtures, and appliances'],
                 ['Water service pipe', 'Pipe conveying water from the water main or private source to the inside of a building, up to and including the main isolation valve'],
+              ],
+            },
+          ],
+        },
+        {
+          id: 'ch1-s2',
+          title: '1.2 Trade Acronyms',
+          content: [
+            {
+              type: 'table',
+              headers: ['Acronym', 'Full Term'],
+              rows: [
+                ['ABS', 'Acrylonitrile butadiene styrene'],
+                ['AHJ', 'Authority Having Jurisdiction'],
+                ['ASME', 'American Society of Mechanical Engineers'],
+                ['ASSE', 'American Society of Sanitary Engineering'],
+                ['AWWA', 'American Water Works Association'],
+                ['CFDA', 'Canadian Food and Drugs Act'],
+                ['CPVC', 'Chlorinated polyvinyl chloride'],
+                ['CSA', 'Canadian Standards Association'],
+                ['DISS', 'Diameter Index Safety System'],
+                ['DWV', 'Drainage, waste and vent'],
+                ['GHS', 'Globally Harmonized System of Classification and Labelling of Chemicals'],
+                ['GMAW', 'Gas Metal Arc Welding'],
+                ['GPS', 'Global positioning system'],
+                ['GTAW', 'Gas Tungsten Arc Welding'],
+                ['HDPE', 'High-density polyethylene'],
+                ['ICI', 'Industrial/commercial/institutional'],
+                ['ID', 'Inside diameter'],
+                ['JHA', 'Job hazard analysis'],
+                ['LEED', 'Leadership in Energy and Environmental Design'],
+                ['LOTO', 'Lock-out and tag-out'],
+                ['LPG', 'Liquefied petroleum gas'],
+                ['MAPP', 'Methylacetylene-propadiene propane'],
+                ['NBC', 'National Building Code'],
+                ['NFPA', 'National Fire Protection Association'],
+                ['NPC', 'National Plumbing Code'],
+                ['OD', 'Outside diameter'],
+                ['PE', 'Polyethylene'],
+                ['PEX', 'Cross-linked polyethylene'],
+                ['PEX-AL-PEX', 'PEX-Aluminum-PEX'],
+                ['PPE', 'Personal protective equipment'],
+                ['PRV', 'Pressure reducing valve'],
+                ['PVC', 'Polyvinyl chloride'],
+                ['RFI', 'Request for information'],
+                ['RPBP', 'Reduced pressure backflow preventer'],
+                ['SDS', 'Safety Data Sheets'],
+                ['SMAW', 'Shielded Metal Arc Welding'],
+                ['TDG', 'Transportation of Dangerous Goods'],
+                ['TDH', 'Total dynamic head'],
+                ['TDS', 'Total dissolved solids'],
+                ['TSP', 'Trap seal primer'],
+                ['UV', 'Ultraviolet'],
+                ['VFD', 'Variable frequency drive'],
+                ['WC', 'Water column'],
+                ['WHMIS', 'Workplace Hazardous Materials Information System'],
+                ['WLL', 'Working load limit'],
               ],
             },
           ],
@@ -367,7 +425,7 @@ const plumberCourse = {
               content: [
                 {
                   type: 'paragraph',
-                  text: 'Plumbers use various joining techniques that require heat. Welding is used for steel piping in commercial and industrial applications. Soldering (soft solder, up to about 450°C) and brazing (silver solder, above 450°C) are used primarily for copper tube and tubing.',
+                  text: 'Plumbers use various joining techniques that require heat. Welding is used for steel piping in commercial and industrial applications. Soldering (soft solder, up to about 450°C) and brazing (BCuP or BAg filler metal, above 450°C) are used primarily for copper tube and tubing.',
                 },
                 {
                   type: 'table',
@@ -378,18 +436,18 @@ const plumberCourse = {
                     ['GMAW (MIG welding)', 'Wire feed, shielding gas', 'Carbon and galvanized steel piping'],
                     ['Heat fusion welding', 'Fusion tool, thermoplastic pipe', 'HDPE and PP plastic piping'],
                     ['Soldering', 'Oxy-fuel or air-fuel torch, soft solder, flux', 'Copper domestic water piping'],
-                    ['Brazing', 'Oxy-fuel torch, silver solder, flux', 'Refrigeration tubing, high-pressure copper'],
+                    ['Brazing', 'Oxy-fuel torch, BCuP filler (no flux, copper-to-copper) or BAg filler with flux', 'Refrigeration tubing, high-pressure copper'],
                   ],
                 },
                 {
                   type: 'paragraph',
-                  text: 'Before soldering or brazing copper pipe, the pipe and fittings must be cleaned, flux applied, and the assembly heated evenly. After joining, piping must be purged (inert gas passed through to displace oxygen) to prevent oxidation inside the pipe. The work area safety monitoring system (fire, smoke, and heat hazard detection) must be disarmed by the building operator before hot work begins, and re-armed when complete.',
+                  text: 'Before soldering or brazing copper pipe, the pipe and fittings must be cleaned, flux applied where required, and the assembly heated evenly. Where a purge is required (such as medical gas and ACR tubing), inert gas is passed through the pipe during brazing or welding to displace oxygen and prevent oxidation inside the pipe. The work area safety monitoring system (fire, smoke, and heat hazard detection) must be disarmed by the building operator before hot work begins, and re-armed when complete.',
                 },
                 {
                   type: 'infoBox',
                   title: 'Soldering & Brazing Consumables',
                   items: [
-                    'Silver solder (brazing) — high-strength, used for ACR tubing',
+                    'Brazing filler (BCuP or BAg) — high-strength joints, used for ACR tubing',
                     'Soft solder (soldering) — lead-free required for potable water (NSF 61)',
                     'Flux — cleans oxide from metal surface and allows solder to flow',
                     'Brazing rod — filler metal for brazing',
@@ -478,9 +536,9 @@ const plumberCourse = {
           id: 'ch-05',
           number: 5,
           title: 'Routine Trade Activities',
-          subtitle: 'MWA A-4 · Performs Routine Trade Activities (34% of MWA A)',
+          subtitle: 'MWA A-4 · Performs Routine Trade Activities (34% of MWA A) & A-5 · Communication and Mentoring (4% of MWA A)',
           isFree: false,
-          estimatedMinutes: 55,
+          estimatedMinutes: 75,
           sections: [
             {
               id: 'ch05-s1',
@@ -541,9 +599,8 @@ const plumberCourse = {
                   type: 'table',
                   headers: ['Pipe Diameter', 'Minimum Grade (National Plumbing Code)', 'Notes'],
                   rows: [
-                    ['Up to 75 mm (3")', '2% (1/4" per foot)', 'Most common residential DWV pipe'],
-                    ['80–200 mm (3"–8")', '1% (1/8" per foot)', 'Larger branch drains and building drains'],
-                    ['Over 200 mm (8"+)', '0.5% or as engineered', 'Requires engineering review'],
+                    ['NPS 3 (75 mm) and smaller', '1 in 50 (2%, or 1/4" per foot)', 'A lesser slope is allowed only where it still produces a gravity flow of at least 0.6 m/s'],
+                    ['Larger than NPS 3', 'Set by pipe size and hydraulic load; 1 in 100 (1%, or 1/8" per foot) is common', 'Confirm the capacity at that slope in the code sizing tables'],
                   ],
                 },
               ],
@@ -577,6 +634,87 @@ const plumberCourse = {
                 },
               ],
             },
+            {
+              id: 'ch05-s4',
+              title: '5.4 Communication Techniques (A-5)',
+              content: [
+                {
+                  type: 'paragraph',
+                  text: 'Plumbers take instructions, pass on information and coordinate with apprentices, other trades, supervisors and customers. The goal is that everyone understands a message the same way. Exam questions usually describe a job-site situation and ask for the best response.',
+                },
+                {
+                  type: 'keyTerm',
+                  term: 'Active Listening',
+                  definition: 'Giving the speaker full attention, not interrupting, asking questions and restating the message to confirm that it was understood.',
+                },
+                {
+                  type: 'table',
+                  headers: ['Situation', 'Best response'],
+                  rows: [
+                    ['A verbal instruction is unclear', 'Ask questions and repeat it back before starting work'],
+                    ['You receive criticism of completed work', 'Listen, confirm what must change and take corrective action'],
+                    ['A safety meeting affects coworkers who were absent', 'Pass the information on to them'],
+                    ['A change affects another trade', 'Tell the people affected early and document it as company policy requires'],
+                    ['Sending a work message or email', 'Use plain language, a professional tone and company policy'],
+                  ],
+                },
+                {
+                  type: 'infoBox',
+                  title: 'Respectful Workplace',
+                  items: [
+                    'Use correct trade terminology and check that the listener knows it',
+                    'Watch non-verbal signals such as tone and body language',
+                    'Bullying, harassment and discrimination are not acceptable forms of communication',
+                    'Support equity and inclusion and report concerns through workplace procedures',
+                  ],
+                },
+              ],
+            },
+            {
+              id: 'ch05-s5',
+              title: '5.5 Mentoring Techniques (A-5)',
+              content: [
+                {
+                  type: 'paragraph',
+                  text: 'Journeypersons are expected to pass on skills. A good lesson has a clear point, a demonstration, safe practice and feedback.',
+                },
+                // {
+                //   type: 'image',
+                //   src: '/course-images/plumber-09-mentoring-steps.png',
+                //   alt: 'Journeyperson demonstrating a pipe joint to an apprentice who then practises it',
+                //   caption: 'Demonstrate, let the apprentice practise, then give feedback',
+                // },
+                {
+                  type: 'numbered',
+                  items: [
+                    'Identify the point of the lesson and have the apprentice explain it back',
+                    'Link the lesson to skills already learned and to what comes next',
+                    'Demonstrate the skill',
+                    'Set up safe conditions and let the apprentice practise',
+                    'Give supportive and corrective feedback',
+                    'Assess progress and allow more independence as competence grows',
+                  ],
+                },
+                {
+                  type: 'table',
+                  headers: ['Learning need', 'Mentoring approach'],
+                  rows: [
+                    ['Learns by seeing', 'Demonstrate and use drawings or diagrams'],
+                    ['Learns by hearing', 'Explain each step and discuss it'],
+                    ['Learns by doing', 'Provide supervised hands-on practice'],
+                  ],
+                },
+                {
+                  type: 'infoBox',
+                  title: 'Exam Tips',
+                  items: [
+                    'The best answer usually confirms understanding instead of assuming it',
+                    'Give corrective feedback that is specific, respectful and about the work, not the person',
+                    'Mentoring includes assessing whether a probationary apprentice is suited to the trade',
+                  ],
+                },
+              ],
+            },
           ],
           practiceQuestions:  [],
         },
@@ -592,6 +730,7 @@ const plumberCourse = {
       number: 2,
       title: 'Pipe Preparation and Joining',
       description: 'Cutting, bending, and joining all pipe materials — the hands-on core of plumbing installation.',
+      weight: '12 questions (10% of Total Exam)',
       chapters: [
 
         // CHAPTER 6 — Pipe Preparation (MWA B-6)
@@ -699,7 +838,7 @@ const plumberCourse = {
                   headers: ['Joint Type', 'Method', 'Application'],
                   rows: [
                     ['Sweat (solder)', 'Heat with torch; capillary action draws solder into gap', 'Domestic cold and hot water, gas (with appropriate solder/flux)'],
-                    ['Brazed', 'Higher heat; silver solder drawn into gap', 'ACR tubing, high-pressure, refrigeration'],
+                    ['Brazed', 'Higher heat; BCuP or BAg filler metal drawn into gap', 'ACR tubing, high-pressure, refrigeration'],
                     ['Press fitting', 'Hydraulic press tool crimps the fitting onto pipe', 'Fast installation; no open flame; approved for gas in some jurisdictions'],
                     ['Compression', 'Ferrule and nut compress mechanically onto pipe OD', 'Fixture connections, appliance connections, exposed service lines'],
                     ['Flare', 'Tube end flared at 45°; flare nut seals against fitting seat', 'ACR tubing, gas appliance connections'],
@@ -785,6 +924,7 @@ const plumberCourse = {
       number: 3,
       title: 'Drainage, Waste, and Vent Systems',
       description: 'The largest portion of the Red Seal exam — DWV design, installation, testing, and service.',
+      weight: '33 questions (26% of Total Exam)',
       chapters: [
 
         // CHAPTER 8 — Sewers (MWA C-8)
@@ -794,7 +934,7 @@ const plumberCourse = {
           title: 'Sewers and Sewage Treatment Systems',
           subtitle: 'MWA C-8 & C-9 · Installs, Tests and Services Sewers (20% of MWA C) and Sewage Treatment (17% of MWA C)',
           isFree: false,
-          estimatedMinutes: 50,
+          estimatedMinutes: 75,
           sections: [
             {
               id: 'ch08-s1',
@@ -851,6 +991,73 @@ const plumberCourse = {
                 },
               ],
             },
+            {
+              id: 'ch08-s3',
+              title: '8.3 Maintenance Holes and Catch Basins (C-8)',
+              content: [
+                {
+                  type: 'paragraph',
+                  text: 'Maintenance holes give access to sewers for inspection and cleaning. Catch basins collect surface water and hold back grit and debris before it reaches the storm sewer. Code values below follow Part 7 of the Ontario Building Code (2024), and municipal standards often add requirements.',
+                },
+                // {
+                //   type: 'image',
+                //   src: '/course-images/plumber-10-maintenance-hole.png',
+                //   alt: 'Cross-section of a precast maintenance hole with labelled base, benching, barrel sections, taper, frame and cover',
+                //   caption: 'Parts of a precast maintenance hole',
+                // },
+                {
+                  type: 'infoBox',
+                  title: 'Code Requirements',
+                  items: [
+                    'Minimum horizontal dimension of 1.2 m; the top 1.5 m may taper to a minimum of 600 mm',
+                    'The maintenance hole and its cover are designed to support all loads imposed on them',
+                    'A sanitary maintenance hole is channelled to direct the flow',
+                    'On sanitary building sewers NPS 8 or larger: required at all junctions and at changes in grade, size or alignment, except curved alignment',
+                    'On storm sewers NPS 8 or larger: required at changes in grade, size or alignment, except curved alignment',
+                    'The developed length from the building to the first maintenance hole does not exceed 75 m',
+                    'Frames and covers conform to CSA B70.1',
+                  ],
+                },
+                // {
+                //   type: 'image',
+                //   src: '/course-images/plumber-11-catch-basin.png',
+                //   alt: 'Cross-section of a catch basin showing grate, sump, raised outlet pipe and settled grit',
+                //   caption: 'The sump below the outlet holds grit',
+                // },
+                {
+                  type: 'numbered',
+                  items: [
+                    'Confirm location, invert elevations and grade from the drawings and arrange utility locates',
+                    'Excavate with the slope, shoring or trench box required for the soil and depth',
+                    'Prepare compacted, level bedding and set the base at the correct elevation',
+                    'Set barrel sections with gaskets or approved sealant and seal pipe connections',
+                    'Form the channel and benching in a sanitary maintenance hole',
+                    'Set the frame and cover or grate to finished grade',
+                    'Test as required, then backfill evenly in compacted layers',
+                  ],
+                },
+                {
+                  type: 'infoBox',
+                  title: 'Warning: Confined Space',
+                  items: [
+                    'A maintenance hole can contain hydrogen sulfide, methane or too little oxygen',
+                    'Never enter without training, a permit where required, atmospheric testing, ventilation, fall protection, an attendant and a rescue plan',
+                    'Do not attempt a rescue by entering without the right equipment and training',
+                  ],
+                },
+                {
+                  type: 'table',
+                  headers: ['Symptom', 'Likely cause', 'Action'],
+                  rows: [
+                    ['Water ponds around a catch basin grate', 'Blocked grate or outlet, or grate set too high', 'Clear debris, flush the outlet and check elevation'],
+                    ['Grit passing into the sewer', 'Sump is full', 'Vacuum out the sump'],
+                    ['Groundwater entering a maintenance hole', 'Failed joint or pipe connection seal', 'Inspect and reseal'],
+                    ['Solids building up in a sanitary maintenance hole', 'Poor channel or benching, or incorrect grade', 'Check the channel and invert elevations'],
+                    ['Settlement around the cover', 'Poorly compacted backfill or leaking joint', 'Investigate for leaks, then repair and recompact'],
+                  ],
+                },
+              ],
+            },
           ],
           practiceQuestions:  [],
         },
@@ -862,7 +1069,7 @@ const plumberCourse = {
           title: 'Interior Drainage, Waste and Vent (DWV) Systems',
           subtitle: 'MWA C-10 · Installs, Tests and Services Interior DWV Systems (63% of MWA C)',
           isFree: false,
-          estimatedMinutes: 65,
+          estimatedMinutes: 115,
           sections: [
             {
               id: 'ch09-s1',
@@ -891,7 +1098,7 @@ const plumberCourse = {
                 {
                   type: 'keyTerm',
                   term: 'Cleanout',
-                  definition: 'An access point provided in drainage and venting systems to allow for cleaning and inspection. Required at all changes of direction greater than 45°, at the base of each vertical stack, and at specific intervals of horizontal run.',
+                  definition: 'An access point provided in drainage and venting systems to allow for cleaning and inspection. Required at code-specified locations, including on the upstream side and directly over every running trap, at or near the bottom of stacks, on the building drain, and at maximum spacing intervals along horizontal piping. Change-of-direction limits also apply, so always confirm the cleanout rules for your jurisdiction.',
                 },
                 {
                   type: 'table',
@@ -957,6 +1164,273 @@ const plumberCourse = {
                 },
               ],
             },
+            {
+              id: 'ch09-s4',
+              title: '9.4 Trap Venting and Trap Arms',
+              content: [
+                {
+                  type: 'paragraph',
+                  text: 'A vent admits air to the drainage system and limits the pressure changes that pull or push water out of traps. As a rule every trap needs a vent, with limited code exceptions such as certain NPS 3 floor drains. The values in sections 9.4 to 9.6 follow Part 7 of the Ontario Building Code (2024). Other provinces adopt or adapt the National Plumbing Code, so confirm the values used where you work.',
+                },
+                {
+                  type: 'image',
+                  src: '/course-images/plumber-05-trap-arm.png',
+                  alt: 'Side view of a P-trap, sloped trap arm and vent connection with labels',
+                  caption: 'Trap arm: the run of pipe between the trap weir and the vent',
+                },
+                {
+                  type: 'keyTerm',
+                  term: 'Trap Arm',
+                  definition: 'The portion of a fixture drain between the trap weir and the vent pipe fitting. If it is too long or falls too far, the flowing water can siphon the trap.',
+                },
+                {
+                  type: 'table',
+                  headers: ['Trap size (NPS)', 'Maximum trap arm length', 'Minimum slope'],
+                  rows: [
+                    ['1¼', '1.5 m', '1 in 50'],
+                    ['1½', '1.8 m', '1 in 50'],
+                    ['2', '2.4 m', '1 in 50'],
+                    ['3', '3.6 m', '1 in 50'],
+                    ['4', '4.9 m', '1 in 50'],
+                    ['4', '9.8 m', '1 in 100'],
+                  ],
+                },
+                {
+                  type: 'infoBox',
+                  title: 'Trap Arm Limits',
+                  items: [
+                    'Developed length is at least twice the NPS of the fixture drain (an NPS 2 drain needs at least 4 in. of trap arm)',
+                    'Total fall must not exceed the inside diameter of the trap arm',
+                    'Cumulative change in direction must not exceed 135°',
+                    'Water closets and other siphonic fixtures may change direction by up to 225°',
+                  ],
+                },
+                {
+                  type: 'table',
+                  headers: ['Size of trap served (NPS)', 'Minimum vent size (NPS)'],
+                  rows: [
+                    ['1¼ or 1½', '1¼'],
+                    ['2, 3 or 4', '1½'],
+                    ['5 or 6', '2'],
+                  ],
+                },
+                {
+                  type: 'infoBox',
+                  title: 'Exam Tip: Fall and Siphonage',
+                  items: [
+                    'If the trap arm falls more than one pipe diameter, the vent opening ends up below the trap weir and the trap can self-siphon',
+                    'Except for a wet vent, a vent rises above the flood level rim of the fixtures it serves before it runs horizontally',
+                  ],
+                },
+              ],
+            },
+            {
+              id: 'ch09-s5',
+              title: '9.5 Venting Methods',
+              content: [
+                {
+                  type: 'paragraph',
+                  text: 'Exam questions often describe a layout and ask you to name the vent or find what is wrong with it. Learn what each vent does and the condition that makes it necessary.',
+                },
+                {
+                  type: 'table',
+                  headers: ['Vent type', 'What it does', 'Key point'],
+                  rows: [
+                    ['Individual vent', 'Vents one trap', 'The simplest arrangement'],
+                    ['Dual vent', 'One vent serves two traps connected at the same level', 'Typical for back-to-back lavatories; sized for the largest trap'],
+                    ['Continuous vent', 'A vertical vent that continues upward from the drain it serves', 'Sized by load and length'],
+                    ['Wet vent', 'A drain pipe that also vents other fixtures', 'Strict limits on load and fixture order'],
+                    ['Circuit vent', 'Vents several fixtures on one horizontal branch', 'Normally paired with a relief vent'],
+                    ['Relief vent', 'Gives extra air circulation between drainage and venting', 'Required downstream of circuit-vented fixtures, with exceptions'],
+                    ['Stack vent', 'Extension of a stack above the highest connected drain', 'Every stack ends in one'],
+                    ['Vent stack', 'Separate vertical vent connected near the base of a stack', 'Needed when the stack drains more than 4 storeys'],
+                    ['Yoke vent', 'Connects a stack to its vent stack to relieve pressure', 'Needed when fixtures are on more than 11 storeys'],
+                    ['Offset relief vent', 'Relieves pressure at a stack offset', 'Offset over 1.5 m, more than 2 storeys above and more than 100 fixture units'],
+                  ],
+                },
+                // {
+                //   type: 'image',
+                //   src: '/course-images/plumber-06-wet-vented-bathroom.png',
+                //   alt: 'Isometric view of a bathroom group where the lavatory drain wet vents the bathtub and water closet',
+                //   caption: 'Wet-vented bathroom group with the water closet downstream',
+                // },
+                {
+                  type: 'infoBox',
+                  title: 'Wet Venting Conditions',
+                  items: [
+                    'No more than 2 water closets may be wet-vented',
+                    'Two water closets must connect at the same level through a double fitting',
+                    'Water closets must be downstream of all other fixtures on the wet vent',
+                    'Trap arms and fixture drains on the wet vent do not exceed NPS 2 (limited emergency floor drain exception)',
+                    'The wet vent has no more than one nominally horizontal offset and is not reduced in size (limited floor drain exception)',
+                    'Where it passes through more than one storey, discharge from above the first storey does not exceed 4 fixture units',
+                    'Wet vent length is not limited',
+                  ],
+                },
+                {
+                  type: 'table',
+                  headers: ['Wet vent size (NPS)', 'Maximum load, no water closets', 'Maximum load from other fixtures, up to 2 water closets'],
+                  rows: [
+                    ['1½', '2 FU', 'Not permitted'],
+                    ['2', '4 FU', '3 FU'],
+                    ['3', '12 FU', '8 FU'],
+                    ['4', '36 FU', '14 FU'],
+                  ],
+                },
+                {
+                  type: 'image',
+                  src: '/course-images/plumber-07-circuit-vent.png',
+                  alt: 'Horizontal branch with several fixtures, a circuit vent and a downstream relief vent',
+                  caption: 'Circuit-vented branch with relief vent',
+                },
+                {
+                  type: 'infoBox',
+                  title: 'Circuit Venting Rules',
+                  items: [
+                    'All circuit-vented fixtures are on the same storey',
+                    'No stack connects to the branch upstream of a circuit-vented fixture',
+                    'Fixtures with outlet pipes smaller than NPS 2 must be vented separately',
+                    'A relief vent connects downstream of the last circuit-vented fixture, although a drain carrying 6 fixture units or less can serve as the relief vent',
+                  ],
+                },
+                {
+                  type: 'infoBox',
+                  title: 'Vent Terminals Through the Roof',
+                  items: [
+                    'At least 1 m above, or 3.5 m in any other direction from, any air inlet, openable window or door',
+                    'At least 2 m above ground and 1.8 m from every property line',
+                    'At least 150 mm above the roof or ponding water, with flashing',
+                    'In areas subject to frost closure, enlarged to at least NPS 3 before passing through the roof or wall',
+                  ],
+                },
+              ],
+            },
+            {
+              id: 'ch09-s6',
+              title: '9.6 Sizing Drains with Fixture Units',
+              content: [
+                {
+                  type: 'paragraph',
+                  text: 'Drain sizing follows one sequence: find the fixture units (FU) for each fixture, add them for the section of pipe being sized, then choose a pipe size from the table for that type of pipe. Branches, stacks and building drains each have their own table, so identify the pipe first.',
+                },
+                {
+                  type: 'table',
+                  headers: ['Fixture', 'Outlet or trap size (NPS)', 'Hydraulic load'],
+                  rows: [
+                    ['Water closet, flush tank', '3', '4 FU'],
+                    ['Water closet, direct flush valve', '3', '6 FU'],
+                    ['Lavatory', '1¼', '1 FU'],
+                    ['Bathtub, with or without shower', '1½', '1½ FU'],
+                    ['Sink', '1½', '1½ FU'],
+                    ['Domestic clothes washer', '2 (trap)', '1½ FU'],
+                    ['Floor drain', '2', '2 FU'],
+                    ['Floor drain', '3', '3 FU'],
+                  ],
+                },
+                {
+                  type: 'table',
+                  headers: ['Pipe size (NPS)', 'Maximum FU on a branch', 'Maximum FU on a stack'],
+                  rows: [
+                    ['1¼', '2', '2'],
+                    ['1½', '3', '8'],
+                    ['2', '6', '24'],
+                    ['3', '27', '102'],
+                    ['4', '180', '540'],
+                  ],
+                },
+                {
+                  type: 'table',
+                  headers: ['Building drain or sewer (NPS)', '1 in 100 slope', '1 in 50 slope', '1 in 25 slope'],
+                  rows: [
+                    ['3', 'Not permitted', '27 FU', '36 FU'],
+                    ['4', '180 FU', '240 FU', '300 FU'],
+                    ['5', '390 FU', '480 FU', '670 FU'],
+                    ['6', '700 FU', '840 FU', '1,300 FU'],
+                  ],
+                },
+                {
+                  type: 'infoBox',
+                  title: 'Worked Example: Building Drain for a Two-Bathroom House',
+                  items: [
+                    '2 flush-tank water closets: 2 × 4 = 8 FU',
+                    '2 lavatories: 2 × 1 = 2 FU',
+                    '2 bathtubs: 2 × 1½ = 3 FU',
+                    '1 kitchen sink: 1½ FU (a domestic dishwasher connected to it adds no load)',
+                    '1 clothes washer: 1½ FU',
+                    '1 floor drain with NPS 3 trap: 3 FU',
+                    'Total = 19 FU. By load alone, NPS 3 at 1 in 50 (27 FU) is adequate. Before choosing the size, also check water closet limits and minimum size rules',
+                  ],
+                },
+                {
+                  type: 'infoBox',
+                  title: 'Worked Example: Wet Vent Size',
+                  items: [
+                    'A lavatory (1 FU) and a bathtub (1½ FU) drain through the wet vent serving one water closet',
+                    'Load from the other fixtures = 2½ FU',
+                    'An NPS 1½ wet vent is not permitted where a water closet is served',
+                    'An NPS 2 wet vent allows 3 FU, so NPS 2 is adequate',
+                  ],
+                },
+                {
+                  type: 'table',
+                  headers: ['Symptom', 'Likely cause', 'What to check'],
+                  rows: [
+                    ['Trap gurgles when another fixture drains', 'Inadequate or blocked venting', 'Vent size, frost closure, obstruction at the terminal'],
+                    ['Sewer odour from a rarely used floor drain', 'Trap seal evaporated', 'Trap seal primer and water level'],
+                    ['Trap empties after its own fixture drains', 'Self-siphonage', 'Trap arm length, slope and fall'],
+                    ['Water rises in a lower fixture when an upper one drains', 'Partial blockage downstream', 'Cleanouts and the branch or building drain'],
+                  ],
+                },
+              ],
+            },
+            {
+              id: 'ch09-s7',
+              title: '9.7 Interceptors',
+              content: [
+                {
+                  type: 'paragraph',
+                  text: 'An interceptor keeps grease, oil, sand or similar material out of the drainage system. Exam questions ask which interceptor a location needs and how it is installed. Values follow Part 7 of the Ontario Building Code (2024).',
+                },
+                // {
+                //   type: 'image',
+                //   src: '/course-images/plumber-14-interceptors.png',
+                //   alt: 'Cross-sections of a grease interceptor and an oil interceptor with flow control and vent pipes',
+                //   caption: 'Grease and oil interceptors',
+                // },
+                {
+                  type: 'table',
+                  headers: ['Interceptor', 'Where it is required', 'Key points'],
+                  rows: [
+                    [
+                      'Grease',
+                      'Fixtures discharging fat, oil or grease in food preparation areas, except residential suites',
+                      'As close as practical to the fixtures; flow control; inlet is vented; flow must not exceed rated capacity',
+                    ],
+                    ['Oil', 'Service stations, repair shops, garages and establishments producing oily or flammable wastes', 'Internal flow control; two independent vents'],
+                    ['Sand or grit', 'Fixtures that discharge sand, grit or similar material', 'Designed to trap the material and accessible for cleaning'],
+                  ],
+                },
+                {
+                  type: 'infoBox',
+                  title: 'Oil Interceptor Venting',
+                  items: [
+                    'Two vents connected at opposite ends, each extending independently to open air',
+                    'Terminals at least 2 m above ground and at elevations at least 300 mm apart',
+                    'The two vents do not connect to each other or to any other vent',
+                    'Each may be one NPS smaller than the largest connected drain, but not less than NPS 1-1/2',
+                    'Outdoor vents in areas subject to frost closure are at least NPS 3',
+                  ],
+                },
+                {
+                  type: 'infoBox',
+                  title: 'Exam Tips',
+                  items: [
+                    'A parking-only garage, parking lot, car wash or hydraulic elevator pit drain does not require an oil interceptor under the Ontario code',
+                    'A full interceptor passes waste into the drain, so servicing and access matter as much as sizing',
+                  ],
+                },
+              ],
+            },
           ],
           practiceQuestions:  [],
         },
@@ -972,6 +1446,7 @@ const plumberCourse = {
       number: 4,
       title: 'Water Service and Distribution',
       description: 'Bringing potable water into the building and distributing it safely to every fixture and appliance.',
+      weight: '24 questions (19% of Total Exam)',
       chapters: [
 
         // CHAPTER 9 — Water Service and Distribution (MWA D-11, D-12, D-13)
@@ -981,7 +1456,7 @@ const plumberCourse = {
           title: 'Water Service and Potable Water Distribution',
           subtitle: 'MWA D-11, D-12 & D-13 · Water Service (24%), Potable Water Distribution (49%), Private Water Pressure (27%)',
           isFree: false,
-          estimatedMinutes: 60,
+          estimatedMinutes: 100,
           sections: [
             {
               id: 'ch10-s1',
@@ -1036,7 +1511,7 @@ const plumberCourse = {
                     ['Developed length', 'Longer runs cause more friction loss — require larger pipe'],
                     ['Elevation difference', 'Upward flow loses pressure (1 m ≈ 9.8 kPa); downward flow gains pressure'],
                     ['Available system pressure', 'Higher supply pressure allows longer runs and smaller pipe'],
-                    ['Velocity', 'Maximum velocity typically 2.4 m/s (cold) to 1.5 m/s (hot) to prevent noise and erosion'],
+                    ['Velocity', 'Limit depends on pipe material and water temperature to prevent noise and erosion (for copper, 2.4 m/s cold and 1.5 m/s hot up to 60°C); follow the manufacturer'],
                     ['Cross connection devices', 'Backflow preventers cause pressure loss — account for in design'],
                   ],
                 },
@@ -1073,7 +1548,7 @@ const plumberCourse = {
                     ['Air gap', 'Minimum unobstructed vertical distance between water outlet and flood rim of receiving vessel', 'Highest — no physical connection'],
                     ['Atmospheric vacuum breaker (AVB)', 'Hose bibs, irrigation outlets', 'Back-siphonage only; cannot be installed under continuous pressure'],
                     ['Pressure vacuum breaker (PVB)', 'Irrigation systems, can remain under continuous pressure', 'Back-siphonage; installed minimum 300 mm above highest outlet'],
-                    ['Double check valve (DCV)', 'Low-hazard commercial connections', 'Back-pressure and back-siphonage; testable'],
+                    ['Double check valve (DCV)', 'Moderate-hazard connections', 'Back-pressure and back-siphonage; testable'],
                     ['Reduced-pressure backflow preventer (RPBFP)', 'High-hazard connections (chemicals, reclaimed water, industrial)', 'Highest mechanical protection; requires annual testing and certification'],
                   ],
                 },
@@ -1113,6 +1588,173 @@ const plumberCourse = {
                 },
               ],
             },
+            {
+              id: 'ch10-s5',
+              title: '10.5 Water Pipe Sizing with Fixture Units',
+              content: [
+                {
+                  type: 'paragraph',
+                  text: 'Water supply sizing uses its own fixture unit values, which are different from drainage fixture units. Add the values for every fixture a section of pipe serves, then read the pipe size from the table. Use the total value for a fixture; do not add its hot and cold values together. Values here follow Part 7 of the Ontario Building Code (2024), so confirm the values used where you work.',
+                },
+                // {
+                //   type: 'image',
+                //   src: '/course-images/plumber-08-water-supply-sizing.png',
+                //   alt: 'House water supply system showing the water service, meter, main distribution pipe, water heater, branches and fixtures',
+                //   caption: 'Size each section for the fixtures it serves downstream',
+                // },
+                {
+                  type: 'infoBox',
+                  title: 'Sizing Sequence',
+                  items: [
+                    'Total the supply fixture units served by each section of pipe',
+                    'Find the pressure available at the building and subtract losses for the meter, pressure reducing valve, backflow preventer and elevation',
+                    'Measure the developed length to the most remote outlet',
+                    'Choose the velocity limit for the pipe material and water temperature',
+                    'Read the pipe size from the table and check the minimum size rules',
+                  ],
+                },
+                {
+                  type: 'table',
+                  headers: ['Fixture (private use)', 'Minimum supply (NPS)', 'Supply fixture units'],
+                  rows: [
+                    ['Bathroom group with 6 L flush tank water closet', 'Size by load', '3.6'],
+                    ['Water closet, flush tank 6 L or less', '3/8', '2.2'],
+                    ['Lavatory, 8.3 L/min or less', '3/8', '0.7'],
+                    ['Bathtub, with or without shower head', '1/2', '1.4'],
+                    ['Shower head, 9.5 L/min or less', '1/2', '1.4'],
+                    ['Kitchen sink, 8.3 L/min or less', '3/8', '1.4'],
+                    ['Dishwasher, domestic', '3/8', '1.4'],
+                    ['Clothes washer, 3.5 kg', '1/2', '1.4'],
+                    ['Hose bibb', '1/2', '2.5'],
+                  ],
+                },
+                {
+                  type: 'table',
+                  headers: ['Pipe size (NPS)', 'Maximum FU at 3.0 m/s', 'Maximum FU at 2.4 m/s', 'Maximum FU at 1.5 m/s'],
+                  rows: [
+                    ['1/2', '8', '7', '4'],
+                    ['3/4', '21', '16', '9'],
+                    ['1', '43', '31', '18'],
+                    ['1-1/4', '83', '57', '30'],
+                  ],
+                },
+                {
+                  type: 'infoBox',
+                  title: 'When This Table Applies',
+                  items: [
+                    'Buildings with one or two dwelling units, or row houses with separate water services',
+                    'Minimum pressure of 200 kPa at the building entry',
+                    'Total system length of no more than 90 m',
+                    'Larger buildings are sized from the code tables that account for pressure range and developed length',
+                  ],
+                },
+                {
+                  type: 'table',
+                  headers: ['Pipe material', 'Cold water', 'Hot water up to 60°C', 'Hot water above 60°C'],
+                  rows: [
+                    ['Copper', '2.4 m/s', '1.5 m/s', '0.9 to 1.2 m/s'],
+                    ['PEX', '3.0 m/s', '2.4 m/s', '1.5 m/s'],
+                    ['CPVC and PP', '2.4 m/s', '2.4 m/s', '2.4 m/s'],
+                  ],
+                },
+                {
+                  type: 'infoBox',
+                  title: 'Worked Example: Main Supply for a Two-Bathroom House (copper, 2.4 m/s)',
+                  items: [
+                    '2 bathroom groups: 2 × 3.6 = 7.2 FU',
+                    'Kitchen sink: 1.4 FU',
+                    'Dishwasher: 1.4 FU',
+                    'Clothes washer: 1.4 FU',
+                    '2 hose bibbs: 2 × 2.5 = 5 FU',
+                    'Total = 16.4 FU',
+                    'NPS 3/4 allows 16 FU at 2.4 m/s, so the table gives NPS 1',
+                    'Ontario exception: a single-unit house may still use an NPS 3/4 water service if the basement supply piping is NPS 3/4 and the load is 26 FU or less',
+                  ],
+                },
+                {
+                  type: 'infoBox',
+                  title: 'Worked Example: Cold Branch to Two Bathroom Groups',
+                  items: ['Load = 2 × 3.6 = 7.2 FU', 'NPS 1/2 allows 7 FU at 2.4 m/s, which is not enough', 'Use NPS 3/4'],
+                },
+                {
+                  type: 'infoBox',
+                  title: 'Exam Tips',
+                  items: [
+                    'Read the velocity column carefully: the same load can need a different pipe size',
+                    'Do not round a load down to fit a smaller pipe',
+                    'The pipe from the service or meter to the first branch feeding a water heater that serves more than one fixture is at least NPS 3/4',
+                    'A pressure reducing valve is needed where static pressure at a fixture may exceed 550 kPa',
+                    'Each metre of elevation costs about 10 kPa of pressure',
+                  ],
+                },
+              ],
+            },
+            {
+              id: 'ch10-s6',
+              title: '10.6 Water Hammer, Recirculation and Mixing Valves',
+              content: [
+                {
+                  type: 'paragraph',
+                  text: 'These three topics often appear as troubleshooting questions: banging pipes, slow hot water or unsafe water temperature. Code values follow Part 7 of the Ontario Building Code (2024).',
+                },
+                {
+                  type: 'keyTerm',
+                  term: 'Water Hammer',
+                  definition: 'A pressure surge caused when moving water is stopped suddenly, for example by a quick-closing solenoid valve. It causes banging and can damage pipes, joints and valves.',
+                },
+                // {
+                //   type: 'image',
+                //   src: '/course-images/plumber-15-water-hammer-arrester.png',
+                //   alt: 'Water hammer arrester installed on a branch next to a quick-closing valve',
+                //   caption: 'Arrester close to the quick-closing valve',
+                // },
+                {
+                  type: 'infoBox',
+                  title: 'Controlling Water Hammer',
+                  items: [
+                    'The code requires the water distribution system to be protected from water hammer',
+                    'Factory-built arresters conform to ANSI/ASSE 1010',
+                    'Install arresters near quick-closing valves such as clothes washer and dishwasher connections, following the manufacturer',
+                    'Secure the piping and control high velocity and high pressure',
+                  ],
+                },
+                // {
+                //   type: 'image',
+                //   src: '/course-images/plumber-16-recirculation-mixing.png',
+                //   alt: 'Hot water recirculation loop with water heater, pump, check valve and a mixing valve',
+                //   caption: 'Recirculation loop and temperature control',
+                // },
+                {
+                  type: 'infoBox',
+                  title: 'Hot Water Recirculation',
+                  items: [
+                    'Required (or self-regulating heat tracing) where the developed length exceeds 30 m or the system serves more than 4 storeys',
+                    'A pump returns cooled water to the heater so hot water is available quickly at fixtures',
+                    'A check valve prevents reverse flow in the return line',
+                    'Insulate hot and return piping to reduce heat loss',
+                  ],
+                },
+                {
+                  type: 'infoBox',
+                  title: 'Temperature Control at Fixtures',
+                  items: [
+                    'Shower heads and bathtubs: no more than 49°C, controlled by an approved compensating valve or, for bathtubs only, a permitted temperature-limiting device',
+                    'Healthcare facilities and retirement homes: no more than 43°C',
+                    'The limit does not apply to hot water supplying dishwashers and clothes washers',
+                  ],
+                },
+                {
+                  type: 'table',
+                  headers: ['Symptom', 'Likely cause', 'What to check'],
+                  rows: [
+                    ['Bang when a valve closes', 'Water hammer', 'Arrester, supports, pressure and velocity'],
+                    ['Long wait for hot water', 'Failed recirculation pump or closed valve', 'Pump, valves, air in the loop'],
+                    ['Lukewarm water at all fixtures', 'Crossover between hot and cold or failed check valve', 'Mixing valves and check valves'],
+                    ['Shower temperature changes suddenly', 'Failed or missing compensating valve', 'Valve cartridge and supply pressure'],
+                  ],
+                },
+              ],
+            },
           ],
           practiceQuestions:  [],
         },
@@ -1128,6 +1770,7 @@ const plumberCourse = {
       number: 5,
       title: 'Fixtures, Appliances and Water Treatment',
       description: 'Installing and servicing the plumbing fixtures, appliances, and water treatment equipment that residents and building occupants interact with every day.',
+      weight: '16 questions (13% of Total Exam)',
       chapters: [
 
         // CHAPTER 10 — Fixtures and Appliances (MWA E-14, E-15)
@@ -1137,7 +1780,7 @@ const plumberCourse = {
           title: 'Plumbing Fixtures, Appliances and Water Treatment',
           subtitle: 'MWA E-14 (63% of MWA E) & E-15 · Installs, Tests and Services Fixtures, Appliances and Water Treatment Systems',
           isFree: false,
-          estimatedMinutes: 55,
+          estimatedMinutes: 75,
           sections: [
             {
               id: 'ch11-s1',
@@ -1207,6 +1850,78 @@ const plumberCourse = {
                 },
               ],
             },
+            {
+              id: 'ch11-s3',
+              title: '11.3 Water Heaters',
+              content: [
+                {
+                  type: 'paragraph',
+                  text: 'Water heaters are tested on safety devices first: every question about pressure, temperature or relief piping has a code rule behind it. Code values below follow Part 7 of the Ontario Building Code (2024) and the National Plumbing Code; confirm the values used where you work.',
+                },
+                // {
+                //   type: 'image',
+                //   src: '/course-images/plumber-12-water-heater.png',
+                //   alt: 'Storage water heater with cold inlet shutoff valve, hot outlet, temperature and pressure relief valve, discharge pipe with air break to a floor drain, expansion tank and mixing valve',
+                //   caption: 'Storage water heater connections and safety devices',
+                // },
+                {
+                  type: 'table',
+                  headers: ['Type', 'How it works', 'Points to check'],
+                  rows: [
+                    ['Electric storage', 'Elements heat stored water, controlled by thermostats', 'Fill the tank completely before energizing the elements'],
+                    ['Fuel-fired storage', 'Burner heats stored water; needs combustion air and venting', 'Venting and gas work require the proper licence'],
+                    ['Instantaneous (tankless)', 'Heats water only as it flows', 'Capacity depends on flow rate and temperature rise; descale as needed'],
+                    [
+                      'Indirect',
+                      'A boiler or other source heats the tank through a heat exchanger',
+                      'Every storage tank needs a temperature relief valve and the system needs pressure relief',
+                    ],
+                  ],
+                },
+                {
+                  type: 'infoBox',
+                  title: 'Relief Valve Rules',
+                  items: [
+                    'Temperature relief sensing element sits within the top 150 mm of the tank and keeps water at or below 99°C',
+                    'Discharge pipe is at least the size of the valve outlet, rigid, sloped down and rated for at least 99°C',
+                    'It ends indirectly above a floor drain, sump or other safe location with an air break of 300 mm or less',
+                    'No thread on the outlet end of the discharge pipe',
+                    'No shut-off valve between the tank and the relief valve or on the discharge pipe',
+                  ],
+                },
+                {
+                  type: 'infoBox',
+                  title: 'Temperature, Expansion and Piping',
+                  items: [
+                    'Electric storage water heaters are set at 60°C to limit Legionella growth',
+                    'Water at shower heads and bathtubs is limited to 49°C (43°C in healthcare facilities and retirement homes)',
+                    'Provide a shut-off valve on the supply close to the tank',
+                    'Where a check valve, backflow preventer or pressure reducing valve closes the system, provide for thermal expansion',
+                    'Recirculation or self-regulating heat tracing is required where the developed length exceeds 30 m or the system serves more than 4 storeys',
+                  ],
+                },
+                {
+                  type: 'infoBox',
+                  title: 'Warning',
+                  items: [
+                    'Never cap, plug or isolate a relief valve',
+                    'Isolate fuel or power and follow lock-out procedures before servicing',
+                    'Hot water and steam can cause severe burns',
+                  ],
+                },
+                {
+                  type: 'table',
+                  headers: ['Symptom', 'Likely cause', 'What to check'],
+                  rows: [
+                    ['No hot water', 'Tripped breaker or high-limit, failed element, burner not firing', 'Power or fuel supply, controls, elements'],
+                    ['Not enough hot water', 'Failed lower element, broken dip tube, undersized heater', 'Elements, dip tube, demand'],
+                    ['Relief valve discharges', 'Excess pressure or temperature, thermal expansion, faulty valve', 'System pressure, expansion tank, thermostat'],
+                    ['Rumbling or popping', 'Scale or sediment in the tank', 'Flush and descale'],
+                    ['Rusty hot water or leaking tank', 'Tank corrosion', 'Anode condition; replace a leaking tank'],
+                  ],
+                },
+              ],
+            },
           ],
           practiceQuestions:  [],
         },
@@ -1223,6 +1938,7 @@ const plumberCourse = {
       number: 6,
       title: 'Hydronic Heating/Cooling and Specialized Systems',
       description: 'Hydronic heating and cooling systems, and the specialized systems that expand the modern plumber\'s scope of work.',
+      weight: '26 questions (21% of Total Exam)',
       chapters: [
 
         // CHAPTER 12 — Hydronic Systems (MWA F-17, F-18)
@@ -1280,8 +1996,8 @@ const plumberCourse = {
                   headers: ['Component', 'Function', 'Key Specification'],
                   rows: [
                     ['Circulator pump', 'Moves water through the system at the required flow rate', 'Sized for GPM flow and head pressure (in feet of water)'],
-                    ['Expansion tank (bladder)', 'Accommodates thermal expansion of water; maintains system pressure', 'Pre-charge pressure = 2 psi below fill pressure; sized for system volume and temperature range'],
-                    ['Air removal device (air separator, air vent)', 'Removes dissolved and free air from the system', 'Installed at highest points and on pump discharge'],
+                    ['Expansion tank (bladder)', 'Accommodates thermal expansion of water; maintains system pressure', 'Pre-charge pressure = static fill pressure at the tank location; sized for system volume and temperature range'],
+                    ['Air removal device (air separator, air vent)', 'Removes dissolved and free air from the system', 'Air separator near the boiler outlet, on the suction side of the circulator; air vents at high points'],
                     ['Pressure relief valve', 'Protects system from overpressure — opens and discharges at set pressure', 'Required on every closed hydronic system'],
                     ['Thermostatic radiator valve (TRV)', 'Controls flow to individual radiators based on room temperature', 'Self-actuating; no electricity required'],
                     ['Balancing valve', 'Adjusts flow to each circuit to achieve design flow rates', 'Set with flow measurement and balancing tools'],
@@ -1335,7 +2051,7 @@ const plumberCourse = {
           title: 'Specialized Plumbing Systems',
           subtitle: 'MWA G-19, G-20 & G-21 · Installs, Tests and Services Specialized Systems (8% of Red Seal Exam)',
           isFree: false,
-          estimatedMinutes: 50,
+          estimatedMinutes: 75,
           sections: [
             {
               id: 'ch13-s1',
@@ -1381,11 +2097,79 @@ const plumberCourse = {
                   title: 'Medical Gas Requirements',
                   items: [
                     'Copper tubing (Type K or L) is the standard material for most medical gas piping',
-                    'All joints must be brazed (no soft solder) using BAg alloy brazing rod with nitrogen purge',
-                    'No flux is permitted in medical gas brazing — the purge prevents oxidation',
+                    'All joints must be brazed (no soft solder) with a continuous nitrogen purge',
+                    'Copper-to-copper joints use BCuP (copper-phosphorus) filler with no flux — the nitrogen purge prevents oxidation',
+                    'Joints between dissimilar metals (such as copper to brass) require flux with BCuP or BAg (silver) filler, applied sparingly',
                     'Each gas has a unique DISS outlet to prevent connection of wrong equipment',
                     'Installers must hold a valid medical gas installer certification (required by CSA Z7396.1)',
                     'Systems must be tested and certified by a qualified verifier before commissioning',
+                  ],
+                },
+              ],
+            },
+            {
+              id: 'ch13-s3',
+              title: '13.3 Process Piping Systems (G-19)',
+              content: [
+                {
+                  type: 'paragraph',
+                  text: 'Process piping conveys materials or fluids used in manufacturing or treatment, from small businesses to large plants. Examples include food processing, reverse osmosis, high-purity water, water and wastewater treatment, non-potable reclaimed water and laboratory systems. Follow the drawings, specifications and the authority having jurisdiction.',
+                },
+                // {
+                //   type: 'image',
+                //   src: '/course-images/plumber-13-process-piping.png',
+                //   alt: 'Process piping skid with tank, pump, isolation valves, specialty valves, pressure gauge, backflow preventer, supports and labelled pipes',
+                //   caption: 'Typical process piping components',
+                // },
+                {
+                  type: 'table',
+                  headers: ['Task', 'What it involves'],
+                  rows: [
+                    ['G-19.01 Plan and size', 'Confirm materials, design the layout, size piping and components, choose routing and tools'],
+                    ['G-19.02 Install piping', 'Lay out, plumb, level or grade, install approved components and label them'],
+                    ['G-19.03 Install components', 'Set and secure tanks, pumps, specialty valves, gauges and backflow preventers; allow for movement and vibration'],
+                    ['G-19.04 Test', 'Isolate sensitive components, test, inspect, verify against codes and specifications and document results'],
+                    ['G-19.05 Service', 'Diagnose, isolate, clean, repair or replace, verify safety devices, record the work and return to service'],
+                  ],
+                },
+                {
+                  type: 'table',
+                  headers: ['Service', 'Typical material considerations'],
+                  rows: [
+                    ['High-purity water', 'Smooth, non-contaminating materials and joints; avoid dead legs where bacteria grow'],
+                    ['Corrosive chemicals', 'Material and seals confirmed against a chemical compatibility chart'],
+                    ['Food processing', 'Cleanable, sanitary materials and fittings'],
+                    ['Reclaimed (non-potable) water', 'Clear identification and no cross connection with potable water'],
+                  ],
+                },
+                {
+                  type: 'numbered',
+                  items: [
+                    'Review drawings, specifications, safety data sheets and permits',
+                    'Lock out equipment, then drain and depressurize the line',
+                    'Purge or flush residues and test the atmosphere where required',
+                    'Carry out the installation or repair with compatible materials',
+                    'Pressure test with the specified medium and pressure, then flush',
+                    'Restore safety devices and labels, return to service and record the work',
+                  ],
+                },
+                {
+                  type: 'infoBox',
+                  title: 'Warning',
+                  items: [
+                    'Never open a line until its contents, pressure and temperature are known and it has been isolated',
+                    'Compressed gas stores large amounts of energy, so use pneumatic testing only when specified and follow the written procedure',
+                    'Chemical lines require the PPE listed in the safety data sheet',
+                  ],
+                },
+                {
+                  type: 'table',
+                  headers: ['Symptom', 'Likely cause', 'What to check'],
+                  rows: [
+                    ['Low flow', 'Blocked strainer, partly closed valve, pump wear', 'Pressure readings on each side of components'],
+                    ['Vibration or noise', 'Cavitation, misalignment, poor support', 'Suction conditions, alignment, hangers'],
+                    ['Leaks at joints', 'Incompatible seal, movement, poor assembly', 'Seal material, supports, expansion allowance'],
+                    ['Corrosion', 'Wrong material or dissimilar metals', 'Compatibility and isolation'],
                   ],
                 },
               ],
@@ -1404,6 +2188,7 @@ const plumberCourse = {
       number: 7,
       title: 'Exam Preparation and Formulas Reference',
       description: 'Complete formulas reference, key terms, mock exam questions, and Red Seal exam strategy.',
+      weight: 'Exam reference and practice (no separate MWA weighting)',
       chapters: [
 
         // CHAPTER 13 — Formulas Reference (from official document)
@@ -1506,7 +2291,7 @@ const plumberCourse = {
                     ['m', 'ft.', '3.281'],
                     ['m²', 'ft²', '10.76'],
                     ['mm', 'in.', '0.03937'],
-                    ['m/s²', 'ft./s²', '3,281'],
+                    ['m/s²', 'ft./s²', '3.281'],
                   ],
                 },
               ],
@@ -1574,27 +2359,27 @@ const plumberCourse = {
         // CHAPTER 15 — Full Mock Exam and Exam Strategy
         {
           id: 'ch-16',
-          number: 16,
+          number: 15,
           title: 'Red Seal Mock Exam and Exam Strategy',
-          subtitle: '125-question timed practice exam (3 hours 45 min), plus tips for exam success',
+          subtitle: '125-question timed practice exam (4 hours), plus tips for exam success',
           isFree: false,
           estimatedMinutes: 5,
           isMockExam: true,
           sections: [
             {
               id: 'ch16-s1',
-              title: '16.1 Red Seal Exam Overview',
+              title: '15.1 Red Seal Exam Overview',
               content: [
                 {
                   type: 'paragraph',
-                  text: 'The Plumber Red Seal Interprovincial Examination consists of 125 multiple-choice questions. The exam is based on the Red Seal Occupational Standard (RSOS) and tests knowledge across all seven Major Work Activities (MWAs). The time allowed is 3 hours 45 minutes. Use the "Start exam" button above to launch the full timed mock exam simulation.',
+                  text: 'The Plumber Red Seal Interprovincial Examination consists of 125 multiple-choice questions. The exam is based on the Red Seal Occupational Standard (RSOS) and tests knowledge across all seven Major Work Activities (MWAs). The time allowed is 4 hours. Use the "Start exam" button above to launch the full timed mock exam simulation.',
                 },
                 {
                   type: 'table',
                   headers: ['MWA', 'Topic', 'Exam Weighting', 'Approx. Questions (of 125)'],
                   rows: [
                     ['A', 'Performs common occupational skills', '11%', '14'],
-                    ['B', 'Prepares and assembles tube, tubing and pipe', '10%', '13'],
+                    ['B', 'Prepares and assembles tube, tubing and pipe', '10%', '12'],
                     ['C', 'Installs, tests and services DWV systems', '26%', '33'],
                     ['D', 'Installs, tests and services water service and distribution', '19%', '24'],
                     ['E', 'Installs, tests and services fixtures, appliances and water treatment', '13%', '16'],
@@ -1613,7 +2398,7 @@ const plumberCourse = {
                     'For code questions, think "what does the code intend to protect?" — this often leads to the correct answer',
                     'Do not leave any question blank — there is no penalty for guessing; eliminate options and make your best selection',
                     'Review your answers if time permits; change an answer only if you have a clear reason to',
-                    'Bring the official Plumber Formulas reference sheet to the exam (confirm with your provincial authority what references are permitted)',
+                    'Learn the Plumber formula reference before the exam, and confirm with your provincial or territorial authority what reference material is provided at the sitting',
                   ],
                 },
               ],
